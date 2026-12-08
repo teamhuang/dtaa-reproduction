@@ -1,0 +1,151 @@
+variable_id,dataset,raw_column,source_table,shared,missing_pct,patient_key,evidence,timing_class,causal_role,in_model,clinically_accessible,T_t0,D1_temporal,R_shared,C_clinical,D2_accessibility,D4_reproducibility,anchor
+X001,Diabetes130,encounter_id,main,1,0.0,1,,identifier,identifier,0,0,NA,identifier,1,0,only_after_decision,documented,A1
+X002,Diabetes130,patient_nbr,main,1,0.0,1,,identifier,identifier,0,0,NA,identifier,1,0,only_after_decision,documented,A1
+X003,Diabetes130,race,main,1,2.2,1,入院登记 (人口学),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A1
+X004,Diabetes130,gender,main,1,0.0,1,入院登记,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A1
+X005,Diabetes130,age,main,1,0.0,1,入院登记 (10岁分段),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A1
+X006,Diabetes130,weight,main,1,96.9,1,入院护理测量; 缺失96.9%(?编码),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A1
+X007,Diabetes130,admission_type_id,main,1,0.0,1,入院行政记录,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A1
+X008,Diabetes130,discharge_disposition_id,main,1,0.0,1,"UCI字典仅描述取值(home/expired等), 无相对出院决策的时点证据",post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X009,Diabetes130,admission_source_id,main,1,0.0,1,入院行政记录,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A1
+X010,Diabetes130,time_in_hospital,main,1,0.0,1,住院期间 (出院时才最终确定),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X011,Diabetes130,payer_code,main,1,39.6,1,入院行政记录; 缺失约40%,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A1
+X012,Diabetes130,medical_specialty,main,1,49.1,1,入院医师所属专科; 缺失约49%,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A1
+X013,Diabetes130,num_lab_procedures,main,1,0.0,1,住院期间,post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X014,Diabetes130,num_procedures,main,1,0.0,1,住院期间,post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X015,Diabetes130,num_medications,main,1,0.0,1,住院期间,post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X016,Diabetes130,number_outpatient,main,1,0.0,1,过去一年的就诊史 (住院前已定),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A1
+X017,Diabetes130,number_emergency,main,1,0.0,1,过去一年的就诊史 (住院前已定),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A1
+X018,Diabetes130,number_inpatient,main,1,0.0,1,过去一年的就诊史 (住院前已定),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A1
+X019,Diabetes130,diag_1,main,1,0.0,1,出院编码诊断,post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X020,Diabetes130,diag_2,main,1,0.4,1,出院编码诊断,post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented_with_missing,A1
+X021,Diabetes130,diag_3,main,1,1.4,1,出院编码诊断,post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented_with_missing,A1
+X022,Diabetes130,number_diagnoses,main,1,0.0,1,出院时编码,post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X023,Diabetes130,max_glu_serum,main,1,0.0,1,住院期间检验结果,post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X024,Diabetes130,A1Cresult,main,1,0.0,1,住院期间检验结果,post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X025,Diabetes130,metformin,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X026,Diabetes130,repaglinide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X027,Diabetes130,nateglinide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X028,Diabetes130,chlorpropamide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X029,Diabetes130,glimepiride,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X030,Diabetes130,acetohexamide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X031,Diabetes130,glipizide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X032,Diabetes130,glyburide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X033,Diabetes130,tolbutamide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X034,Diabetes130,pioglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X035,Diabetes130,rosiglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X036,Diabetes130,acarbose,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X037,Diabetes130,miglitol,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X038,Diabetes130,troglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X039,Diabetes130,tolazamide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X040,Diabetes130,examide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X041,Diabetes130,citoglipton,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X042,Diabetes130,insulin,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X043,Diabetes130,glyburide-metformin,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X044,Diabetes130,glipizide-metformin,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X045,Diabetes130,glimepiride-pioglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X046,Diabetes130,metformin-rosiglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X047,Diabetes130,metformin-pioglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X048,Diabetes130,change,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X049,Diabetes130,diabetesMed,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),post_decision,post_decision_predictor,1,0,0,T1_post_decision,1,0,only_after_decision,documented,A1
+X050,Diabetes130,readmitted,main,1,0.0,1,结局: 随访确定的再入院,outcome,outcome,0,0,0,outcome,1,0,only_after_decision,documented,A1
+X001,Diabetes130,encounter_id,main,1,0.0,1,,identifier,identifier,0,0,NA,identifier,1,0,only_after_decision,documented,A2
+X002,Diabetes130,patient_nbr,main,1,0.0,1,,identifier,identifier,0,0,NA,identifier,1,0,only_after_decision,documented,A2
+X003,Diabetes130,race,main,1,2.2,1,入院登记 (人口学),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A2
+X004,Diabetes130,gender,main,1,0.0,1,入院登记,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X005,Diabetes130,age,main,1,0.0,1,入院登记 (10岁分段),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X006,Diabetes130,weight,main,1,96.9,1,入院护理测量; 缺失96.9%(?编码),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A2
+X007,Diabetes130,admission_type_id,main,1,0.0,1,入院行政记录,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X008,Diabetes130,discharge_disposition_id,main,1,0.0,1,"UCI字典仅描述取值(home/expired等), 无相对出院决策的时点证据",timing_unclear,candidate_timing_unclear,1,U,U,timing_unclear,1,U,uncertain,documented,A2
+X009,Diabetes130,admission_source_id,main,1,0.0,1,入院行政记录,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X010,Diabetes130,time_in_hospital,main,1,0.0,1,住院期间 (出院时才最终确定),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X011,Diabetes130,payer_code,main,1,39.6,1,入院行政记录; 缺失约40%,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A2
+X012,Diabetes130,medical_specialty,main,1,49.1,1,入院医师所属专科; 缺失约49%,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A2
+X013,Diabetes130,num_lab_procedures,main,1,0.0,1,住院期间,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X014,Diabetes130,num_procedures,main,1,0.0,1,住院期间,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X015,Diabetes130,num_medications,main,1,0.0,1,住院期间,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X016,Diabetes130,number_outpatient,main,1,0.0,1,过去一年的就诊史 (住院前已定),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X017,Diabetes130,number_emergency,main,1,0.0,1,过去一年的就诊史 (住院前已定),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X018,Diabetes130,number_inpatient,main,1,0.0,1,过去一年的就诊史 (住院前已定),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X019,Diabetes130,diag_1,main,1,0.0,1,出院编码诊断,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X020,Diabetes130,diag_2,main,1,0.4,1,出院编码诊断,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A2
+X021,Diabetes130,diag_3,main,1,1.4,1,出院编码诊断,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A2
+X022,Diabetes130,number_diagnoses,main,1,0.0,1,出院时编码,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X023,Diabetes130,max_glu_serum,main,1,0.0,1,住院期间检验结果,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X024,Diabetes130,A1Cresult,main,1,0.0,1,住院期间检验结果,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X025,Diabetes130,metformin,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X026,Diabetes130,repaglinide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X027,Diabetes130,nateglinide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X028,Diabetes130,chlorpropamide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X029,Diabetes130,glimepiride,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X030,Diabetes130,acetohexamide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X031,Diabetes130,glipizide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X032,Diabetes130,glyburide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X033,Diabetes130,tolbutamide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X034,Diabetes130,pioglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X035,Diabetes130,rosiglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X036,Diabetes130,acarbose,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X037,Diabetes130,miglitol,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X038,Diabetes130,troglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X039,Diabetes130,tolazamide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X040,Diabetes130,examide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X041,Diabetes130,citoglipton,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X042,Diabetes130,insulin,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X043,Diabetes130,glyburide-metformin,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X044,Diabetes130,glipizide-metformin,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X045,Diabetes130,glimepiride-pioglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X046,Diabetes130,metformin-rosiglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X047,Diabetes130,metformin-pioglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X048,Diabetes130,change,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X049,Diabetes130,diabetesMed,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2
+X050,Diabetes130,readmitted,main,1,0.0,1,结局: 随访确定的再入院,outcome,outcome,0,0,0,outcome,1,0,only_after_decision,documented,A2
+X001,Diabetes130,encounter_id,main,1,0.0,1,,identifier,identifier,0,0,NA,identifier,1,0,only_after_decision,documented,A2b
+X002,Diabetes130,patient_nbr,main,1,0.0,1,,identifier,identifier,0,0,NA,identifier,1,0,only_after_decision,documented,A2b
+X003,Diabetes130,race,main,1,2.2,1,入院登记 (人口学),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A2b
+X004,Diabetes130,gender,main,1,0.0,1,入院登记,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X005,Diabetes130,age,main,1,0.0,1,入院登记 (10岁分段),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X006,Diabetes130,weight,main,1,96.9,1,入院护理测量; 缺失96.9%(?编码),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A2b
+X007,Diabetes130,admission_type_id,main,1,0.0,1,入院行政记录,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X008,Diabetes130,discharge_disposition_id,main,1,0.0,1,"UCI字典仅描述取值(home/expired等), 无相对出院决策的时点证据 | A2b假设: 出院处置于出院决策时已确定 (假设, 非字典证据)",T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X009,Diabetes130,admission_source_id,main,1,0.0,1,入院行政记录,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X010,Diabetes130,time_in_hospital,main,1,0.0,1,住院期间 (出院时才最终确定),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X011,Diabetes130,payer_code,main,1,39.6,1,入院行政记录; 缺失约40%,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A2b
+X012,Diabetes130,medical_specialty,main,1,49.1,1,入院医师所属专科; 缺失约49%,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A2b
+X013,Diabetes130,num_lab_procedures,main,1,0.0,1,住院期间,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X014,Diabetes130,num_procedures,main,1,0.0,1,住院期间,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X015,Diabetes130,num_medications,main,1,0.0,1,住院期间,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X016,Diabetes130,number_outpatient,main,1,0.0,1,过去一年的就诊史 (住院前已定),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X017,Diabetes130,number_emergency,main,1,0.0,1,过去一年的就诊史 (住院前已定),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X018,Diabetes130,number_inpatient,main,1,0.0,1,过去一年的就诊史 (住院前已定),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X019,Diabetes130,diag_1,main,1,0.0,1,出院编码诊断,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X020,Diabetes130,diag_2,main,1,0.4,1,出院编码诊断,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A2b
+X021,Diabetes130,diag_3,main,1,1.4,1,出院编码诊断,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented_with_missing,A2b
+X022,Diabetes130,number_diagnoses,main,1,0.0,1,出院时编码,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X023,Diabetes130,max_glu_serum,main,1,0.0,1,住院期间检验结果,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X024,Diabetes130,A1Cresult,main,1,0.0,1,住院期间检验结果,T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X025,Diabetes130,metformin,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X026,Diabetes130,repaglinide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X027,Diabetes130,nateglinide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X028,Diabetes130,chlorpropamide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X029,Diabetes130,glimepiride,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X030,Diabetes130,acetohexamide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X031,Diabetes130,glipizide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X032,Diabetes130,glyburide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X033,Diabetes130,tolbutamide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X034,Diabetes130,pioglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X035,Diabetes130,rosiglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X036,Diabetes130,acarbose,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X037,Diabetes130,miglitol,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X038,Diabetes130,troglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X039,Diabetes130,tolazamide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X040,Diabetes130,examide,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X041,Diabetes130,citoglipton,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X042,Diabetes130,insulin,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X043,Diabetes130,glyburide-metformin,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X044,Diabetes130,glipizide-metformin,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X045,Diabetes130,glimepiride-pioglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X046,Diabetes130,metformin-rosiglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X047,Diabetes130,metformin-pioglitazone,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X048,Diabetes130,change,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X049,Diabetes130,diabetesMed,main,1,0.0,1,住院期间用药调整 (字典: during the encounter),T0_available,candidate_predictor,1,1,1,T0_available,1,1,available_at_decision,documented,A2b
+X050,Diabetes130,readmitted,main,1,0.0,1,结局: 随访确定的再入院,outcome,outcome,0,0,0,outcome,1,0,only_after_decision,documented,A2b

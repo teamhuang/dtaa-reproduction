@@ -1,0 +1,7113 @@
+[
+ {
+  "pmid": "34539377",
+  "model_note": "Primary model = CMH nomogram (Cox-based) predicting rebleeding after admission, built from the 6 independent risk factors in the multivariate Cox model (Table 3); CM nomogram (clinical+morphological) is the secondary model.",
+  "n_vars": 6,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 2,
+  "pavr": 0.3333,
+  "variables": [
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "Comorbidity recorded at admission (Table 1 baseline)."
+   },
+   {
+    "name": "Bifurcation site",
+    "class": "T0",
+    "reason": "Aneurysm location feature from admission angiographic imaging (Table 2)."
+   },
+   {
+    "name": "Irregular shape",
+    "class": "T0",
+    "reason": "Morphological feature from admission imaging (Table 2)."
+   },
+   {
+    "name": "Aspect ratio (AR)",
+    "class": "T0",
+    "reason": "Morphological measure from admission aneurysm imaging (Table 2)."
+   },
+   {
+    "name": "Normalized wall shear stress average (NWSSA)",
+    "class": "U",
+    "reason": "CFD-derived hemodynamic parameter; simulated from admission 3D imaging but paper does not state the simulation is available at the treatment-urgency decision point."
+   },
+   {
+    "name": "Oscillatory stress index (OSI)",
+    "class": "U",
+    "reason": "CFD-derived hemodynamic parameter; availability at the decision point not described."
+   }
+  ]
+ },
+ {
+  "pmid": "40637918",
+  "model_note": "Three-stage ML (Extra Trees/Random Forest) SAH severity (mRS-based) prediction. Final models use the top-20 features selected by Random Forest, shown only in Figure 4 (image); the XML/text names only 7 of the 20 (Fisher score, GCS, SOFA, H&H, admission SBP, WBC, platelets). No usable complete variable list in text -> n_vars=0.",
+  "n_vars": 0,
+  "n_T0": 0,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": []
+ },
+ {
+  "pmid": "41632142",
+  "model_note": "Primary model = LightGBM machine-learning model predicting UIA rupture within 2 years, trained on 29 clinical and 18 morphological variables (including PHASES/UCAS scores and 12 time-dependent growth parameters).",
+  "n_vars": 47,
+  "n_T0": 35,
+  "n_T1": 12,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.2553,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Multiple aneurysms",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Number of aneurysms",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Alcohol consumption/week",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Smoking",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Cigarettes/day",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Years of smoking",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Hyperlipidemia",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Diabetes",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "History of SAH",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Polycystic kidney disease",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Cerebral hemorrhage",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Cerebral infarction",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Family history of SAH",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Family history of aneurysm",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Family history of polycystic kidney",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "mRS at first visit",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Ethnicity",
+    "class": "T0",
+    "reason": "Baseline patient characteristic at diagnosis/treatment decision (Table 1)."
+   },
+   {
+    "name": "Location: ICA (all sites)",
+    "class": "T0",
+    "reason": "Aneurysm location from diagnostic imaging at presentation."
+   },
+   {
+    "name": "Location: ICA-Pcom",
+    "class": "T0",
+    "reason": "Aneurysm location from diagnostic imaging at presentation."
+   },
+   {
+    "name": "Location: MCA (all sites)",
+    "class": "T0",
+    "reason": "Aneurysm location from diagnostic imaging at presentation."
+   },
+   {
+    "name": "Location: ACA (all sites)",
+    "class": "T0",
+    "reason": "Aneurysm location from diagnostic imaging at presentation."
+   },
+   {
+    "name": "Location: ACA-Acom",
+    "class": "T0",
+    "reason": "Aneurysm location from diagnostic imaging at presentation."
+   },
+   {
+    "name": "Location: BA (all sites)",
+    "class": "T0",
+    "reason": "Aneurysm location from diagnostic imaging at presentation."
+   },
+   {
+    "name": "Location: BA-tip",
+    "class": "T0",
+    "reason": "Aneurysm location from diagnostic imaging at presentation."
+   },
+   {
+    "name": "Location: VA",
+    "class": "T0",
+    "reason": "Aneurysm location from diagnostic imaging at presentation."
+   },
+   {
+    "name": "PHASES score",
+    "class": "T0",
+    "reason": "Score computed from baseline demographic/aneurysm variables available at diagnosis."
+   },
+   {
+    "name": "Presence of irregularity",
+    "class": "T0",
+    "reason": "Baseline morphological parameter from prerupture imaging."
+   },
+   {
+    "name": "Length",
+    "class": "T0",
+    "reason": "Baseline morphological parameter from prerupture imaging."
+   },
+   {
+    "name": "Width",
+    "class": "T0",
+    "reason": "Baseline morphological parameter from prerupture imaging."
+   },
+   {
+    "name": "Neck diameter",
+    "class": "T0",
+    "reason": "Baseline morphological parameter from prerupture imaging."
+   },
+   {
+    "name": "Aspect ratio",
+    "class": "T0",
+    "reason": "Baseline morphological parameter from prerupture imaging."
+   },
+   {
+    "name": "Saccularity",
+    "class": "T0",
+    "reason": "Baseline morphological parameter from prerupture imaging."
+   },
+   {
+    "name": "Rate-length",
+    "class": "T1",
+    "reason": "Time-dependent growth parameter computed from serial follow-up imaging before rupture; unavailable at the initial decision point (treated as missing when no follow-up imaging)."
+   },
+   {
+    "name": "Rate-width",
+    "class": "T1",
+    "reason": "Time-dependent growth parameter computed from serial follow-up imaging before rupture; unavailable at the initial decision point (treated as missing when no follow-up imaging)."
+   },
+   {
+    "name": "Rate-neck",
+    "class": "T1",
+    "reason": "Time-dependent growth parameter computed from serial follow-up imaging before rupture; unavailable at the initial decision point (treated as missing when no follow-up imaging)."
+   },
+   {
+    "name": "lr-length-a",
+    "class": "T1",
+    "reason": "Time-dependent growth parameter computed from serial follow-up imaging before rupture; unavailable at the initial decision point (treated as missing when no follow-up imaging)."
+   },
+   {
+    "name": "lr-length-b",
+    "class": "T1",
+    "reason": "Time-dependent growth parameter computed from serial follow-up imaging before rupture; unavailable at the initial decision point (treated as missing when no follow-up imaging)."
+   },
+   {
+    "name": "lr-length-R",
+    "class": "T1",
+    "reason": "Time-dependent growth parameter computed from serial follow-up imaging before rupture; unavailable at the initial decision point (treated as missing when no follow-up imaging)."
+   },
+   {
+    "name": "lr-width-a",
+    "class": "T1",
+    "reason": "Time-dependent growth parameter computed from serial follow-up imaging before rupture; unavailable at the initial decision point (treated as missing when no follow-up imaging)."
+   },
+   {
+    "name": "lr-width-b",
+    "class": "T1",
+    "reason": "Time-dependent growth parameter computed from serial follow-up imaging before rupture; unavailable at the initial decision point (treated as missing when no follow-up imaging)."
+   },
+   {
+    "name": "lr-width-R",
+    "class": "T1",
+    "reason": "Time-dependent growth parameter computed from serial follow-up imaging before rupture; unavailable at the initial decision point (treated as missing when no follow-up imaging)."
+   },
+   {
+    "name": "lr-neck-a",
+    "class": "T1",
+    "reason": "Time-dependent growth parameter computed from serial follow-up imaging before rupture; unavailable at the initial decision point (treated as missing when no follow-up imaging)."
+   },
+   {
+    "name": "lr-neck-b",
+    "class": "T1",
+    "reason": "Time-dependent growth parameter computed from serial follow-up imaging before rupture; unavailable at the initial decision point (treated as missing when no follow-up imaging)."
+   },
+   {
+    "name": "lr-neck-R",
+    "class": "T1",
+    "reason": "Time-dependent growth parameter computed from serial follow-up imaging before rupture; unavailable at the initial decision point (treated as missing when no follow-up imaging)."
+   }
+  ]
+ },
+ {
+  "pmid": "34277282",
+  "model_note": "Primary models = two AutoAI (Prediction One) models: functional outcome (mRS 0-3 at 6 mo) and DCI occurrence; both trained on the same 24 admission variables.",
+  "n_vars": 24,
+  "n_T0": 24,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Height",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Weight",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Hunt and Kosnik grade",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Administration of antithrombotic drugs",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "History of smoking",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "History of drinking",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Diabetes mellitus",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Dyslipidemia",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Albumin (admission)",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "White blood cell count (admission)",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Triglycerides (admission)",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Total cholesterol (admission)",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "LDL cholesterol (admission)",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Glucose (admission)",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Hemoglobin A1c (admission)",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Potassium (admission)",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Aneurysm size",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Fisher CT scale",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Temporal muscle thickness",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   },
+   {
+    "name": "Temporal muscle area",
+    "class": "T0",
+    "reason": "Paper states 'All variables can be known at admission'."
+   }
+  ]
+ },
+ {
+  "pmid": "40160637",
+  "model_note": "Propensity score matching comparing Pipeline device alone vs Atlas stent-assisted coiling; PS covariates = baseline characteristics in Table 1 (treatment is the exposure, not a covariate).",
+  "n_vars": 12,
+  "n_T0": 12,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic used in the propensity model (Table 1)."
+   },
+   {
+    "name": "Female sex",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic used in the propensity model (Table 1)."
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic used in the propensity model (Table 1)."
+   },
+   {
+    "name": "Hyperlipidemia",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic used in the propensity model (Table 1)."
+   },
+   {
+    "name": "Diabetes",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic used in the propensity model (Table 1)."
+   },
+   {
+    "name": "Coronary heart disease",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic used in the propensity model (Table 1)."
+   },
+   {
+    "name": "Smoking",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic used in the propensity model (Table 1)."
+   },
+   {
+    "name": "Regular alcohol abuse",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic used in the propensity model (Table 1)."
+   },
+   {
+    "name": "Symptomatic aneurysm",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic used in the propensity model (Table 1)."
+   },
+   {
+    "name": "Aneurysm location (proximal/distal anterior circulation)",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic used in the propensity model (Table 1)."
+   },
+   {
+    "name": "Maximum diameter",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic used in the propensity model (Table 1)."
+   },
+   {
+    "name": "Neck width",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic used in the propensity model (Table 1)."
+   }
+  ]
+ },
+ {
+  "pmid": "41055337",
+  "model_note": "Propensity score matching comparing Lattice flow diverter vs Pipeline embolization device; PS covariates explicitly listed in Methods and Table 1 (treatment is the exposure).",
+  "n_vars": 21,
+  "n_T0": 19,
+  "n_T1": 2,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0952,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Female sex",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Diabetes",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Hyperlipidemia",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Coronary disease",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Ischemic stroke history",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Smoking status",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Alcohol abuse",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Preoperative mRS >2",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "History of multiple aneurysms",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Symptomatic aneurysm",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Aneurysm morphology",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Neck width",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Maximum height",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Middle diameter",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Parent artery diameter",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Branch incorporation",
+    "class": "T0",
+    "reason": "Pre-treatment baseline characteristic in the propensity model."
+   },
+   {
+    "name": "Adjunctive coiling",
+    "class": "T1",
+    "reason": "Procedural (treatment) detail decided/performed during the intervention."
+   },
+   {
+    "name": "Angiographic follow-up duration",
+    "class": "T1",
+    "reason": "Measured after treatment during follow-up."
+   }
+  ]
+ },
+ {
+  "pmid": "26869386",
+  "model_note": "Primary model = S-C-C risk score for neurological complications after UIA embolization (multivariable logistic regression; score items given in abstract).",
+  "n_vars": 3,
+  "n_T0": 3,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Aneurysm size >=10 mm",
+    "class": "T0",
+    "reason": "Aneurysm size from pre-treatment imaging ('variables in daily practice')."
+   },
+   {
+    "name": "Core areas (location)",
+    "class": "T0",
+    "reason": "Aneurysm location in core brain areas from pre-treatment imaging."
+   },
+   {
+    "name": "Cerebral ischemic comorbidity",
+    "class": "T0",
+    "reason": "Pre-existing comorbidity."
+   }
+  ]
+ },
+ {
+  "pmid": "37828549",
+  "model_note": "Primary model = dynamic online nomogram (full model) for in-hospital death: multivariable logistic regression retained Hunt-Hess grade, mFS grade, NIHSS score, blood glucose, and MNM.",
+  "n_vars": 5,
+  "n_T0": 5,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "Admission severity grade."
+   },
+   {
+    "name": "Modified Fisher grade",
+    "class": "T0",
+    "reason": "Admission CT grading."
+   },
+   {
+    "name": "NIHSS score",
+    "class": "T0",
+    "reason": "Assessed at admission."
+   },
+   {
+    "name": "Blood glucose",
+    "class": "T0",
+    "reason": "Admission blood sample."
+   },
+   {
+    "name": "MNM (neutrophil x monocyte count)",
+    "class": "T0",
+    "reason": "Calculated from admission blood samples."
+   }
+  ]
+ },
+ {
+  "pmid": "37034067",
+  "model_note": "Primary models = SAHIT+NAR and SAFIRE+NAR for 3-month mortality; SAHIT+NAR audited (7 SAHIT predictors + NAR). SAFIRE+NAR shares age, aneurysm size, Fisher, WFNS + NAR (all T0).",
+  "n_vars": 8,
+  "n_T0": 7,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.125,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Baseline demographic."
+   },
+   {
+    "name": "History of hypertension",
+    "class": "T0",
+    "reason": "Baseline comorbidity."
+   },
+   {
+    "name": "Aneurysm location (anterior/posterior)",
+    "class": "T0",
+    "reason": "From admission imaging."
+   },
+   {
+    "name": "Aneurysm size",
+    "class": "T0",
+    "reason": "From admission imaging."
+   },
+   {
+    "name": "Fisher grade",
+    "class": "T0",
+    "reason": "Admission CT grading."
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "Admission neurological grade."
+   },
+   {
+    "name": "Treatment (clip/coil/no treatment)",
+    "class": "T1",
+    "reason": "Treatment modality itself; decided/performed after the admission decision point."
+   },
+   {
+    "name": "NAR (neutrophil-to-albumin ratio)",
+    "class": "T0",
+    "reason": "From admission laboratory blood sample."
+   }
+  ]
+ },
+ {
+  "pmid": "35378822",
+  "model_note": "Primary model = XGBoost prognostic model for mortality and unfavorable functional outcome (GOS 1-3); inputs = variables enumerated in Data Collection (demographics/vitals, comorbidities, severity scores, aneurysm/IVH, admission labs, in-hospital complications).",
+  "n_vars": 18,
+  "n_T0": 15,
+  "n_T1": 0,
+  "n_POST": 3,
+  "n_U": 0,
+  "pavr": 0.1667,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "Systolic blood pressure (admission)",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "Diastolic blood pressure (admission)",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "Heart rate (admission)",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "Diabetes mellitus",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "GCS",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "mFisher grade",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "Intraventricular hemorrhage",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "Glucose (first admission sample)",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "Hemoglobin (first admission sample)",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "Platelet (first admission sample)",
+    "class": "T0",
+    "reason": "Admission demographic/vital/comorbidity/severity/imaging/lab variable per Data Collection."
+   },
+   {
+    "name": "Acute hydrocephalus",
+    "class": "POST",
+    "reason": "In-hospital complication listed under 'complications during hospitalization'."
+   },
+   {
+    "name": "Delayed cerebral ischemia",
+    "class": "POST",
+    "reason": "In-hospital complication (outcome descendant) used as predictor; top feature in the model."
+   },
+   {
+    "name": "Intracranial infection",
+    "class": "POST",
+    "reason": "In-hospital complication used as predictor."
+   }
+  ]
+ },
+ {
+  "pmid": "39487205",
+  "model_note": "Propensity score-adjusted analysis of early intraprocedural tirofiban vs heparin alone; PS covariates = baseline characteristics in Table 1 (tirofiban is the exposure).",
+  "n_vars": 12,
+  "n_T0": 9,
+  "n_T1": 3,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.25,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Baseline demographic."
+   },
+   {
+    "name": "Pre-procedural Hunt and Hess grade",
+    "class": "T0",
+    "reason": "Admission/pre-treatment severity grade."
+   },
+   {
+    "name": "Pre-existing intracerebral bleeding",
+    "class": "T0",
+    "reason": "From admission imaging."
+   },
+   {
+    "name": "Antiplatelet premedication",
+    "class": "T0",
+    "reason": "Pre-procedural medication status."
+   },
+   {
+    "name": "Anticoagulant premedication",
+    "class": "T0",
+    "reason": "Pre-procedural medication status."
+   },
+   {
+    "name": "Irregular morphology",
+    "class": "T0",
+    "reason": "From pre-treatment aneurysm imaging."
+   },
+   {
+    "name": "Neck size",
+    "class": "T0",
+    "reason": "From pre-treatment aneurysm imaging."
+   },
+   {
+    "name": "Aneurysm size",
+    "class": "T0",
+    "reason": "From pre-treatment aneurysm imaging."
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "From pre-treatment aneurysm imaging."
+   },
+   {
+    "name": "Pre-procedural EVD",
+    "class": "T1",
+    "reason": "EVD placement is post-admission management (DTAA rubric treats EVD as post-decision)."
+   },
+   {
+    "name": "Procedure time",
+    "class": "T1",
+    "reason": "Intraprocedural measure, unavailable before the intervention."
+   },
+   {
+    "name": "Delayed timing of treatment after SAH",
+    "class": "T1",
+    "reason": "Treatment timing determined by the treatment pathway after admission."
+   }
+  ]
+ },
+ {
+  "pmid": "41358665",
+  "model_note": "PRAEMIUM gradient-boosted-tree models predicting poor neurological outcome / new sensorimotor deficits / any adverse event at discharge after UIA microsurgery; input features = recorded baseline variables (paper: 'All features were measured preoperatively').",
+  "n_vars": 22,
+  "n_T0": 22,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Male sex",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Maximum aneurysm diameter",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Anatomic location",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Total number of aneurysms",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Multiple aneurysms treated during index session",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Calcification of wall or neck",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Aneurysm morphology",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Involvement of critical perforating/branch vessels",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Intraluminal thrombosis",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Previous SAH",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "mRS at admission",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Previous aneurysm treatment",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Anticoagulation/antiplatelet therapy",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Arterial hypertension",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "ASA grade",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "PHASES score",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "ELAPSS score",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "UIATS score favoring treatment",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "UIATS score favoring conservative management",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Surgical approach (minimally invasive vs standard)",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   },
+   {
+    "name": "Bypass performed",
+    "class": "T0",
+    "reason": "Paper states all features were measured preoperatively."
+   }
+  ]
+ },
+ {
+  "pmid": "36353134",
+  "model_note": "Two nomograms: (a) postoperative DCI predicted by Hunt-Hess grade + surgical method; (b) 6-month poor prognosis predicted by age, CRP, neutrophil, Hunt-Hess grade. Union of the two final models audited.",
+  "n_vars": 5,
+  "n_T0": 4,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.2,
+  "variables": [
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "Admission severity grade."
+   },
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Baseline demographic; 'at admission' per abstract."
+   },
+   {
+    "name": "CRP",
+    "class": "T0",
+    "reason": "Admission serum biomarker ('at admission' per abstract)."
+   },
+   {
+    "name": "Neutrophil count",
+    "class": "T0",
+    "reason": "Admission serum biomarker ('at admission' per abstract)."
+   },
+   {
+    "name": "Surgical method (interventional vs clipping)",
+    "class": "T1",
+    "reason": "Treatment modality itself, decided/performed after admission."
+   }
+  ]
+ },
+ {
+  "pmid": "41586290",
+  "model_note": "Propensity score-matched comparison of EVT vs IV tPA for distal medium vessel occlusions; PS covariates explicitly listed in Statistical Analysis (treatment is the exposure). (Stroke/DMVO study, not aneurysm/SAH.)",
+  "n_vars": 8,
+  "n_T0": 8,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Pre-treatment baseline covariate in the propensity model."
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "Pre-treatment baseline covariate in the propensity model."
+   },
+   {
+    "name": "Prestroke mRS",
+    "class": "T0",
+    "reason": "Pre-treatment baseline covariate in the propensity model."
+   },
+   {
+    "name": "Initial NIHSS score",
+    "class": "T0",
+    "reason": "Pre-treatment baseline covariate in the propensity model."
+   },
+   {
+    "name": "Stroke cause (etiology)",
+    "class": "T0",
+    "reason": "Pre-treatment baseline covariate in the propensity model."
+   },
+   {
+    "name": "Occlusion site",
+    "class": "T0",
+    "reason": "Pre-treatment baseline covariate in the propensity model."
+   },
+   {
+    "name": "DWI-ASPECTS",
+    "class": "T0",
+    "reason": "Pre-treatment baseline covariate in the propensity model."
+   },
+   {
+    "name": "Time from symptom recognition to hospital arrival",
+    "class": "T0",
+    "reason": "Pre-treatment baseline covariate in the propensity model."
+   }
+  ]
+ },
+ {
+  "pmid": "41303893",
+  "model_note": "Multivariate logistic regression model for EVD-associated infection in SAH; final model per Methods includes EVD duration, age, and comorbidity count (only EVD duration retained significance).",
+  "n_vars": 3,
+  "n_T0": 2,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.3333,
+  "variables": [
+   {
+    "name": "EVD duration",
+    "class": "T1",
+    "reason": "Duration of external ventricular drainage evolves during hospitalization after insertion; dominant predictor."
+   },
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Baseline demographic."
+   },
+   {
+    "name": "Comorbidity count",
+    "class": "T0",
+    "reason": "Pre-existing comorbidities."
+   }
+  ]
+ },
+ {
+  "pmid": "27583179",
+  "model_note": "Binary logistic regression outcome prediction model (Tirilazad DB, outcome GOS 3mo); final model = 4 main effects + 4 interaction terms",
+  "n_vars": 8,
+  "n_T0": 2,
+  "n_T1": 2,
+  "n_POST": 4,
+  "n_U": 0,
+  "pavr": 0.75,
+  "variables": [
+   {
+    "name": "admission neurological grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "time to surgery",
+    "class": "T1",
+    "reason": "interval from admission to surgery, known only after treatment"
+   },
+   {
+    "name": "post-admission stroke",
+    "class": "POST",
+    "reason": "in-hospital complication after admission"
+   },
+   {
+    "name": "fever 1 week post-admission x seizures",
+    "class": "T1",
+    "reason": "post-admission in-hospital events (interaction term)"
+   },
+   {
+    "name": "history of hepatic disease x cerebral edema",
+    "class": "POST",
+    "reason": "cerebral edema is a post-admission complication (interaction)"
+   },
+   {
+    "name": "history of hypertension x cerebral edema",
+    "class": "POST",
+    "reason": "cerebral edema is a post-admission complication (interaction)"
+   },
+   {
+    "name": "history of myocardial infarction x seizures",
+    "class": "POST",
+    "reason": "post-admission seizures complication (interaction)"
+   }
+  ]
+ },
+ {
+  "pmid": "28973260",
+  "model_note": "Logistic regression outcome prediction (post-ISAT surgical series); backward-eliminated model; simplified model kept only age+WFNS",
+  "n_vars": 6,
+  "n_T0": 6,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "patient age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "male gender",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "INR > 1.3",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "WBC > 10.5 x10^3/uL (leukocytosis)",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "hydrocephalus",
+    "class": "T0",
+    "reason": "on presentation/admission imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "29563892",
+  "model_note": "DCI prediction: mRMR feature selection + PLS classifier; final best model = baseline features + dictionary-learned physiologic time-series features (80 retained features from 10 raw channels)",
+  "n_vars": 10,
+  "n_T0": 5,
+  "n_T1": 5,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.5,
+  "variables": [
+   {
+    "name": "age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Hunt-Hess scale",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "modified Fisher scale",
+    "class": "T0",
+    "reason": "admission CT grading"
+   },
+   {
+    "name": "Glasgow Coma Scale",
+    "class": "T0",
+    "reason": "admission neurological status"
+   },
+   {
+    "name": "heart rate time-series features",
+    "class": "T1",
+    "reason": "ICU bedside monitoring after admission"
+   },
+   {
+    "name": "respiratory rate time-series features",
+    "class": "T1",
+    "reason": "ICU bedside monitoring after admission"
+   },
+   {
+    "name": "systolic BP time-series features",
+    "class": "T1",
+    "reason": "ICU bedside monitoring after admission"
+   },
+   {
+    "name": "diastolic BP time-series features",
+    "class": "T1",
+    "reason": "ICU bedside monitoring after admission"
+   },
+   {
+    "name": "oxygen saturation time-series features",
+    "class": "T1",
+    "reason": "ICU bedside monitoring after admission"
+   }
+  ]
+ },
+ {
+  "pmid": "30873104",
+  "model_note": "WAP risk score (WFNS-Age-Pupillary reactivity) for poor outcome at 12 mo in poor-grade aSAH; final multivariate model IV additionally included modified Fisher grade and treatment modality",
+  "n_vars": 3,
+  "n_T0": 3,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "WFNS grade (IV vs V)",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "age (3 categories)",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "pupillary reactivity",
+    "class": "T0",
+    "reason": "admission clinical examination"
+   }
+  ]
+ },
+ {
+  "pmid": "31407513",
+  "model_note": "EDCI risk score for DCI (logistic regression, predictors available within 72 h of aSAH)",
+  "n_vars": 4,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "high WFNS grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "high modified Fisher scale",
+    "class": "T0",
+    "reason": "admission CT grading"
+   },
+   {
+    "name": "high SEBES (early brain edema score)",
+    "class": "T0",
+    "reason": "initial CT within 72 h"
+   },
+   {
+    "name": "intraventricular hemorrhage",
+    "class": "T0",
+    "reason": "initial CT finding"
+   }
+  ]
+ },
+ {
+  "pmid": "32113481",
+  "model_note": "Gradient boosting prediction score for the ruptured aneurysm in MIA patients; final aneurysm-specific score uses size, shape, location (patient-level covariates age, smoking, HTN, aneurysm counts also entered the model)",
+  "n_vars": 3,
+  "n_T0": 3,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "aneurysm size",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "aneurysm shape (regular/irregular)",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "aneurysm location",
+    "class": "T0",
+    "reason": "admission imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "32332844",
+  "model_note": "XGBoost intracranial aneurysm risk prediction from national health-screening data (best of LR/RF/XGB/DNN); all 21 screening variables",
+  "n_vars": 21,
+  "n_T0": 21,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "age",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "sex",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "BMI",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "waist circumference",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "systolic BP",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "diastolic BP",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "fasting blood sugar",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "total cholesterol",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "HDL",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "LDL",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "triglyceride",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "hemoglobin",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "creatinine",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "GGT",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "AST",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "ALT",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "smoking status",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "family history of stroke",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "family history of hypertension",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "family history of heart disease",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   },
+   {
+    "name": "family history of diabetes",
+    "class": "T0",
+    "reason": "health-screening data, available at prediction time"
+   }
+  ]
+ },
+ {
+  "pmid": "32642833",
+  "model_note": "ML prediction of shunt-dependent hydrocephalus after aSAH; best/primary model = distributed random forest with 21 variables after recursive feature elimination",
+  "n_vars": 21,
+  "n_T0": 13,
+  "n_T1": 5,
+  "n_POST": 3,
+  "n_U": 0,
+  "pavr": 0.381,
+  "variables": [
+   {
+    "name": "posttreatment bicaudate index",
+    "class": "T1",
+    "reason": "postoperative serial CT measurement"
+   },
+   {
+    "name": "EVD placement",
+    "class": "T1",
+    "reason": "post-admission treatment/monitoring"
+   },
+   {
+    "name": "days with EVD",
+    "class": "T1",
+    "reason": "duration of post-admission EVD treatment"
+   },
+   {
+    "name": "NIHSS on admission",
+    "class": "T0",
+    "reason": "admission neurological status"
+   },
+   {
+    "name": "Fisher score",
+    "class": "T0",
+    "reason": "admission CT grading"
+   },
+   {
+    "name": "IVH sum score (preoperative)",
+    "class": "T0",
+    "reason": "admission CT"
+   },
+   {
+    "name": "other infections (postoperative)",
+    "class": "POST",
+    "reason": "post-treatment in-hospital complication"
+   },
+   {
+    "name": "IVH on admission",
+    "class": "T0",
+    "reason": "admission CT finding"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "age at SAH",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "mRS on admission",
+    "class": "T0",
+    "reason": "admission functional status"
+   },
+   {
+    "name": "DCI",
+    "class": "POST",
+    "reason": "in-hospital complication used as predictor"
+   },
+   {
+    "name": "aneurysm location",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "KPS on admission",
+    "class": "T0",
+    "reason": "admission functional status"
+   },
+   {
+    "name": "motor NIHSS on admission",
+    "class": "T0",
+    "reason": "admission neurological status"
+   },
+   {
+    "name": "treatment timing from symptom onset",
+    "class": "T1",
+    "reason": "characteristic of treatment delivery"
+   },
+   {
+    "name": "fever onset (posttreatment)",
+    "class": "POST",
+    "reason": "post-treatment in-hospital complication"
+   },
+   {
+    "name": "posttreatment ICU need",
+    "class": "T1",
+    "reason": "post-treatment care variable"
+   },
+   {
+    "name": "ICH on admission",
+    "class": "T0",
+    "reason": "admission CT finding"
+   },
+   {
+    "name": "ASA score",
+    "class": "T0",
+    "reason": "preoperative comorbidity class"
+   }
+  ]
+ },
+ {
+  "pmid": "32990362",
+  "model_note": "Elastic-net logistic regression predicting in-hospital death/hospice from first-24h EHR data (Scenario 1); final model kept 26 of 185 predictors, full list only in figure/supplement - 9 named in text, 17 not enumerated",
+  "n_vars": 26,
+  "n_T0": 1,
+  "n_T1": 8,
+  "n_POST": 0,
+  "n_U": 17,
+  "pavr": 0.9615,
+  "variables": [
+   {
+    "name": "Glasgow coma score",
+    "class": "T0",
+    "reason": "initial neurological status in first 24 h"
+   },
+   {
+    "name": "glucose (lab)",
+    "class": "T1",
+    "reason": "in-hospital lab during first 24 h"
+   },
+   {
+    "name": "anion gap (lab)",
+    "class": "T1",
+    "reason": "in-hospital lab during first 24 h"
+   },
+   {
+    "name": "renal function labs",
+    "class": "T1",
+    "reason": "in-hospital lab during first 24 h"
+   },
+   {
+    "name": "serum osmolality",
+    "class": "T1",
+    "reason": "in-hospital lab during first 24 h"
+   },
+   {
+    "name": "Braden scale",
+    "class": "T1",
+    "reason": "in-hospital nursing assessment"
+   },
+   {
+    "name": "mannitol use",
+    "class": "T1",
+    "reason": "in-hospital medication"
+   },
+   {
+    "name": "clipping procedure (3-level)",
+    "class": "T1",
+    "reason": "treatment/procedure during first 24 h"
+   },
+   {
+    "name": "vasopressor treatment",
+    "class": "T1",
+    "reason": "in-hospital medication (DCI treatment)"
+   },
+   {
+    "name": "unnamed EHR predictor 1",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 2",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 3",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 4",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 5",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 6",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 7",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 8",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 9",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 10",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 11",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 12",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 13",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 14",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 15",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 16",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   },
+   {
+    "name": "unnamed EHR predictor 17",
+    "class": "U",
+    "reason": "among 26 retained predictors; individual names only in supplement"
+   }
+  ]
+ },
+ {
+  "pmid": "33115300",
+  "model_note": "Nomogram for AKI after intracranial aneurysm clipping; multivariate logistic model predictors incorporated into nomogram",
+  "n_vars": 5,
+  "n_T0": 5,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "eGFR",
+    "class": "T0",
+    "reason": "preoperative lab"
+   },
+   {
+    "name": "HDL",
+    "class": "T0",
+    "reason": "preoperative lab"
+   },
+   {
+    "name": "prothrombin time",
+    "class": "T0",
+    "reason": "preoperative lab"
+   },
+   {
+    "name": "aneurysm ruptured before surgery",
+    "class": "T0",
+    "reason": "status at admission"
+   },
+   {
+    "name": "aneurysm diameter >= 10 mm",
+    "class": "T0",
+    "reason": "preoperative imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "33192969",
+  "model_note": "Random forest prediction of outcome at discharge after ruptured ACoA aneurysm; features from admission clinical variables + aneurysm morphology; independent predictors age, ventilated status, WFNS, Fisher",
+  "n_vars": 4,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "ventilated breathing status",
+    "class": "T0",
+    "reason": "admission clinical examination"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "Fisher grade",
+    "class": "T0",
+    "reason": "admission CT grading"
+   }
+  ]
+ },
+ {
+  "pmid": "33408908",
+  "model_note": "Deep learning (Prediction One) SAH outcome model using 28 variables acquired at admission; only 10 variables named in text (tables are images); 18 not individually enumerated",
+  "n_vars": 28,
+  "n_T0": 9,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 18,
+  "pavr": 0.6786,
+  "variables": [
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "treatment strategy (conservative vs other)",
+    "class": "T1",
+    "reason": "treatment decision/modality"
+   },
+   {
+    "name": "size of aneurysm",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "temporal muscle area",
+    "class": "T0",
+    "reason": "admission measurement"
+   },
+   {
+    "name": "weight",
+    "class": "T0",
+    "reason": "admission demographic"
+   },
+   {
+    "name": "height",
+    "class": "T0",
+    "reason": "admission demographic"
+   },
+   {
+    "name": "glucose level",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "systolic blood pressure",
+    "class": "T0",
+    "reason": "admission vital sign"
+   },
+   {
+    "name": "triglyceride level",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "lymphocyte count",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "unnamed admission variable 1",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 2",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 3",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 4",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 5",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 6",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 7",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 8",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 9",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 10",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 11",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 12",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 13",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 14",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 15",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 16",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 17",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   },
+   {
+    "name": "unnamed admission variable 18",
+    "class": "U",
+    "reason": "paper states all 28 variables acquired at admission but does not list them"
+   }
+  ]
+ },
+ {
+  "pmid": "33424738",
+  "model_note": "XGBoost aneurysm rupture risk (best of SVM/ANN/XGB/LR); model input = univariably significant clinical/lifestyle/laboratory/morphology variables",
+  "n_vars": 14,
+  "n_T0": 14,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "female sex",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "hypertension",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "smoking",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "alcohol consumption",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "intensive physical activity",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "triglyceride level",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "homocysteine",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "aneurysm size",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "vessel angle",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "size ratio",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "aspect ratio",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "multiplicity",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "aneurysm location (incl. ICA)",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   },
+   {
+    "name": "aneurysm shape (daughter sac/multilobulated)",
+    "class": "T0",
+    "reason": "patient history, lab, or admission imaging morphology"
+   }
+  ]
+ },
+ {
+  "pmid": "33474607",
+  "model_note": "ML comparison of scores for aSAH outcome; primary model = combined clinico-radiographic admission feature set (CatBoost tree boosting best, AUC 0.78)",
+  "n_vars": 10,
+  "n_T0": 10,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "age",
+    "class": "T0",
+    "reason": "explicitly available on patient admission"
+   },
+   {
+    "name": "sex",
+    "class": "T0",
+    "reason": "explicitly available on patient admission"
+   },
+   {
+    "name": "GCS at admission",
+    "class": "T0",
+    "reason": "explicitly available on patient admission"
+   },
+   {
+    "name": "pupil status",
+    "class": "T0",
+    "reason": "explicitly available on patient admission"
+   },
+   {
+    "name": "presence of IVH",
+    "class": "T0",
+    "reason": "explicitly available on patient admission"
+   },
+   {
+    "name": "presence of ICH",
+    "class": "T0",
+    "reason": "explicitly available on patient admission"
+   },
+   {
+    "name": "midline shift > 5 mm",
+    "class": "T0",
+    "reason": "explicitly available on patient admission"
+   },
+   {
+    "name": "presence of SDH",
+    "class": "T0",
+    "reason": "explicitly available on patient admission"
+   },
+   {
+    "name": "aneurysm localization (anterior circulation)",
+    "class": "T0",
+    "reason": "explicitly available on patient admission"
+   },
+   {
+    "name": "BNI score",
+    "class": "T0",
+    "reason": "explicitly available on patient admission"
+   }
+  ]
+ },
+ {
+  "pmid": "33519680",
+  "model_note": "Clinical-morphological nomogram for instability stratification of small (<7 mm) intracranial aneurysms",
+  "n_vars": 5,
+  "n_T0": 5,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "aneurysm location",
+    "class": "T0",
+    "reason": "from 3D-DSA imaging / clinical data at assessment"
+   },
+   {
+    "name": "irregularity",
+    "class": "T0",
+    "reason": "from 3D-DSA imaging / clinical data at assessment"
+   },
+   {
+    "name": "sidewall/bifurcation type",
+    "class": "T0",
+    "reason": "from 3D-DSA imaging / clinical data at assessment"
+   },
+   {
+    "name": "flow angle",
+    "class": "T0",
+    "reason": "from 3D-DSA imaging / clinical data at assessment"
+   },
+   {
+    "name": "height-to-width ratio",
+    "class": "T0",
+    "reason": "from 3D-DSA imaging / clinical data at assessment"
+   }
+  ]
+ },
+ {
+  "pmid": "33598347",
+  "model_note": "no variable list - DL model (Prediction One) for daily stroke occurrence used 221 meteorological/calendar predictors described only as categories, never individually enumerated",
+  "n_vars": 0,
+  "n_T0": 0,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": []
+ },
+ {
+  "pmid": "33831086",
+  "model_note": "Nomogram for thromboembolic events after coil embolization of UIA; primary model = clinical variables + preoperative PRU (clopidogrel response)",
+  "n_vars": 6,
+  "n_T0": 5,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.1667,
+  "variables": [
+   {
+    "name": "age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "aneurysm location",
+    "class": "T0",
+    "reason": "preoperative imaging"
+   },
+   {
+    "name": "aneurysm dome size",
+    "class": "T0",
+    "reason": "preoperative imaging"
+   },
+   {
+    "name": "aneurysm neck size",
+    "class": "T0",
+    "reason": "preoperative imaging"
+   },
+   {
+    "name": "preoperative PRU value",
+    "class": "T0",
+    "reason": "preoperative clopidogrel response test"
+   },
+   {
+    "name": "treatment technique (simple/balloon-/stent-assisted coiling)",
+    "class": "T1",
+    "reason": "treatment modality itself"
+   }
+  ]
+ },
+ {
+  "pmid": "34385967",
+  "model_note": "Perioperative nomogram with serum free fatty acids for 3-month poor outcome after endovascular treatment of aSAH",
+  "n_vars": 5,
+  "n_T0": 5,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "age",
+    "class": "T0",
+    "reason": "admission clinical/laboratory variable"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "admission clinical/laboratory variable"
+   },
+   {
+    "name": "modified Fisher scale",
+    "class": "T0",
+    "reason": "admission clinical/laboratory variable"
+   },
+   {
+    "name": "posterior circulation aneurysm",
+    "class": "T0",
+    "reason": "admission clinical/laboratory variable"
+   },
+   {
+    "name": "serum FFA on admission",
+    "class": "T0",
+    "reason": "admission clinical/laboratory variable"
+   }
+  ]
+ },
+ {
+  "pmid": "34512505",
+  "model_note": "Dynamic web nomogram for unfavorable prognosis after aSAH; LASSO + multivariable logistic selected 3 predictors (from 21 candidates)",
+  "n_vars": 3,
+  "n_T0": 2,
+  "n_T1": 0,
+  "n_POST": 1,
+  "n_U": 0,
+  "pavr": 0.3333,
+  "variables": [
+   {
+    "name": "NLR on admission",
+    "class": "T0",
+    "reason": "admission laboratory result"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "delayed cerebral ischemia",
+    "class": "POST",
+    "reason": "in-hospital complication used as predictor"
+   }
+  ]
+ },
+ {
+  "pmid": "34512523",
+  "model_note": "Nomogram for postoperative tracheostomy need after aSAH; primary model = Model B (best AUC): age, NLR, WFNS, BNI (operation time only univariate)",
+  "n_vars": 4,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "age >= 60 years",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "high NLR",
+    "class": "T0",
+    "reason": "admission laboratory result"
+   },
+   {
+    "name": "high WFNS grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "high BNI grade",
+    "class": "T0",
+    "reason": "admission CT clot burden"
+   }
+  ]
+ },
+ {
+  "pmid": "34912282",
+  "model_note": "AutoML (Extra-Trees feature selection + gradient boosting) for complete occlusion at follow-up after endovascular treatment; 49 candidate features entered, final selected subset not reported; statistical LR model retained aneurysm size, SAC, posterior circulation",
+  "n_vars": 49,
+  "n_T0": 44,
+  "n_T1": 4,
+  "n_POST": 1,
+  "n_U": 0,
+  "pavr": 0.102,
+  "variables": [
+   {
+    "name": "gender",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "age",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "dizzy",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "headache",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "nausea",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "vomit",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "alcohol",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "smoking",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "labor work",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "lack of sleep",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "height",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "weight",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "systolic BP",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "diastolic BP",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "glucose",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "GHb",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "WBC",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "platelet",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "triglyceride",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "cholesterol",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "LDL",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "HDL",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "fibrinogen",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "APTT",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "PT",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "homocysteine",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "multiple aneurysms",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "rupture status",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "hypertension",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "ICA location",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "MCA location",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "ACA/AComA location",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "PComA location",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "posterior circulation location",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "irregular shape",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "aneurysm size",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "sac width",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "sac height",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "neck width",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "vessel angle",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "parent artery diameter",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "size ratio",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "aspect ratio",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "previous SAH",
+    "class": "T0",
+    "reason": "pre-treatment patient/aneurysm characteristic"
+   },
+   {
+    "name": "stent-assisted coiling (SAC)",
+    "class": "T1",
+    "reason": "treatment modality itself"
+   },
+   {
+    "name": "flow diverter (FD)",
+    "class": "T1",
+    "reason": "treatment modality itself"
+   },
+   {
+    "name": "neck metal coverage",
+    "class": "T1",
+    "reason": "device/procedure-related variable"
+   },
+   {
+    "name": "post-procedure angiographic occlusion",
+    "class": "T1",
+    "reason": "post-treatment imaging result"
+   },
+   {
+    "name": "mRS",
+    "class": "POST",
+    "reason": "functional outcome scale used as predictor"
+   }
+  ]
+ },
+ {
+  "pmid": "34988173",
+  "model_note": "Nomogram for DCI after aSAH using early (within 24 h of onset) platelet parameters and modified Fisher grade",
+  "n_vars": 5,
+  "n_T0": 5,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "modified Fisher grade",
+    "class": "T0",
+    "reason": "admission lab within 24 h of onset"
+   },
+   {
+    "name": "RBC count",
+    "class": "T0",
+    "reason": "admission lab within 24 h of onset"
+   },
+   {
+    "name": "platelet count (PLT)",
+    "class": "T0",
+    "reason": "admission lab within 24 h of onset"
+   },
+   {
+    "name": "mean platelet volume (MPV)",
+    "class": "T0",
+    "reason": "admission lab within 24 h of onset"
+   },
+   {
+    "name": "platelet distribution width (PDW)",
+    "class": "T0",
+    "reason": "admission lab within 24 h of onset"
+   }
+  ]
+ },
+ {
+  "pmid": "35227316",
+  "model_note": "External validation of clinical+morphology nomogram for rebleeding of ruptured aneurysms after admission (nomogram: hypertension, bifurcation, irregular shape, AR; Cox model confirmed hypertension, bifurcation, AR)",
+  "n_vars": 4,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "hypertension",
+    "class": "T0",
+    "reason": "admission clinical status / aneurysm morphology on admission imaging"
+   },
+   {
+    "name": "bifurcation site",
+    "class": "T0",
+    "reason": "admission clinical status / aneurysm morphology on admission imaging"
+   },
+   {
+    "name": "irregular shape",
+    "class": "T0",
+    "reason": "admission clinical status / aneurysm morphology on admission imaging"
+   },
+   {
+    "name": "aspect ratio (AR)",
+    "class": "T0",
+    "reason": "admission clinical status / aneurysm morphology on admission imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "35250455",
+  "model_note": "KNN classifier (best) on 'sigmoid' multidimensional feature subset (24 features: 9 radiomics, morphological/curvature, 2 deep-learning; sex and age dropped) for aneurysm rupture status; individual feature names only in Supplementary Table 1 - all image-derived",
+  "n_vars": 3,
+  "n_T0": 3,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "radiomics features (9 retained of 107)",
+    "class": "T0",
+    "reason": "derived from admission angiographic images"
+   },
+   {
+    "name": "morphological/curvature features (retained subset of 25)",
+    "class": "T0",
+    "reason": "derived from 3D aneurysm models of admission imaging"
+   },
+   {
+    "name": "deep learning features (2, EfficientNet-B0)",
+    "class": "T0",
+    "reason": "learned from admission angiographic images"
+   }
+  ]
+ },
+ {
+  "pmid": "35359648",
+  "model_note": "LASSO regression for DCI in elderly aSAH (recommended over tree models); 23 admission features reduced to 2 retained predictors",
+  "n_vars": 2,
+  "n_T0": 1,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.5,
+  "variables": [
+   {
+    "name": "CT value of subarachnoid clot (HU)",
+    "class": "T0",
+    "reason": "admission CT quantitative measure"
+   },
+   {
+    "name": "aneurysm treatment method (clipping vs coiling)",
+    "class": "T1",
+    "reason": "treatment modality itself"
+   }
+  ]
+ },
+ {
+  "pmid": "35528813",
+  "model_note": "VINODH score for cerebral infarction after anterior circulation aneurysm rupture treated by clipping; final logistic model / score with 4 predictors",
+  "n_vars": 4,
+  "n_T0": 3,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.25,
+  "variables": [
+   {
+    "name": "Fisher grade (poor 3-4)",
+    "class": "T0",
+    "reason": "admission CT grading"
+   },
+   {
+    "name": "female gender",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "hydrocephalus requiring CSF diversion",
+    "class": "T1",
+    "reason": "CSF diversion is a post-admission treatment"
+   },
+   {
+    "name": "WFNS score (poor 4-5)",
+    "class": "T0",
+    "reason": "admission grading"
+   }
+  ]
+ },
+ {
+  "pmid": "35581969",
+  "model_note": "Nomogram for symptomatic cerebral vasospasm (SCVS) after aSAH; multivariate logistic model with 6 independent risk factors",
+  "n_vars": 6,
+  "n_T0": 6,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "hypertension",
+    "class": "T0",
+    "reason": "admission clinical/lab variable"
+   },
+   {
+    "name": "Hunt-Hess grade IV-V",
+    "class": "T0",
+    "reason": "admission clinical/lab variable"
+   },
+   {
+    "name": "merged IVH",
+    "class": "T0",
+    "reason": "admission clinical/lab variable"
+   },
+   {
+    "name": "modified Fisher grade IV-V",
+    "class": "T0",
+    "reason": "admission clinical/lab variable"
+   },
+   {
+    "name": "high triglyceride level",
+    "class": "T0",
+    "reason": "admission clinical/lab variable"
+   },
+   {
+    "name": "SIRI (systemic inflammation response index)",
+    "class": "T0",
+    "reason": "admission clinical/lab variable"
+   }
+  ]
+ },
+ {
+  "pmid": "35645777",
+  "model_note": "Nomogram for rupture risk of small (<=5 mm) intracranial aneurysms; multivariable logistic predictors",
+  "n_vars": 8,
+  "n_T0": 8,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "systolic BP at admission",
+    "class": "T0",
+    "reason": "clinical measurement or aneurysm morphology at assessment"
+   },
+   {
+    "name": "daughter sac",
+    "class": "T0",
+    "reason": "clinical measurement or aneurysm morphology at assessment"
+   },
+   {
+    "name": "bottle-neck ratio",
+    "class": "T0",
+    "reason": "clinical measurement or aneurysm morphology at assessment"
+   },
+   {
+    "name": "MCA location",
+    "class": "T0",
+    "reason": "clinical measurement or aneurysm morphology at assessment"
+   },
+   {
+    "name": "Acom location",
+    "class": "T0",
+    "reason": "clinical measurement or aneurysm morphology at assessment"
+   },
+   {
+    "name": "Pcom location",
+    "class": "T0",
+    "reason": "clinical measurement or aneurysm morphology at assessment"
+   },
+   {
+    "name": "cerebro-cardiovascular complications",
+    "class": "T0",
+    "reason": "clinical measurement or aneurysm morphology at assessment"
+   },
+   {
+    "name": "multiple aneurysms",
+    "class": "T0",
+    "reason": "clinical measurement or aneurysm morphology at assessment"
+   }
+  ]
+ },
+ {
+  "pmid": "35677817",
+  "model_note": "Random forest (best of RLR/SVM/RF/MESA) prognostic model for aSAH after endovascular treatment, using 18 admission baseline variables (DCI tested only in sensitivity analysis, not in final model)",
+  "n_vars": 18,
+  "n_T0": 17,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 1,
+  "pavr": 0.0556,
+  "variables": [
+   {
+    "name": "age",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "sex",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "hypertension",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "diabetes mellitus",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "coronary heart disease",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "smoking history",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "acute hydrocephalus",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "modified Fisher grade",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "aneurysm size",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "neck size",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "dome-to-neck ratio",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "aneurysm location",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "parent artery bifurcation configuration",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "multiple aneurysms",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "irregular shape",
+    "class": "T0",
+    "reason": "baseline/admission variable"
+   },
+   {
+    "name": "pneumonia (comorbidity)",
+    "class": "U",
+    "reason": "listed among baseline comorbidities but onset timing (pre- vs post-admission) not specified"
+   }
+  ]
+ },
+ {
+  "pmid": "35747431",
+  "model_note": "Nomogram for delayed cerebral infarction after ruptured aneurysm clipping; 3 predictors in final model",
+  "n_vars": 3,
+  "n_T0": 1,
+  "n_T1": 1,
+  "n_POST": 1,
+  "n_U": 0,
+  "pavr": 0.6667,
+  "variables": [
+   {
+    "name": "small aneurysm",
+    "class": "T0",
+    "reason": "preoperative imaging"
+   },
+   {
+    "name": "intraoperative aneurysm rupture",
+    "class": "T1",
+    "reason": "intraoperative event during surgery"
+   },
+   {
+    "name": "cerebral vasospasm",
+    "class": "POST",
+    "reason": "postoperative complication used as predictor"
+   }
+  ]
+ },
+ {
+  "pmid": "37596512",
+  "model_note": "ML (NB/MLP/CatBoost best) for shunt-dependent hydrocephalus after aSAH; audited final feature set incl. 14-day CSF drainage (run 4, best test AUC 0.89); earlier run-3 admission-only set also presented",
+  "n_vars": 10,
+  "n_T0": 9,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic, available at admission"
+   },
+   {
+    "name": "GCS",
+    "class": "T0",
+    "reason": "admission clinical grading"
+   },
+   {
+    "name": "Hunt & Hess score",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "Presence of acute hydrocephalus",
+    "class": "T0",
+    "reason": "admission CT finding"
+   },
+   {
+    "name": "Intraventricular hemorrhage",
+    "class": "T0",
+    "reason": "admission CT finding"
+   },
+   {
+    "name": "Intracerebral bleeding",
+    "class": "T0",
+    "reason": "admission CT finding"
+   },
+   {
+    "name": "BNI score",
+    "class": "T0",
+    "reason": "included in the early admission-data feature set (run 3)"
+   },
+   {
+    "name": "CRP",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "Glucose",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "CSF volume drained within first 14 days",
+    "class": "T1",
+    "reason": "external drainage volume accumulated after treatment/decision point (late feature added in run 4)"
+   }
+  ],
+  "pavr": 0.1
+ },
+ {
+  "pmid": "37609653",
+  "model_note": "Logistic-regression nomogram for lower-extremity DVT after EVT of ruptured intracranial aneurysm; 6 final predictors (Table 2)",
+  "n_vars": 6,
+  "n_T0": 5,
+  "n_T1": 0,
+  "n_POST": 1,
+  "n_U": 0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "GCS",
+    "class": "T0",
+    "reason": "'Glasgow Coma Scale...on admission' per data-collection section"
+   },
+   {
+    "name": "Albumin",
+    "class": "T0",
+    "reason": "'laboratory examination on admission' per data-collection section"
+   },
+   {
+    "name": "D-dimer",
+    "class": "T0",
+    "reason": "'laboratory examination on admission' per data-collection section"
+   },
+   {
+    "name": "MCA aneurysm",
+    "class": "T0",
+    "reason": "aneurysm location from admission imaging"
+   },
+   {
+    "name": "Delayed cerebral ischemia (DCI)",
+    "class": "POST",
+    "reason": "post-treatment ischemic complication (with timing-to-DCI ~day 6), i.e., outcome descendant used as predictor"
+   }
+  ],
+  "pavr": 0.1667
+ },
+ {
+  "pmid": "37626541",
+  "model_note": "MLR-based dynamic nomograms for 1-yr poor outcome (mRS 3-6) after coiling; audited the FINAL post-operative nomogram (best C-stat 0.895); a pre-operative nomogram (4 admission variables only) is also presented",
+  "n_vars": 9,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 5,
+  "n_U": 0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Posterior circulation location",
+    "class": "T0",
+    "reason": "aneurysm location from admission imaging"
+   },
+   {
+    "name": "Aneurysm size",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "GCS on admission",
+    "class": "T0",
+    "reason": "admission clinical grading"
+   },
+   {
+    "name": "Aneurysm rebleeding",
+    "class": "POST",
+    "reason": "post-treatment complication (rebleed after coiling)"
+   },
+   {
+    "name": "Hydrocephalus",
+    "class": "POST",
+    "reason": "post-operative complication"
+   },
+   {
+    "name": "DCI",
+    "class": "POST",
+    "reason": "post-treatment ischemic complication"
+   },
+   {
+    "name": "Cerebral vasospasm (CVS)",
+    "class": "POST",
+    "reason": "post-treatment complication"
+   },
+   {
+    "name": "Respiratory tract infection (RTI)",
+    "class": "POST",
+    "reason": "post-operative complication"
+   }
+  ],
+  "pavr": 0.5556
+ },
+ {
+  "pmid": "37662499",
+  "model_note": "Prospective biomarker study; primary prognosis prediction model for 6-mo unfavorable GOSE = serum sestrin2 + Hunt-Hess + modified Fisher (independent predictors in forced multivariable logistic model); a parallel DCI model uses the same 3 predictors",
+  "n_vars": 3,
+  "n_T0": 3,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "variables": [
+   {
+    "name": "Serum sestrin2",
+    "class": "T0",
+    "reason": "measured at admission ('serum sestrin2 levels were measured...at admission')"
+   },
+   {
+    "name": "Hunt-Hess score",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "Modified Fisher score",
+    "class": "T0",
+    "reason": "admission CT grading"
+   }
+  ],
+  "pavr": 0.0
+ },
+ {
+  "pmid": "37670075",
+  "model_note": "External validation of a previously developed ML risk score for intracranial aneurysm prevalence at health screening; predictor list = health-screening inputs of the AI model (Table 1, CNUHH data); all measured at the screening visit",
+  "n_vars": 20,
+  "n_T0": 20,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "variables": [
+   {
+    "name": "Age group",
+    "class": "T0",
+    "reason": "demographic at screening visit"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "demographic at screening visit"
+   },
+   {
+    "name": "BMI",
+    "class": "T0",
+    "reason": "measured at health screening"
+   },
+   {
+    "name": "Waist circumference",
+    "class": "T0",
+    "reason": "measured at health screening"
+   },
+   {
+    "name": "Systolic BP",
+    "class": "T0",
+    "reason": "measured at health screening"
+   },
+   {
+    "name": "Diastolic BP",
+    "class": "T0",
+    "reason": "measured at health screening"
+   },
+   {
+    "name": "Glucose",
+    "class": "T0",
+    "reason": "screening lab"
+   },
+   {
+    "name": "Total cholesterol",
+    "class": "T0",
+    "reason": "screening lab"
+   },
+   {
+    "name": "LDL cholesterol",
+    "class": "T0",
+    "reason": "screening lab"
+   },
+   {
+    "name": "HDL cholesterol",
+    "class": "T0",
+    "reason": "screening lab"
+   },
+   {
+    "name": "Triglyceride",
+    "class": "T0",
+    "reason": "screening lab"
+   },
+   {
+    "name": "Hemoglobin",
+    "class": "T0",
+    "reason": "screening lab"
+   },
+   {
+    "name": "Creatinine",
+    "class": "T0",
+    "reason": "screening lab"
+   },
+   {
+    "name": "AST",
+    "class": "T0",
+    "reason": "screening lab"
+   },
+   {
+    "name": "ALT",
+    "class": "T0",
+    "reason": "screening lab"
+   },
+   {
+    "name": "GGT",
+    "class": "T0",
+    "reason": "screening lab"
+   },
+   {
+    "name": "Stroke (history)",
+    "class": "T0",
+    "reason": "pre-existing condition at screening"
+   },
+   {
+    "name": "Diabetes mellitus",
+    "class": "T0",
+    "reason": "comorbidity at screening"
+   },
+   {
+    "name": "Family history: heart disease",
+    "class": "T0",
+    "reason": "history at screening"
+   },
+   {
+    "name": "Family history: hypertension",
+    "class": "T0",
+    "reason": "history at screening"
+   }
+  ],
+  "pavr": 0.0
+ },
+ {
+  "pmid": "37745673",
+  "model_note": "LASSO+logistic nomogram for postoperative pneumonia after aSAH surgery; 6 final predictors (Table 4)",
+  "n_vars": 6,
+  "n_T0": 2,
+  "n_T1": 1,
+  "n_POST": 1,
+  "n_U": 2,
+  "variables": [
+   {
+    "name": "GCS",
+    "class": "T0",
+    "reason": "admission clinical grading (baseline characteristic)"
+   },
+   {
+    "name": "Smoking",
+    "class": "T0",
+    "reason": "pre-admission history"
+   },
+   {
+    "name": "Mechanical ventilation time (MVT)",
+    "class": "T1",
+    "reason": "ventilation duration, measured post-operatively (<96h vs >=96h)"
+   },
+   {
+    "name": "DCI",
+    "class": "POST",
+    "reason": "post-treatment ischemic complication used as predictor"
+   },
+   {
+    "name": "Albumin",
+    "class": "U",
+    "reason": "perioperative lab; paper gives no measurement timing"
+   },
+   {
+    "name": "CRP",
+    "class": "U",
+    "reason": "perioperative lab ('monitoring serum CRP levels'); no explicit measurement timing"
+   }
+  ],
+  "pavr": 0.6667
+ },
+ {
+  "pmid": "37800799",
+  "model_note": "Cox-based nomogram for long-term overall survival after ruptured IA (primary prediction model, C-index 0.766, Table 9); a separate short-term-poor-outcome logistic nomogram (GCS, age, ABO, diabetes, Hunt-Hess, SBP, WBC, Ca - all admission variables) also built",
+  "n_vars": 6,
+  "n_T0": 5,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "variables": [
+   {
+    "name": "Age (>60 y)",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Intervention (clipping / endovascular / conservative)",
+    "class": "T1",
+    "reason": "treatment modality itself, decided and applied after admission"
+   },
+   {
+    "name": "Rupture times (multiple ruptured IAs)",
+    "class": "T0",
+    "reason": "event history at presentation"
+   },
+   {
+    "name": "Fisher grade",
+    "class": "T0",
+    "reason": "admission CT grading"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "admission grading"
+   }
+  ],
+  "pavr": 0.1667
+ },
+ {
+  "pmid": "37842571",
+  "model_note": "Clinical-radscore (C-R) nomogram for IA rupture risk; final nomogram has 8 predictors: 2 CTA radiological features + 5 peripheral-blood inflammatory markers + radscore",
+  "n_vars": 8,
+  "n_T0": 8,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "variables": [
+   {
+    "name": "Irregular shape",
+    "class": "T0",
+    "reason": "aneurysm morphology from admission CTA"
+   },
+   {
+    "name": "Proximal diameter of parent artery",
+    "class": "T0",
+    "reason": "admission CTA measurement"
+   },
+   {
+    "name": "Neutrophil percentage",
+    "class": "T0",
+    "reason": "admission peripheral-blood differential count"
+   },
+   {
+    "name": "Lymphocyte percentage",
+    "class": "T0",
+    "reason": "admission peripheral-blood differential count"
+   },
+   {
+    "name": "Monocyte percentage",
+    "class": "T0",
+    "reason": "admission peripheral-blood differential count"
+   },
+   {
+    "name": "Eosinophil percentage",
+    "class": "T0",
+    "reason": "admission peripheral-blood differential count"
+   },
+   {
+    "name": "hs-CRP",
+    "class": "T0",
+    "reason": "admission peripheral-blood lab"
+   },
+   {
+    "name": "Radscore",
+    "class": "T0",
+    "reason": "radiomics features derived from admission CTA images"
+   }
+  ],
+  "pavr": 0.0
+ },
+ {
+  "pmid": "38055677",
+  "model_note": "no variable list: GBM/SIS-logistic ML for in-hospital mortality using first-24h EHR data; the 42 selected predictors are shown only as a figure (Fig 2, odds-ratio plot) and are not machine-readable in the XML/text; named examples (fentanyl, mannitol, ondansetron, procedures) indicate post-admission medication/procedure codes within the 24-h window",
+  "n_vars": 0,
+  "n_T0": 0,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": []
+ },
+ {
+  "pmid": "38192749",
+  "model_note": "MLP ML model (best of six, AUC 0.913) for 7-day death in SAH ICU patients (MIMIC-III); features = 20 variables retained in multivariable screening (Table 2)",
+  "n_vars": 20,
+  "n_T0": 9,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 11,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "GCS",
+    "class": "T0",
+    "reason": "'GCS at the time of admission' per variable-inclusion section"
+   },
+   {
+    "name": "GCS motor",
+    "class": "T0",
+    "reason": "admission GCS component"
+   },
+   {
+    "name": "GCS verbal",
+    "class": "T0",
+    "reason": "admission GCS component"
+   },
+   {
+    "name": "GCS eyes",
+    "class": "T0",
+    "reason": "admission GCS component"
+   },
+   {
+    "name": "Heart rate",
+    "class": "T0",
+    "reason": "vital signs 'at the time of admission'"
+   },
+   {
+    "name": "Systolic BP",
+    "class": "T0",
+    "reason": "vital signs 'at the time of admission'"
+   },
+   {
+    "name": "Respiratory rate",
+    "class": "T0",
+    "reason": "vital signs 'at the time of admission'"
+   },
+   {
+    "name": "Temperature",
+    "class": "T0",
+    "reason": "vital signs 'at the time of admission'"
+   },
+   {
+    "name": "SpO2",
+    "class": "U",
+    "reason": "listed under blood gas analysis; lab timing not specified by paper"
+   },
+   {
+    "name": "Anion gap",
+    "class": "U",
+    "reason": "lab data collected without stated timing relative to decision point"
+   },
+   {
+    "name": "Bicarbonate",
+    "class": "U",
+    "reason": "lab timing not specified"
+   },
+   {
+    "name": "Creatinine",
+    "class": "U",
+    "reason": "lab timing not specified"
+   },
+   {
+    "name": "Glucose",
+    "class": "U",
+    "reason": "lab timing not specified"
+   },
+   {
+    "name": "Potassium",
+    "class": "U",
+    "reason": "lab timing not specified"
+   },
+   {
+    "name": "Sodium",
+    "class": "U",
+    "reason": "lab timing not specified"
+   },
+   {
+    "name": "WBC",
+    "class": "U",
+    "reason": "lab timing not specified"
+   },
+   {
+    "name": "RBC",
+    "class": "U",
+    "reason": "lab timing not specified"
+   },
+   {
+    "name": "pH",
+    "class": "U",
+    "reason": "lab timing not specified"
+   },
+   {
+    "name": "NLR",
+    "class": "U",
+    "reason": "derived from blood routine; timing not specified"
+   }
+  ],
+  "pavr": 0.55
+ },
+ {
+  "pmid": "38259653",
+  "model_note": "Nomogram (model B, final) for 30-day mortality in aSAH patients requiring mechanical ventilation; 5 predictors; earlier 4-predictor early-available model A (GCS, SAPS II, rebleeding, EBI) also presented",
+  "n_vars": 5,
+  "n_T0": 2,
+  "n_T1": 1,
+  "n_POST": 2,
+  "n_U": 0,
+  "variables": [
+   {
+    "name": "GCS on admission",
+    "class": "T0",
+    "reason": "'Glasgow coma scale (GCS) on admission'"
+   },
+   {
+    "name": "SAPS II",
+    "class": "T0",
+    "reason": "ICU-admission severity score; paper classes it among factors 'available in the early stages of the aSAH' (model A)"
+   },
+   {
+    "name": "Rebleeding",
+    "class": "POST",
+    "reason": "defined as increase in subarachnoid blood between serial CT scans - post-admission complication"
+   },
+   {
+    "name": "Early brain injury (EBI)",
+    "class": "POST",
+    "reason": "defined by neurological deterioration/raised ICP within 48-72 h or brain death before day 5 - post-admission early outcome process"
+   },
+   {
+    "name": "External ventricular drain (EVD)",
+    "class": "T1",
+    "reason": "treatment procedure placed after admission"
+   }
+  ],
+  "pavr": 0.6
+ },
+ {
+  "pmid": "38263492",
+  "model_note": "Nomogram predicting non-'Textbook Outcome' after endovascular treatment; final model = 5 independent risk factors from multivariable logistic regression (surgical approach excluded to keep model preoperative).",
+  "variables": [
+   {
+    "name": "Intraventricular hemorrhage (preoperative)",
+    "class": "T0",
+    "reason": "Admission CT finding"
+   },
+   {
+    "name": "Hunt & Hess grade >= 3",
+    "class": "T0",
+    "reason": "Admission clinical grading"
+   },
+   {
+    "name": "WFNS grade >= 3",
+    "class": "T0",
+    "reason": "Admission clinical grading"
+   },
+   {
+    "name": "Presence of bleb on aneurysm",
+    "class": "T0",
+    "reason": "Aneurysm morphology from admission angiography"
+   },
+   {
+    "name": "Aneurysm located at branching/bifurcation site",
+    "class": "T0",
+    "reason": "Aneurysm location from admission imaging"
+   }
+  ],
+  "n_vars": 5,
+  "n_T0": 5,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "38390597",
+  "model_note": "Rupture-risk nomograms for unruptured anterior choroidal artery aneurysms; primary model = model 1 (clinical + morphological + hemodynamic), final predictors smoking, size ratio, NWSS, OSIave.",
+  "variables": [
+   {
+    "name": "Smoking",
+    "class": "T0",
+    "reason": "Patient history at assessment of unruptured aneurysm"
+   },
+   {
+    "name": "Size ratio (SR)",
+    "class": "T0",
+    "reason": "Morphology from admission DSA/CFD imaging"
+   },
+   {
+    "name": "Normalized wall shear stress (NWSS)",
+    "class": "T0",
+    "reason": "CFD derived from admission 3D angiography"
+   },
+   {
+    "name": "Average oscillatory shear index (OSIave)",
+    "class": "T0",
+    "reason": "CFD derived from admission 3D angiography"
+   }
+  ],
+  "n_vars": 4,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "38431285",
+  "model_note": "Random forest (best AUC) predicting 12-month mRS outcome in high-grade aSAH; features = baseline EHR variables incl. treatment modality (LASSO-filtered LR shown in Table 4).",
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Demographic at admission"
+   },
+   {
+    "name": "Female sex",
+    "class": "T0",
+    "reason": "Demographic at admission"
+   },
+   {
+    "name": "Treatment coiling",
+    "class": "T1",
+    "reason": "Treatment modality itself"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "Past medical history"
+   },
+   {
+    "name": "Diabetes",
+    "class": "T0",
+    "reason": "Past medical history"
+   },
+   {
+    "name": "Coronary heart disease",
+    "class": "T0",
+    "reason": "Past medical history"
+   },
+   {
+    "name": "Smoking",
+    "class": "T0",
+    "reason": "History"
+   },
+   {
+    "name": "Drinking",
+    "class": "T0",
+    "reason": "History"
+   },
+   {
+    "name": "Anticoagulant use",
+    "class": "T0",
+    "reason": "History"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "Admission imaging"
+   },
+   {
+    "name": "Multiple aneurysms",
+    "class": "T0",
+    "reason": "Admission imaging"
+   },
+   {
+    "name": "Aneurysm length",
+    "class": "T0",
+    "reason": "Admission imaging"
+   },
+   {
+    "name": "Aneurysm width",
+    "class": "T0",
+    "reason": "Admission imaging"
+   },
+   {
+    "name": "Aneurysm neck size",
+    "class": "T0",
+    "reason": "Admission imaging"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "Admission clinical grading"
+   },
+   {
+    "name": "Modified Fisher scale",
+    "class": "T0",
+    "reason": "Admission CT grading"
+   }
+  ],
+  "n_vars": 16,
+  "n_T0": 15,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0625
+ },
+ {
+  "pmid": "38434203",
+  "model_note": "Nomogram predicting cerebral vasospasm after neurosurgical clipping; independent predictors from multivariable logistic regression (all preoperative data).",
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Demographic"
+   },
+   {
+    "name": "Aneurysm location (anterior circulation)",
+    "class": "T0",
+    "reason": "Admission imaging"
+   },
+   {
+    "name": "Modified Fisher grade",
+    "class": "T0",
+    "reason": "Admission CT grading"
+   },
+   {
+    "name": "Homocysteine (Hcy)",
+    "class": "T0",
+    "reason": "Preoperative admission lab"
+   },
+   {
+    "name": "White blood cell count (WBC)",
+    "class": "T0",
+    "reason": "Preoperative admission lab"
+   },
+   {
+    "name": "Glucose/potassium ratio",
+    "class": "T0",
+    "reason": "Preoperative admission labs"
+   }
+  ],
+  "n_vars": 6,
+  "n_T0": 6,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "38486761",
+  "model_note": "Nomogram predicting perioperative lower-extremity DVT after aSAH; LASSO selected 4 variables used in final multivariable logistic model.",
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Demographic"
+   },
+   {
+    "name": "Modified Fisher grade",
+    "class": "T0",
+    "reason": "Admission CT grading"
+   },
+   {
+    "name": "Total length of hospital stay",
+    "class": "POST",
+    "reason": "Outcome descendant (hospitalization duration)"
+   },
+   {
+    "name": "Anticoagulation therapy",
+    "class": "T1",
+    "reason": "Treatment given during hospitalization before DVT diagnosis"
+   }
+  ],
+  "n_vars": 4,
+  "n_T0": 2,
+  "n_T1": 1,
+  "n_POST": 1,
+  "n_U": 0,
+  "pavr": 0.5
+ },
+ {
+  "pmid": "38576532",
+  "model_note": "Multiple logistic regression nomogram predicting 30-day all-cause mortality in MIMIC-IV SAH; comprehensive model with age, sCr, WBC, glucose, anion gap, PTT (all admission values).",
+  "variables": [
+   {
+    "name": "Admission age",
+    "class": "T0",
+    "reason": "Demographic"
+   },
+   {
+    "name": "Serum creatinine",
+    "class": "T0",
+    "reason": "First admission lab"
+   },
+   {
+    "name": "White blood cell count",
+    "class": "T0",
+    "reason": "First admission lab"
+   },
+   {
+    "name": "Glucose",
+    "class": "T0",
+    "reason": "First admission lab"
+   },
+   {
+    "name": "Anion gap",
+    "class": "T0",
+    "reason": "First admission lab"
+   },
+   {
+    "name": "Partial thromboplastin time (PTT)",
+    "class": "T0",
+    "reason": "First admission lab"
+   }
+  ],
+  "n_vars": 6,
+  "n_T0": 6,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "38610872",
+  "model_note": "Linear regression model predicting ICP from optic nerve sheath diameter (final equation ICP = 79.70*ONSD - 21.60); ONSD measured intraoperatively during endovascular treatment.",
+  "variables": [
+   {
+    "name": "Optic nerve sheath diameter (ONSD)",
+    "class": "T1",
+    "reason": "Ultrasound measured during endovascular treatment, after treatment decision"
+   }
+  ],
+  "n_vars": 1,
+  "n_T0": 0,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 1.0
+ },
+ {
+  "pmid": "38685951",
+  "model_note": "Logistic regression (best of 6 ML models) predicting postoperative pneumonia after aneurysm treatment; 6 independent predictors incl. perioperative variables.",
+  "variables": [
+   {
+    "name": "GCS score at admission",
+    "class": "T0",
+    "reason": "Admission clinical status"
+   },
+   {
+    "name": "Mechanical ventilation time",
+    "class": "T1",
+    "reason": "Perioperative/postoperative ICU variable"
+   },
+   {
+    "name": "Albumin",
+    "class": "T0",
+    "reason": "Lab within 24 h after admission"
+   },
+   {
+    "name": "Neutrophil-to-albumin ratio (NAR)",
+    "class": "T0",
+    "reason": "Lab within 24 h after admission"
+   },
+   {
+    "name": "CRP-to-albumin ratio (CAR)",
+    "class": "T0",
+    "reason": "Lab within 24 h after admission"
+   },
+   {
+    "name": "Smoking history",
+    "class": "T0",
+    "reason": "History"
+   }
+  ],
+  "n_vars": 6,
+  "n_T0": 5,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.1667
+ },
+ {
+  "pmid": "38707310",
+  "model_note": "Combined clinical-radiomics nomogram predicting small (<5 mm) aneurysm rupture status; clinical factors from multivariable logistic regression plus radiomics score, all from admission CTA/clinical data.",
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Demographic"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "History"
+   },
+   {
+    "name": "Prior stroke",
+    "class": "T0",
+    "reason": "History"
+   },
+   {
+    "name": "Uric acid abnormal",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "Admission CTA"
+   },
+   {
+    "name": "Radiomics score (CTA features)",
+    "class": "T0",
+    "reason": "Radiomic features from admission CTA"
+   }
+  ],
+  "n_vars": 6,
+  "n_T0": 6,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "38817542",
+  "model_note": "Clinical-radiological nomogram predicting chronic hydrocephalus after aSAH; 3 independent predictors from multivariable logistic regression.",
+  "variables": [
+   {
+    "name": "Periventricular white matter changes",
+    "class": "T1",
+    "reason": "Requires serial CT: reduced WM density on CT >= 7 days after admission"
+   },
+   {
+    "name": "External lumbar drainage",
+    "class": "T1",
+    "reason": "CSF drainage procedure performed during hospitalization"
+   },
+   {
+    "name": "Modified Fisher grade",
+    "class": "T0",
+    "reason": "Admission CT grading"
+   }
+  ],
+  "n_vars": 3,
+  "n_T0": 1,
+  "n_T1": 2,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.6667
+ },
+ {
+  "pmid": "38896270",
+  "model_note": "Propensity score-matched comparison of WEB 17 vs WEB 21 flow disruptors (exposure = device generation); PS covariates = baseline patient/aneurysm characteristics.",
+  "variables": [
+   {
+    "name": "Patient age",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "Female sex",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "Recurrent aneurysm",
+    "class": "T0",
+    "reason": "Baseline history"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "Baseline imaging"
+   },
+   {
+    "name": "Bifurcation location",
+    "class": "T0",
+    "reason": "Baseline imaging"
+   },
+   {
+    "name": "Dome width",
+    "class": "T0",
+    "reason": "Baseline imaging"
+   },
+   {
+    "name": "Aneurysm height",
+    "class": "T0",
+    "reason": "Baseline imaging"
+   },
+   {
+    "name": "Neck width",
+    "class": "T0",
+    "reason": "Baseline imaging"
+   },
+   {
+    "name": "Dome-to-neck ratio",
+    "class": "T0",
+    "reason": "Baseline imaging"
+   },
+   {
+    "name": "Aspect ratio",
+    "class": "T0",
+    "reason": "Baseline imaging"
+   },
+   {
+    "name": "Wide neck",
+    "class": "T0",
+    "reason": "Baseline imaging"
+   }
+  ],
+  "n_vars": 11,
+  "n_T0": 11,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "39070053",
+  "model_note": "Propensity score-matched analysis of intermediate catheter (IMC) use and intraprocedural rupture during coiling of ruptured aneurysms (exposure = IMC); PS covariates per Methods.",
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "Maximal aneurysm size",
+    "class": "T0",
+    "reason": "Baseline angiography"
+   },
+   {
+    "name": "Neck size",
+    "class": "T0",
+    "reason": "Baseline angiography"
+   },
+   {
+    "name": "Bleb formation",
+    "class": "T0",
+    "reason": "Baseline angiography"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "Baseline angiography"
+   },
+   {
+    "name": "Proximal vessel tortuosity",
+    "class": "T0",
+    "reason": "Baseline angiography"
+   },
+   {
+    "name": "Balloon-assisted coiling",
+    "class": "T1",
+    "reason": "Intra-procedural technique"
+   },
+   {
+    "name": "Type of microcatheter",
+    "class": "T1",
+    "reason": "Intra-procedural device choice"
+   },
+   {
+    "name": "Type of framing coil",
+    "class": "T1",
+    "reason": "Intra-procedural device choice"
+   }
+  ],
+  "n_vars": 10,
+  "n_T0": 7,
+  "n_T1": 3,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.3
+ },
+ {
+  "pmid": "39402128",
+  "model_note": "PS-matched Cox analysis of UIA preventive treatment vs observation and incident dementia (exposure = treatment); PS covariates = age, sex, and baseline comorbidities from claims database.",
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "Diabetes mellitus",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "Hyperlipidemia",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "Cardiac arrhythmia",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "Congestive heart failure",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "Valvular disease",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "Myocardial infarction",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "Renal failure",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "COPD",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "Ischemic stroke",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "Hemorrhagic stroke",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   }
+  ],
+  "n_vars": 13,
+  "n_T0": 13,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "39581616",
+  "model_note": "Propensity score-matched comparison of clazosentan vs ozagrel+fasudil for DCI prevention (exposure = drug); PS covariates = baseline characteristics incl. surgical procedure.",
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "Medical history"
+   },
+   {
+    "name": "Diabetes mellitus",
+    "class": "T0",
+    "reason": "Medical history"
+   },
+   {
+    "name": "Hyperlipidemia",
+    "class": "T0",
+    "reason": "Medical history"
+   },
+   {
+    "name": "Heart disease",
+    "class": "T0",
+    "reason": "Medical history"
+   },
+   {
+    "name": "Malignant tumor",
+    "class": "T0",
+    "reason": "Medical history"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "Admission clinical grading"
+   },
+   {
+    "name": "Fisher group",
+    "class": "T0",
+    "reason": "Admission CT grading"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "Admission imaging"
+   },
+   {
+    "name": "Surgical procedure (clipping/coiling)",
+    "class": "T1",
+    "reason": "Treatment modality itself"
+   }
+  ],
+  "n_vars": 11,
+  "n_T0": 10,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0909
+ },
+ {
+  "pmid": "39609577",
+  "model_note": "Logistic regression (PSM cohort) of dexmedetomidine use on in-hospital mortality in SAH (exposure = sedative); Model 2 adjusted for variables unbalanced after PSM: SAPS II, PTT, cerebrovascular disease, hyperlipemia, gender, age, WFNS.",
+  "variables": [
+   {
+    "name": "Dexmedetomidine use",
+    "class": "T1",
+    "reason": "ICU sedative given after admission"
+   },
+   {
+    "name": "SAPS II",
+    "class": "T0",
+    "reason": "Severity score computed from first 24 h ICU data"
+   },
+   {
+    "name": "PTT",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "Cerebrovascular disease",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "Hyperlipemia",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "Gender",
+    "class": "T0",
+    "reason": "Demographic"
+   },
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Demographic"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "Admission clinical grading"
+   }
+  ],
+  "n_vars": 8,
+  "n_T0": 7,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.125
+ },
+ {
+  "pmid": "39818538",
+  "model_note": "Indirect comparison with propensity score matching of clazosentan vs nimodipine for post-aSAH vasospasm (exposure = drug); PS covariates = baseline characteristics in Table 3.",
+  "variables": [
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "GCS score",
+    "class": "T0",
+    "reason": "Baseline clinical status"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "Admission clinical grading"
+   },
+   {
+    "name": "Clot size (baseline CT)",
+    "class": "T0",
+    "reason": "Admission CT grading"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "Baseline imaging"
+   },
+   {
+    "name": "Treatment procedure (clipping/coiling)",
+    "class": "T1",
+    "reason": "Treatment modality itself"
+   }
+  ],
+  "n_vars": 7,
+  "n_T0": 6,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.1429
+ },
+ {
+  "pmid": "39835296",
+  "model_note": "Multivariable logistic regression (fully adjusted Model 3) of SII/SIRI on postoperative pneumonia after embolization; labs within 6 h of hospitalization, vitals/GCS/Hunt-Hess on admission.",
+  "variables": [
+   {
+    "name": "SII",
+    "class": "T0",
+    "reason": "Inflammatory index from labs within 6 h of hospitalization"
+   },
+   {
+    "name": "SIRI",
+    "class": "T0",
+    "reason": "Inflammatory index from labs within 6 h of hospitalization"
+   },
+   {
+    "name": "Gender",
+    "class": "T0",
+    "reason": "Demographic"
+   },
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Demographic"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "Admission imaging"
+   },
+   {
+    "name": "Body temperature",
+    "class": "T0",
+    "reason": "On admission"
+   },
+   {
+    "name": "Systolic blood pressure",
+    "class": "T0",
+    "reason": "Before any intervention"
+   },
+   {
+    "name": "Diastolic blood pressure",
+    "class": "T0",
+    "reason": "Before any intervention"
+   },
+   {
+    "name": "GCS",
+    "class": "T0",
+    "reason": "Admission clinical status"
+   },
+   {
+    "name": "Hunt-Hess score",
+    "class": "T0",
+    "reason": "Admission grading"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "Past medical history"
+   },
+   {
+    "name": "Diabetes",
+    "class": "T0",
+    "reason": "Past medical history"
+   },
+   {
+    "name": "Coronary heart disease",
+    "class": "T0",
+    "reason": "Past medical history"
+   },
+   {
+    "name": "Other cerebrovascular accidents",
+    "class": "T0",
+    "reason": "Past medical history"
+   },
+   {
+    "name": "Anticoagulant/antiplatelet medication use",
+    "class": "T0",
+    "reason": "Pre-admission medication"
+   },
+   {
+    "name": "Glucose",
+    "class": "T0",
+    "reason": "Lab within 6 h of hospitalization"
+   },
+   {
+    "name": "Creatinine",
+    "class": "T0",
+    "reason": "Lab within 6 h of hospitalization"
+   },
+   {
+    "name": "Uric acid",
+    "class": "T0",
+    "reason": "Lab within 6 h of hospitalization"
+   },
+   {
+    "name": "Albumin",
+    "class": "T0",
+    "reason": "Lab within 6 h of hospitalization"
+   },
+   {
+    "name": "Cholesterol",
+    "class": "T0",
+    "reason": "Lab within 6 h of hospitalization"
+   },
+   {
+    "name": "Triglycerides",
+    "class": "T0",
+    "reason": "Lab within 6 h of hospitalization"
+   },
+   {
+    "name": "Hemoglobin",
+    "class": "T0",
+    "reason": "Lab within 6 h of hospitalization"
+   }
+  ],
+  "n_vars": 22,
+  "n_T0": 22,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "40189271",
+  "model_note": "Propensity score-matched comparison of young vs older aSAH patients for early brain injury severity (exposure = age group); PS covariates = histories, Charlson Comorbidity Index and 5-factor modified frailty index (all baseline).",
+  "variables": [
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "Previous history"
+   },
+   {
+    "name": "Dyslipidemia",
+    "class": "T0",
+    "reason": "Previous history"
+   },
+   {
+    "name": "Smoking",
+    "class": "T0",
+    "reason": "Previous history"
+   },
+   {
+    "name": "Familial history of aSAH",
+    "class": "T0",
+    "reason": "Previous history"
+   },
+   {
+    "name": "Previous aSAH",
+    "class": "T0",
+    "reason": "Previous history"
+   },
+   {
+    "name": "Charlson Comorbidity Index (17 component conditions)",
+    "class": "T0",
+    "reason": "Baseline comorbidity index"
+   },
+   {
+    "name": "5-factor modified frailty index",
+    "class": "T0",
+    "reason": "Baseline frailty status"
+   }
+  ],
+  "n_vars": 8,
+  "n_T0": 8,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "40283546",
+  "model_note": "Multivariable logistic regression for favorable 90-day outcome in poor-grade SAH (Table 3, 10 variables selected by univariate analysis); includes intervenable treatments and outcome measures (Table 4 drops the 2 outcome measures).",
+  "variables": [
+   {
+    "name": "Spinal drainage",
+    "class": "T1",
+    "reason": "CSF drainage procedure during hospitalization"
+   },
+   {
+    "name": "Triple prophylactic anti-DCI medication (CIL+FAS+EPA)",
+    "class": "T1",
+    "reason": "Prophylactic medication during admission"
+   },
+   {
+    "name": "Ventricular drainage",
+    "class": "T1",
+    "reason": "CSF drainage procedure during hospitalization"
+   },
+   {
+    "name": "Edaravone administration",
+    "class": "T1",
+    "reason": "Medication during admission"
+   },
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Demographic"
+   },
+   {
+    "name": "WFNS grade V",
+    "class": "T0",
+    "reason": "Admission clinical grading"
+   },
+   {
+    "name": "Modified Fisher grade 3",
+    "class": "T0",
+    "reason": "Admission CT grading"
+   },
+   {
+    "name": "Dyslipidemia",
+    "class": "T0",
+    "reason": "Comorbidity"
+   },
+   {
+    "name": "Delayed cerebral infarction",
+    "class": "POST",
+    "reason": "DCI complication occurring during hospital course"
+   },
+   {
+    "name": "Shunt-dependent hydrocephalus (SDHC)",
+    "class": "POST",
+    "reason": "Late complication/outcome descendant"
+   }
+  ],
+  "n_vars": 10,
+  "n_T0": 4,
+  "n_T1": 4,
+  "n_POST": 2,
+  "n_U": 0,
+  "pavr": 0.6
+ },
+ {
+  "pmid": "40340758",
+  "model_note": "IPTW (main) and 1:2 PS-matching (sensitivity) comparison of WEB vs clipping for unruptured MCA wide-neck bifurcation aneurysms (exposure = treatment); PS model used 5 preprocedural baseline covariates.",
+  "variables": [
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "Preprocedural baseline"
+   },
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Preprocedural baseline"
+   },
+   {
+    "name": "Aneurysm width",
+    "class": "T0",
+    "reason": "Preprocedural imaging"
+   },
+   {
+    "name": "Aneurysm height",
+    "class": "T0",
+    "reason": "Preprocedural imaging"
+   },
+   {
+    "name": "Aneurysm neck size",
+    "class": "T0",
+    "reason": "Preprocedural imaging"
+   }
+  ],
+  "n_vars": 5,
+  "n_T0": 5,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "40553207",
+  "model_note": "5-point post-aSAH depression risk scale derived from beta coefficients of a prior prediction model; final scale uses 4 pre-treatment characteristics (parent model also included refractory vasospasm and discharge mRS, which were not retained).",
+  "variables": [
+   {
+    "name": "Tobacco use",
+    "class": "T0",
+    "reason": "History at treatment"
+   },
+   {
+    "name": "Chronic obstructive pulmonary disease",
+    "class": "T0",
+    "reason": "Preexisting comorbidity"
+   },
+   {
+    "name": "Diabetes",
+    "class": "T0",
+    "reason": "Preexisting comorbidity"
+   },
+   {
+    "name": "Nonsaccular aneurysm type",
+    "class": "T0",
+    "reason": "Aneurysm morphology at treatment"
+   }
+  ],
+  "n_vars": 4,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "40617943",
+  "model_note": "Logistic regression/ML models for small aneurysm rupture; forward selection final predictors = Neck inflow rate and Non-sphericity index from admission 3D rotational angiography and CFD.",
+  "variables": [
+   {
+    "name": "Neck inflow rate",
+    "class": "T0",
+    "reason": "Hemodynamic parameter from admission 3DRA/CFD"
+   },
+   {
+    "name": "Non-sphericity index",
+    "class": "T0",
+    "reason": "Morphological parameter from admission 3DRA"
+   }
+  ],
+  "n_vars": 2,
+  "n_T0": 2,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "40623157",
+  "model_note": "Nomogram predicting postoperative intracranial infection after aneurysm rupture; 7 independent factors from multivariable logistic regression (preoperative and perioperative).",
+  "variables": [
+   {
+    "name": "Preoperative lung infection",
+    "class": "T0",
+    "reason": "Preoperative condition"
+   },
+   {
+    "name": "GCS score at admission",
+    "class": "T0",
+    "reason": "Admission clinical status"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "Admission clinical grading"
+   },
+   {
+    "name": "Ventricular hematocele",
+    "class": "T0",
+    "reason": "Admission CT finding"
+   },
+   {
+    "name": "Unplanned secondary surgery",
+    "class": "T1",
+    "reason": "Perioperative event"
+   },
+   {
+    "name": "Surgical method",
+    "class": "T1",
+    "reason": "Treatment modality itself"
+   },
+   {
+    "name": "Indwelling drainage tube",
+    "class": "T1",
+    "reason": "Perioperative management device"
+   }
+  ],
+  "n_vars": 7,
+  "n_T0": 4,
+  "n_T1": 3,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.4286
+ },
+ {
+  "pmid": "40630917",
+  "model_note": "Multivariable logistic regression nomogram predicting postoperative pneumonia in aSAH using inflammatory markers; covariates are admission labs/demographics/imaging plus mechanical ventilation.",
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Demographic"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "Comorbidity"
+   },
+   {
+    "name": "Previous or current drinking",
+    "class": "T0",
+    "reason": "History"
+   },
+   {
+    "name": "Dysphagia",
+    "class": "T0",
+    "reason": "Admission symptom"
+   },
+   {
+    "name": "Mechanical ventilation (MV)",
+    "class": "T1",
+    "reason": "Perioperative ICU support"
+   },
+   {
+    "name": "Modified Fisher scale (III-IV)",
+    "class": "T0",
+    "reason": "Admission CT grading"
+   },
+   {
+    "name": "Hunt-Hess scale (III-IV)",
+    "class": "T0",
+    "reason": "Admission clinical grading"
+   },
+   {
+    "name": "Neutrophil count",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "WBC",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "CRP",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "NLR",
+    "class": "T0",
+    "reason": "Admission lab index"
+   },
+   {
+    "name": "NAR",
+    "class": "T0",
+    "reason": "Admission lab index"
+   },
+   {
+    "name": "MLR",
+    "class": "T0",
+    "reason": "Admission lab index"
+   },
+   {
+    "name": "SIRI",
+    "class": "T0",
+    "reason": "Admission lab index"
+   },
+   {
+    "name": "SII",
+    "class": "T0",
+    "reason": "Admission lab index"
+   },
+   {
+    "name": "AISI",
+    "class": "T0",
+    "reason": "Admission lab index"
+   },
+   {
+    "name": "CLR",
+    "class": "T0",
+    "reason": "Admission lab index"
+   },
+   {
+    "name": "LDH",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "AST",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "Urea",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "Troponin I",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "Troponin T",
+    "class": "T0",
+    "reason": "Admission lab"
+   }
+  ],
+  "n_vars": 22,
+  "n_T0": 21,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0455
+ },
+ {
+  "pmid": "40672443",
+  "model_note": "Multivariable logistic regression predicting acute symptomatic hydrocephalus; combined model = basic clinical data (age, sex) + WBC + monocytes + thrombin time, all within 24 h of admission.",
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Demographic"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "Demographic"
+   },
+   {
+    "name": "White blood cells (WBC)",
+    "class": "T0",
+    "reason": "Admission blood routine within 24 h"
+   },
+   {
+    "name": "Monocytes",
+    "class": "T0",
+    "reason": "Admission blood routine within 24 h"
+   },
+   {
+    "name": "Thrombin time (TT)",
+    "class": "T0",
+    "reason": "Admission coagulation test within 24 h"
+   }
+  ],
+  "n_vars": 5,
+  "n_T0": 5,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "40728112",
+  "model_note": "Binary logistic regression predicting aneurysm recurrence after stent-assisted coil embolization; independent indicators = preoperative plasma cytokine levels.",
+  "variables": [
+   {
+    "name": "IL-10",
+    "class": "T0",
+    "reason": "Preoperative plasma cytokine"
+   },
+   {
+    "name": "IL-17",
+    "class": "T0",
+    "reason": "Preoperative plasma cytokine"
+   },
+   {
+    "name": "IFN-gamma",
+    "class": "T0",
+    "reason": "Preoperative plasma cytokine"
+   }
+  ],
+  "n_vars": 3,
+  "n_T0": 3,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "40739266",
+  "model_note": "Multivariable logistic regression/competing-risk analysis of dexmedetomidine use on respiratory failure and in-hospital mortality in MIMIC-IV SAH (exposure = sedative); fully adjusted model covariates per Methods.",
+  "variables": [
+   {
+    "name": "Dexmedetomidine use",
+    "class": "T1",
+    "reason": "ICU sedative given after admission"
+   },
+   {
+    "name": "Cerebrovascular disease",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "Chronic pulmonary disease",
+    "class": "T0",
+    "reason": "Baseline comorbidity"
+   },
+   {
+    "name": "SAPS II",
+    "class": "T0",
+    "reason": "Severity score from first 24 h ICU data"
+   },
+   {
+    "name": "APS III",
+    "class": "T0",
+    "reason": "Severity score from first 24 h ICU data"
+   },
+   {
+    "name": "RDW",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "PTT",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "Hemoglobin",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "Platelet count",
+    "class": "T0",
+    "reason": "Admission lab"
+   }
+  ],
+  "n_vars": 9,
+  "n_T0": 8,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.1111
+ },
+ {
+  "pmid": "40750977",
+  "model_note": "Nomogram predicting short-term prognosis in postoperative aSAH; 8 independent predictors from multivariable logistic regression (all admission/clinical and inflammatory biomarkers).",
+  "variables": [
+   {
+    "name": "Aneurysm site (position)",
+    "class": "T0",
+    "reason": "Admission imaging"
+   },
+   {
+    "name": "Affected side",
+    "class": "T0",
+    "reason": "Admission imaging"
+   },
+   {
+    "name": "Presence of hydrocephalus",
+    "class": "T0",
+    "reason": "Admission CT finding"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "Admission clinical grading"
+   },
+   {
+    "name": "GCS score",
+    "class": "T0",
+    "reason": "Admission clinical status"
+   },
+   {
+    "name": "Hypertension history",
+    "class": "T0",
+    "reason": "Medical history"
+   },
+   {
+    "name": "WBC",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "Monocyte-to-lymphocyte ratio (MLR)",
+    "class": "T0",
+    "reason": "Admission lab index"
+   }
+  ],
+  "n_vars": 8,
+  "n_T0": 8,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "40801939",
+  "model_note": "Multivariable logistic regression for postinterventional DWI+ lesions after flow diverter treatment; significant adjusted predictors = contrast stasis, FD proximal/distal ratio, age (FD coating/type adjusted as confounder).",
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "Contrast stasis within aneurysm sac after FD deployment",
+    "class": "T1",
+    "reason": "Intra-procedural angiographic finding"
+   },
+   {
+    "name": "FD proximal/distal diameter ratio",
+    "class": "T1",
+    "reason": "Device/procedural characteristic"
+   }
+  ],
+  "n_vars": 3,
+  "n_T0": 1,
+  "n_T1": 2,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.6667
+ },
+ {
+  "pmid": "40831306",
+  "model_note": "PS-matched analysis + sex-stratified multivariable logistic regression for DCI after coiling (exposure = sex); predictors are admission variables incl. CT perfusion parameter (women's model plus shared factors).",
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "Baseline demographic"
+   },
+   {
+    "name": "Fasting glucose",
+    "class": "T0",
+    "reason": "Admission lab"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "Admission clinical grading"
+   },
+   {
+    "name": "Intracerebral hematoma",
+    "class": "T0",
+    "reason": "Admission CT finding"
+   },
+   {
+    "name": "Transit time to center of impulse response function",
+    "class": "T0",
+    "reason": "CT perfusion parameter from admission imaging"
+   },
+   {
+    "name": "Acute hydrocephalus",
+    "class": "T0",
+    "reason": "Admission CT finding (shared risk factor both sexes)"
+   },
+   {
+    "name": "Modified Fisher score",
+    "class": "T0",
+    "reason": "Admission CT grading (shared risk factor both sexes)"
+   }
+  ],
+  "n_vars": 7,
+  "n_T0": 7,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0
+ },
+ {
+  "pmid": "40832155",
+  "model_note": "CatBoost ML rupture-risk model for multiple intracranial aneurysms; 13 risk factors from tables/SHAP figure",
+  "n_vars": 13,
+  "n_T0": 13,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic, known at imaging decision point"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "comorbidity history"
+   },
+   {
+    "name": "Maximum diameter",
+    "class": "T0",
+    "reason": "aneurysm size from admission imaging"
+   },
+   {
+    "name": "Height",
+    "class": "T0",
+    "reason": "aneurysm dome height from admission imaging"
+   },
+   {
+    "name": "Neck width",
+    "class": "T0",
+    "reason": "aneurysm neck from admission imaging"
+   },
+   {
+    "name": "Parent artery diameter",
+    "class": "T0",
+    "reason": "admission angiographic measurement"
+   },
+   {
+    "name": "Aspect ratio (AR)",
+    "class": "T0",
+    "reason": "morphology from admission imaging"
+   },
+   {
+    "name": "NPR",
+    "class": "T0",
+    "reason": "morphology from admission imaging"
+   },
+   {
+    "name": "SR",
+    "class": "T0",
+    "reason": "morphology from admission imaging"
+   },
+   {
+    "name": "Morphology (irregularity)",
+    "class": "T0",
+    "reason": "shape feature from admission imaging"
+   },
+   {
+    "name": "Anatomical location",
+    "class": "T0",
+    "reason": "aneurysm location from admission imaging"
+   },
+   {
+    "name": "Bifurcation vs sidewall",
+    "class": "T0",
+    "reason": "location type from admission imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "40837307",
+  "model_note": "Random forest (best of RF/XGB/SVM/MLP) rupture-status ML; ~17 named features; full 53-feature list in unavailable supplement",
+  "n_vars": 17,
+  "n_T0": 17,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Multiple aneurysms",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Size",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Dome height",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Max Feret diameter",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Sphericity",
+    "class": "T0",
+    "reason": "shape feature from admission imaging"
+   },
+   {
+    "name": "NSI",
+    "class": "T0",
+    "reason": "shape feature from admission imaging"
+   },
+   {
+    "name": "Undulation index",
+    "class": "T0",
+    "reason": "shape feature from admission imaging"
+   },
+   {
+    "name": "SA/V ratio",
+    "class": "T0",
+    "reason": "shape feature from admission imaging"
+   },
+   {
+    "name": "Lacunarity",
+    "class": "T0",
+    "reason": "shape feature from admission imaging"
+   },
+   {
+    "name": "Fractal dimension",
+    "class": "T0",
+    "reason": "shape feature from admission imaging"
+   },
+   {
+    "name": "Aspect ratio",
+    "class": "T0",
+    "reason": "shape feature from admission imaging"
+   },
+   {
+    "name": "Flatness",
+    "class": "T0",
+    "reason": "shape feature from admission imaging"
+   },
+   {
+    "name": "Bifurcation/sidewall",
+    "class": "T0",
+    "reason": "location type from admission imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "40849351",
+  "model_note": "Deep-learning fusion model (preop NCCT + postop NCCT + clinical) predicting 3-month mRS after aSAH",
+  "n_vars": 15,
+  "n_T0": 13,
+  "n_T1": 2,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.133,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "GCS",
+    "class": "T0",
+    "reason": "admission clinical grading"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "Modified Fisher scale",
+    "class": "T0",
+    "reason": "admission CT grading"
+   },
+   {
+    "name": "SEBES",
+    "class": "T0",
+    "reason": "admission CT sign"
+   },
+   {
+    "name": "Acute hydrocephalus",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Localized SAH hematoma",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Aneurysm size",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Preoperative NCCT",
+    "class": "T0",
+    "reason": "admission imaging input to DL model"
+   },
+   {
+    "name": "Treatment modality (coiling/clipping)",
+    "class": "T1",
+    "reason": "treatment itself, after decision point"
+   },
+   {
+    "name": "Postoperative NCCT (day 1-3)",
+    "class": "T1",
+    "reason": "serial post-treatment imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "40864201",
+  "model_note": "TriNetX propensity-score matched Cox analysis of alcohol use and in-hospital mortality after SAH; 35 PS/Cox covariates",
+  "n_vars": 35,
+  "n_T0": 32,
+  "n_T1": 3,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.086,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic at index admission"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Race",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Ethnicity",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Type 2 diabetes",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Atrial fibrillation",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Asthma",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Chronic kidney disease",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Obesity",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Other heart disease",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Ischemic heart disease",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Deep vein thrombosis",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Pulmonary embolism",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "INR",
+    "class": "T0",
+    "reason": "admission lab (day of SAH per paper)"
+   },
+   {
+    "name": "Prothrombin time",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "aPTT",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "Serum ethanol",
+    "class": "T0",
+    "reason": "admission toxicology lab"
+   },
+   {
+    "name": "Opiates screen",
+    "class": "T0",
+    "reason": "admission toxicology lab"
+   },
+   {
+    "name": "Amphetamines screen",
+    "class": "T0",
+    "reason": "admission toxicology lab"
+   },
+   {
+    "name": "Cannabinoids screen",
+    "class": "T0",
+    "reason": "admission toxicology lab"
+   },
+   {
+    "name": "Cocaine screen",
+    "class": "T0",
+    "reason": "admission toxicology lab"
+   },
+   {
+    "name": "Phencyclidine screen",
+    "class": "T0",
+    "reason": "admission toxicology lab"
+   },
+   {
+    "name": "I69 sequela diagnosis",
+    "class": "T0",
+    "reason": "NIS-SSS day-of-SAH diagnosis code"
+   },
+   {
+    "name": "R40.1 stupor",
+    "class": "T0",
+    "reason": "NIS-SSS day-of-SAH diagnosis code"
+   },
+   {
+    "name": "H49 strabismus",
+    "class": "T0",
+    "reason": "NIS-SSS day-of-SAH diagnosis code"
+   },
+   {
+    "name": "H57.0 pupillary anomalies",
+    "class": "T0",
+    "reason": "NIS-SSS day-of-SAH diagnosis code"
+   },
+   {
+    "name": "I69.95 hemiplegia",
+    "class": "T0",
+    "reason": "NIS-SSS day-of-SAH diagnosis code"
+   },
+   {
+    "name": "I69.92 speech deficits",
+    "class": "T0",
+    "reason": "NIS-SSS day-of-SAH diagnosis code"
+   },
+   {
+    "name": "Alcohol use disorder",
+    "class": "T0",
+    "reason": "pre-admission diagnosis covariate"
+   },
+   {
+    "name": "Esophageal varices",
+    "class": "T0",
+    "reason": "pre-admission diagnosis covariate"
+   },
+   {
+    "name": "Mechanical ventilation",
+    "class": "T1",
+    "reason": "post-admission procedure despite day-of-SAH coding claim"
+   },
+   {
+    "name": "Endotracheal intubation",
+    "class": "T1",
+    "reason": "post-admission procedure"
+   },
+   {
+    "name": "Ventriculostomy/CSF shunt",
+    "class": "T1",
+    "reason": "post-admission procedure"
+   },
+   {
+    "name": "Liver failure",
+    "class": "T0",
+    "reason": "pre-admission diagnosis covariate"
+   }
+  ]
+ },
+ {
+  "pmid": "40866785",
+  "model_note": "SVM ML predicting thromboembolic events (TEE) after flow-diverter treatment; 10 LASSO-selected features",
+  "n_vars": 10,
+  "n_T0": 9,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.1,
+  "variables": [
+   {
+    "name": "Aneurysm width",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "LDL",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Triglycerides",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "Dizziness",
+    "class": "T0",
+    "reason": "admission symptom"
+   },
+   {
+    "name": "Diabetes",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Alcohol use",
+    "class": "T0",
+    "reason": "history"
+   },
+   {
+    "name": "Admission mRS",
+    "class": "T0",
+    "reason": "pre-treatment functional grading on admission"
+   },
+   {
+    "name": "Coil-assisted embolization",
+    "class": "T1",
+    "reason": "adjunctive treatment itself, decided/performed after baseline"
+   }
+  ]
+ },
+ {
+  "pmid": "40977123",
+  "model_note": "Recanalization risk score (0-6) after coiling/SAC; 4 variables incl. HR-VWI vessel-wall grade",
+  "n_vars": 4,
+  "n_T0": 2,
+  "n_T1": 2,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.5,
+  "variables": [
+   {
+    "name": "Aneurysm size",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "AWE/CAWE grade on pretreatment HR-VWI",
+    "class": "T0",
+    "reason": "pretreatment vessel-wall MRI before treatment decision"
+   },
+   {
+    "name": "Embolization occlusion grade (MRRC)",
+    "class": "T1",
+    "reason": "immediate post-embolization result"
+   },
+   {
+    "name": "Treatment modality (SAC vs coiling)",
+    "class": "T1",
+    "reason": "treatment itself"
+   }
+  ]
+ },
+ {
+  "pmid": "40992903",
+  "model_note": "Multivariable logistic regression predicting postoperative bleeding after aneurysm surgery; 3 preoperative coagulation markers",
+  "n_vars": 3,
+  "n_T0": 3,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Prothrombin time",
+    "class": "T0",
+    "reason": "preoperative lab within 24h"
+   },
+   {
+    "name": "INR > 1.1",
+    "class": "T0",
+    "reason": "preoperative lab within 24h"
+   },
+   {
+    "name": "log-fibrinogen",
+    "class": "T0",
+    "reason": "preoperative lab within 24h"
+   }
+  ]
+ },
+ {
+  "pmid": "41008736",
+  "model_note": "ML recurrence and rupture models for posterior-circulation aneurysms; 15 baseline features",
+  "n_vars": 15,
+  "n_T0": 15,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Nicotine abuse",
+    "class": "T0",
+    "reason": "history"
+   },
+   {
+    "name": "Atherosclerosis",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "BMI",
+    "class": "T0",
+    "reason": "measured at admission"
+   },
+   {
+    "name": "Familial predisposition",
+    "class": "T0",
+    "reason": "history"
+   },
+   {
+    "name": "Multiple aneurysms",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Basilar localization",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Dome width",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Dome height",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Neck width",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Dome-to-neck ratio",
+    "class": "T0",
+    "reason": "morphology from admission imaging"
+   },
+   {
+    "name": "Aspect ratio",
+    "class": "T0",
+    "reason": "morphology from admission imaging"
+   },
+   {
+    "name": "Irregular configuration",
+    "class": "T0",
+    "reason": "shape from admission imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "41025841",
+  "model_note": "Multivariable logistic (+PSM, MR secondary) of serum vitamin D and clinical outcome after aSAH; 12 covariates",
+  "n_vars": 12,
+  "n_T0": 12,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Vitamin D level",
+    "class": "T0",
+    "reason": "blood drawn within 24h of admission"
+   },
+   {
+    "name": "Vitamin D deficiency",
+    "class": "T0",
+    "reason": "same admission sample"
+   },
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "BMI",
+    "class": "T0",
+    "reason": "measured at admission"
+   },
+   {
+    "name": "Smoking",
+    "class": "T0",
+    "reason": "history"
+   },
+   {
+    "name": "Alcohol",
+    "class": "T0",
+    "reason": "history"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Hyperlipidemia",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Anterior aneurysm location",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Diabetes",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Multiple aneurysms",
+    "class": "T0",
+    "reason": "admission imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "41030561",
+  "model_note": "Cox nomogram for 1-year survival after non-traumatic SAH (MIMIC-IV); 11 variables",
+  "n_vars": 11,
+  "n_T0": 9,
+  "n_T1": 0,
+  "n_POST": 2,
+  "n_U": 0,
+  "pavr": 0.182,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic at ICU admission"
+   },
+   {
+    "name": "Respiratory rate",
+    "class": "T0",
+    "reason": "first-24h ICU vital sign"
+   },
+   {
+    "name": "RBC count",
+    "class": "T0",
+    "reason": "first-24h ICU lab"
+   },
+   {
+    "name": "Platelet count",
+    "class": "T0",
+    "reason": "first-24h ICU lab"
+   },
+   {
+    "name": "Potassium",
+    "class": "T0",
+    "reason": "first-24h ICU lab"
+   },
+   {
+    "name": "Sodium",
+    "class": "T0",
+    "reason": "first-24h ICU lab"
+   },
+   {
+    "name": "Anion gap",
+    "class": "T0",
+    "reason": "first-24h ICU lab"
+   },
+   {
+    "name": "BUN",
+    "class": "T0",
+    "reason": "first-24h ICU lab"
+   },
+   {
+    "name": "Glucose",
+    "class": "T0",
+    "reason": "first-24h ICU lab"
+   },
+   {
+    "name": "Hospital length of stay",
+    "class": "POST",
+    "reason": "outcome-process variable (discharge) used as predictor"
+   },
+   {
+    "name": "Sepsis during hospitalization",
+    "class": "POST",
+    "reason": "in-hospital complication used as predictor"
+   }
+  ]
+ },
+ {
+  "pmid": "41041684",
+  "model_note": "Logistic regression (best of 8 ML) for in-hospital mortality in SAH (MIMIC-IV); 12 LASSO features, all first-ICU-day",
+  "n_vars": 12,
+  "n_T0": 12,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Sodium (max)",
+    "class": "T0",
+    "reason": "first ICU day lab"
+   },
+   {
+    "name": "SAPS II",
+    "class": "T0",
+    "reason": "first-ICU-day severity score"
+   },
+   {
+    "name": "Admission age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "BUN",
+    "class": "T0",
+    "reason": "first ICU day lab"
+   },
+   {
+    "name": "Glucose",
+    "class": "T0",
+    "reason": "first ICU day lab"
+   },
+   {
+    "name": "SOFA",
+    "class": "T0",
+    "reason": "first-ICU-day severity score"
+   },
+   {
+    "name": "Heart rate",
+    "class": "T0",
+    "reason": "first ICU day vital sign"
+   },
+   {
+    "name": "APS III",
+    "class": "T0",
+    "reason": "first-ICU-day severity score"
+   },
+   {
+    "name": "Liver disease",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Creatinine",
+    "class": "T0",
+    "reason": "first ICU day lab"
+   },
+   {
+    "name": "SpO2",
+    "class": "T0",
+    "reason": "first ICU day vital sign"
+   },
+   {
+    "name": "Platelet count",
+    "class": "T0",
+    "reason": "first ICU day lab"
+   }
+  ]
+ },
+ {
+  "pmid": "41071220",
+  "model_note": "Multivariable logistic (stepwise AIC) for favorable mRS 0-2 at discharge (clazosentan era); 8 variables incl. post-treatment events",
+  "n_vars": 8,
+  "n_T0": 2,
+  "n_T1": 3,
+  "n_POST": 3,
+  "n_U": 0,
+  "pavr": 0.75,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "Clazosentan initial drug",
+    "class": "T1",
+    "reason": "post-treatment medication"
+   },
+   {
+    "name": "Cilostazol",
+    "class": "T1",
+    "reason": "post-treatment medication"
+   },
+   {
+    "name": "Statin",
+    "class": "T1",
+    "reason": "post-treatment medication"
+   },
+   {
+    "name": "Vasospasm-related DCI",
+    "class": "POST",
+    "reason": "outcome complication used as predictor"
+   },
+   {
+    "name": "Brain edema",
+    "class": "POST",
+    "reason": "post-treatment imaging complication"
+   },
+   {
+    "name": "Hypotension (postoperative complication)",
+    "class": "POST",
+    "reason": "post-treatment complication"
+   }
+  ]
+ },
+ {
+  "pmid": "41088672",
+  "model_note": "Logistic regression of admission BNP elevation (>100 pg/mL) on outcomes after PSM; 6 covariates",
+  "n_vars": 6,
+  "n_T0": 6,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Admission BNP elevation",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "PSM covariate, demographic"
+   },
+   {
+    "name": "Smoking",
+    "class": "T0",
+    "reason": "PSM covariate, history"
+   },
+   {
+    "name": "Alcohol",
+    "class": "T0",
+    "reason": "PSM covariate, history"
+   },
+   {
+    "name": "CAD history",
+    "class": "T0",
+    "reason": "PSM covariate, comorbidity"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "PSM covariate, admission grading"
+   }
+  ]
+ },
+ {
+  "pmid": "41125709",
+  "model_note": "Nomogram for aneurysm-related acute oculomotor nerve palsy; 3 variables",
+  "n_vars": 3,
+  "n_T0": 3,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Female sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Pupillary changes",
+    "class": "T0",
+    "reason": "admission clinical exam"
+   },
+   {
+    "name": "D-dimer > 0.675 mg/L",
+    "class": "T0",
+    "reason": "admission lab"
+   }
+  ]
+ },
+ {
+  "pmid": "41209263",
+  "model_note": "PSM cohort Neuroform Atlas vs Enterprise 2 stents; 9 PS covariates (treatment arm = exposure, not counted)",
+  "n_vars": 9,
+  "n_T0": 9,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Smoking",
+    "class": "T0",
+    "reason": "history"
+   },
+   {
+    "name": "Alcohol",
+    "class": "T0",
+    "reason": "history"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Max diameter",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Neck size",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Dome-to-neck ratio",
+    "class": "T0",
+    "reason": "morphology from admission imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "41210212",
+  "model_note": "Super Learner ML for aneurysm rupture; 4 final interpretable predictors named in main text (full LASSO list in supplement)",
+  "n_vars": 4,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Irregular shape",
+    "class": "T0",
+    "reason": "admission imaging morphology"
+   },
+   {
+    "name": "SR",
+    "class": "T0",
+    "reason": "morphology from admission imaging"
+   },
+   {
+    "name": "WSSmin",
+    "class": "T0",
+    "reason": "CFD derived from admission imaging geometry"
+   }
+  ]
+ },
+ {
+  "pmid": "41214665",
+  "model_note": "Random forest predicting AKI after aSAH; top-10 SHAP features from day-1 feature set",
+  "n_vars": 10,
+  "n_T0": 10,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "GCS",
+    "class": "T0",
+    "reason": "day-1 admission clinical score"
+   },
+   {
+    "name": "Mean blood pressure",
+    "class": "T0",
+    "reason": "day-1 vital sign"
+   },
+   {
+    "name": "Creatinine",
+    "class": "T0",
+    "reason": "day-1 lab"
+   },
+   {
+    "name": "Cystatin C",
+    "class": "T0",
+    "reason": "day-1 lab"
+   },
+   {
+    "name": "Albumin",
+    "class": "T0",
+    "reason": "day-1 lab"
+   },
+   {
+    "name": "Neutrophil count",
+    "class": "T0",
+    "reason": "day-1 lab"
+   },
+   {
+    "name": "LDH",
+    "class": "T0",
+    "reason": "day-1 lab"
+   },
+   {
+    "name": "Glucose",
+    "class": "T0",
+    "reason": "day-1 lab"
+   },
+   {
+    "name": "WBC",
+    "class": "T0",
+    "reason": "day-1 lab"
+   },
+   {
+    "name": "Sodium",
+    "class": "T0",
+    "reason": "day-1 lab"
+   }
+  ]
+ },
+ {
+  "pmid": "41300194",
+  "model_note": "Logistic regression (best of compared models) for moderate/severe cerebral vasospasm; 12 OR-table variables",
+  "n_vars": 12,
+  "n_T0": 8,
+  "n_T1": 3,
+  "n_POST": 1,
+  "n_U": 0,
+  "pavr": 0.333,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "Fisher grade",
+    "class": "T0",
+    "reason": "admission CT grading"
+   },
+   {
+    "name": "Aneurysm presence",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Aneurysm max diameter",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Dome height",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Female sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "ACom location",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "EVD implanted",
+    "class": "T1",
+    "reason": "post-admission procedure"
+   },
+   {
+    "name": "Clipping",
+    "class": "T1",
+    "reason": "treatment modality"
+   },
+   {
+    "name": "Coiling",
+    "class": "T1",
+    "reason": "treatment modality"
+   },
+   {
+    "name": "CNS infection during treatment",
+    "class": "POST",
+    "reason": "in-hospital treatment complication"
+   }
+  ]
+ },
+ {
+  "pmid": "41316320",
+  "model_note": "Gradient boosting predicting poor short-term outcome (mRS at discharge); 9 admission variables",
+  "n_vars": 9,
+  "n_T0": 9,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "GCS",
+    "class": "T0",
+    "reason": "admission clinical score"
+   },
+   {
+    "name": "Modified Fisher grade",
+    "class": "T0",
+    "reason": "admission CT grading"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "PNI",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   },
+   {
+    "name": "NAR",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   },
+   {
+    "name": "CLR",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   },
+   {
+    "name": "SII",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   },
+   {
+    "name": "Procalcitonin",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "PLR",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   }
+  ]
+ },
+ {
+  "pmid": "41350758",
+  "model_note": "PSM cohort volatile vs intravenous anesthetics for SAH surgery (DPC database); 29 PS covariates (treatment arm = exposure)",
+  "n_vars": 29,
+  "n_T0": 25,
+  "n_T1": 3,
+  "n_POST": 0,
+  "n_U": 1,
+  "pavr": 0.138,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Smoking",
+    "class": "T0",
+    "reason": "history"
+   },
+   {
+    "name": "BMI",
+    "class": "T0",
+    "reason": "admission measurement"
+   },
+   {
+    "name": "JCS at admission",
+    "class": "T0",
+    "reason": "admission consciousness grading"
+   },
+   {
+    "name": "Ambulance use",
+    "class": "T0",
+    "reason": "admission circumstance"
+   },
+   {
+    "name": "Financial year",
+    "class": "T0",
+    "reason": "administrative"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Charlson comorbidity index",
+    "class": "T0",
+    "reason": "comorbidity score"
+   },
+   {
+    "name": "Timing of surgery (weekday/weekend)",
+    "class": "T0",
+    "reason": "admission/scheduling characteristic"
+   },
+   {
+    "name": "ICU/HDU before surgery",
+    "class": "T0",
+    "reason": "preoperative care location before intervention"
+   },
+   {
+    "name": "Pre-surgery dopamine",
+    "class": "T0",
+    "reason": "preoperative medication use on day of surgery"
+   },
+   {
+    "name": "Pre-surgery dobutamine",
+    "class": "T0",
+    "reason": "preoperative medication"
+   },
+   {
+    "name": "Pre-surgery noradrenalin",
+    "class": "T0",
+    "reason": "preoperative medication"
+   },
+   {
+    "name": "Pre-surgery CPR",
+    "class": "T0",
+    "reason": "preoperative event"
+   },
+   {
+    "name": "Pre-surgery RRT",
+    "class": "T0",
+    "reason": "preoperative procedure"
+   },
+   {
+    "name": "Pre-surgery conventional oxygen",
+    "class": "T0",
+    "reason": "preoperative supportive care"
+   },
+   {
+    "name": "Pre-surgery non-invasive ventilation",
+    "class": "T0",
+    "reason": "preoperative supportive care"
+   },
+   {
+    "name": "Pre-surgery invasive mechanical ventilation",
+    "class": "T0",
+    "reason": "preoperative supportive care"
+   },
+   {
+    "name": "Pre-surgery fentanyl",
+    "class": "T0",
+    "reason": "preoperative medication"
+   },
+   {
+    "name": "Pre-surgery midazolam",
+    "class": "T0",
+    "reason": "preoperative medication"
+   },
+   {
+    "name": "Pre-surgery propofol",
+    "class": "T0",
+    "reason": "preoperative medication"
+   },
+   {
+    "name": "Pre-surgery dexmedetomidine",
+    "class": "T0",
+    "reason": "preoperative medication"
+   },
+   {
+    "name": "Pre-surgery thiopental",
+    "class": "T0",
+    "reason": "preoperative medication"
+   },
+   {
+    "name": "Pre-surgery albumin (day of surgery)",
+    "class": "T0",
+    "reason": "day-of-surgery medication"
+   },
+   {
+    "name": "Type of surgery (IR vs clipping)",
+    "class": "T1",
+    "reason": "treatment modality itself"
+   },
+   {
+    "name": "Continuous ventricular drainage",
+    "class": "T1",
+    "reason": "post-decision drainage procedure"
+   },
+   {
+    "name": "Spinal drainage",
+    "class": "T1",
+    "reason": "post-decision drainage procedure"
+   },
+   {
+    "name": "Difficulty of anesthesia",
+    "class": "U",
+    "reason": "timing/definition not described"
+   }
+  ]
+ },
+ {
+  "pmid": "41368359",
+  "model_note": "XGBoost predicting lower-extremity DVT after aSAH; 6 admission variables",
+  "n_vars": 6,
+  "n_T0": 6,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Albumin",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "D-dimer",
+    "class": "T0",
+    "reason": "admission lab"
+   },
+   {
+    "name": "GCS",
+    "class": "T0",
+    "reason": "admission clinical score"
+   },
+   {
+    "name": "AISI",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   },
+   {
+    "name": "MCA aneurysm",
+    "class": "T0",
+    "reason": "admission imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "41416274",
+  "model_note": "GEE logistic for Terson syndrome; final 2-variable model",
+  "n_vars": 2,
+  "n_T0": 2,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Posterior globe thickness on initial pretreatment head CT",
+    "class": "T0",
+    "reason": "measured on initial pretreatment CT"
+   },
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   }
+  ]
+ },
+ {
+  "pmid": "41440086",
+  "model_note": "PSM cohort stent-assisted coiling vs flow diversion; 4 PS covariates (treatment arm = exposure)",
+  "n_vars": 4,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Aneurysm size",
+    "class": "T0",
+    "reason": "admission imaging"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "admission imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "41458111",
+  "model_note": "Neural network predicting delayed cerebral ischemia; 8 first-24h admission variables",
+  "n_vars": 8,
+  "n_T0": 8,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "GCS",
+    "class": "T0",
+    "reason": "admission clinical score"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "Modified Fisher grade",
+    "class": "T0",
+    "reason": "admission CT grading"
+   },
+   {
+    "name": "PNI",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   },
+   {
+    "name": "NAR",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   },
+   {
+    "name": "NLPR",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   },
+   {
+    "name": "CLR",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   },
+   {
+    "name": "Procalcitonin",
+    "class": "T0",
+    "reason": "admission lab"
+   }
+  ]
+ },
+ {
+  "pmid": "41466316",
+  "model_note": "Multivariable logistic predicting preoperative early rebleeding; 4 admission variables (within 6h)",
+  "n_vars": 4,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "NHR (neutrophil/HDL-C ratio)",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "admission grading"
+   },
+   {
+    "name": "mFisher grade",
+    "class": "T0",
+    "reason": "admission CT grading"
+   },
+   {
+    "name": "aPTT",
+    "class": "T0",
+    "reason": "admission lab"
+   }
+  ]
+ },
+ {
+  "pmid": "41509692",
+  "model_note": "VASS-DCI score for DCI after aSAH; 4 final score variables (nonsignificant multivariable vars excluded from score)",
+  "n_vars": 4,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Age >= 56y",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "VASOGRADE (yellow/red)",
+    "class": "T0",
+    "reason": "admission WFNS+CT-based grading"
+   },
+   {
+    "name": "SII >= 2,056,309",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   },
+   {
+    "name": "SIRI >= 5,568",
+    "class": "T0",
+    "reason": "admission lab-derived index"
+   }
+  ]
+ },
+ {
+  "pmid": "41602996",
+  "model_note": "LR (best of 8 ML) clinical-radiological nomogram for chronic hydrocephalus after aSAH; 6 independent predictors",
+  "n_vars": 6,
+  "n_T0": 3,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 2,
+  "pavr": 0.5,
+  "variables": [
+   {
+    "name": "CSF lactic acid level",
+    "class": "U",
+    "reason": "CSF sampling timing relative to decision point not specified"
+   },
+   {
+    "name": "Sodium (Na)",
+    "class": "T0",
+    "reason": "admission blood lab"
+   },
+   {
+    "name": "Corpus callosum angle",
+    "class": "T0",
+    "reason": "measured on admission CT"
+   },
+   {
+    "name": "Interval to blood clearance",
+    "class": "T1",
+    "reason": "serial follow-up CT until complete blood absorption, after decision point"
+   },
+   {
+    "name": "Periventricular white matter changes",
+    "class": "U",
+    "reason": "CT timing of this assessment not clearly specified"
+   },
+   {
+    "name": "Hematoma volume",
+    "class": "T0",
+    "reason": "3D-Unet quantified hemorrhage volume at admission"
+   }
+  ]
+ },
+ {
+  "pmid": "41608727",
+  "model_note": "TriNetX PSM GLP-1RA vs non-user in T2DM + UIA after endovascular treatment; 11 pre-index PS covariates (exposure = GLP-1RA use)",
+  "n_vars": 11,
+  "n_T0": 11,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic at index"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Race",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "BMI",
+    "class": "T0",
+    "reason": "pre-index measurement"
+   },
+   {
+    "name": "Hydrocephalus",
+    "class": "T0",
+    "reason": "pre-index diagnosis"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "pre-index comorbidity"
+   },
+   {
+    "name": "Diabetes",
+    "class": "T0",
+    "reason": "pre-index comorbidity (cohort criterion)"
+   },
+   {
+    "name": "Atrial fibrillation",
+    "class": "T0",
+    "reason": "pre-index comorbidity"
+   },
+   {
+    "name": "Ischemic heart disease",
+    "class": "T0",
+    "reason": "pre-index comorbidity"
+   },
+   {
+    "name": "Chronic kidney disease",
+    "class": "T0",
+    "reason": "pre-index comorbidity"
+   },
+   {
+    "name": "Liver disease",
+    "class": "T0",
+    "reason": "pre-index comorbidity"
+   }
+  ]
+ },
+ {
+  "pmid": "41669532",
+  "model_note": "PSM cohort microsurgical trapping vs EVT in aSAH requiring EVD; 16 preoperative PS covariates (treatment arm = exposure)",
+  "n_vars": 16,
+  "n_T0": 16,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": [
+   {
+    "name": "Age",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Sex",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Residence",
+    "class": "T0",
+    "reason": "demographic"
+   },
+   {
+    "name": "Hypertension",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Diabetes",
+    "class": "T0",
+    "reason": "comorbidity"
+   },
+   {
+    "name": "Prior stroke",
+    "class": "T0",
+    "reason": "history"
+   },
+   {
+    "name": "Smoking",
+    "class": "T0",
+    "reason": "history"
+   },
+   {
+    "name": "Alcohol",
+    "class": "T0",
+    "reason": "history"
+   },
+   {
+    "name": "Time from onset to surgery",
+    "class": "T0",
+    "reason": "preoperative timing characteristic"
+   },
+   {
+    "name": "ICH/IVH presence",
+    "class": "T0",
+    "reason": "preoperative imaging"
+   },
+   {
+    "name": "Hunt-Hess grade",
+    "class": "T0",
+    "reason": "preoperative grading"
+   },
+   {
+    "name": "WFNS grade",
+    "class": "T0",
+    "reason": "preoperative grading"
+   },
+   {
+    "name": "Aneurysm location",
+    "class": "T0",
+    "reason": "preoperative imaging"
+   },
+   {
+    "name": "Aneurysm size",
+    "class": "T0",
+    "reason": "preoperative imaging"
+   },
+   {
+    "name": "Number of aneurysms",
+    "class": "T0",
+    "reason": "preoperative imaging"
+   },
+   {
+    "name": "Preoperative hydrocephalus",
+    "class": "T0",
+    "reason": "preoperative imaging"
+   }
+  ]
+ },
+ {
+  "pmid": "35783143",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 7,
+  "n_T0": 5,
+  "n_T1": 2,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.29,
+  "variables": []
+ },
+ {
+  "pmid": "35984334",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 10,
+  "n_T0": 7,
+  "n_T1": 3,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.3,
+  "variables": []
+ },
+ {
+  "pmid": "36034376",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 10,
+  "n_T0": 1,
+  "n_T1": 2,
+  "n_POST": 0,
+  "n_U": 7,
+  "pavr": 0.9,
+  "variables": []
+ },
+ {
+  "pmid": "36147044",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 6,
+  "n_T0": 5,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.17,
+  "variables": []
+ },
+ {
+  "pmid": "36313499",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 12,
+  "n_T0": 11,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.08,
+  "variables": []
+ },
+ {
+  "pmid": "36324387",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 4,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": []
+ },
+ {
+  "pmid": "36507324",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 4,
+  "n_T0": 3,
+  "n_T1": 0,
+  "n_POST": 1,
+  "n_U": 0,
+  "pavr": 0.25,
+  "variables": []
+ },
+ {
+  "pmid": "36704009",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 4,
+  "n_T0": 2,
+  "n_T1": 1,
+  "n_POST": 1,
+  "n_U": 0,
+  "pavr": 0.5,
+  "variables": []
+ },
+ {
+  "pmid": "36709247",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 4,
+  "n_T0": 4,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": []
+ },
+ {
+  "pmid": "36845638",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 5,
+  "n_T0": 0,
+  "n_T1": 3,
+  "n_POST": 2,
+  "n_U": 0,
+  "pavr": 1.0,
+  "variables": []
+ },
+ {
+  "pmid": "37020068",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 3,
+  "n_T0": 2,
+  "n_T1": 1,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.33,
+  "variables": []
+ },
+ {
+  "pmid": "37034089",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 4,
+  "n_T0": 3,
+  "n_T1": 0,
+  "n_POST": 1,
+  "n_U": 0,
+  "pavr": 0.25,
+  "variables": []
+ },
+ {
+  "pmid": "37076865",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 6,
+  "n_T0": 6,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": []
+ },
+ {
+  "pmid": "37198730",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 5,
+  "n_T0": 5,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": []
+ },
+ {
+  "pmid": "37273707",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 5,
+  "n_T0": 5,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": []
+ },
+ {
+  "pmid": "37287438",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 7,
+  "n_T0": 7,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": []
+ },
+ {
+  "pmid": "37396872",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 3,
+  "n_T0": 3,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": []
+ },
+ {
+  "pmid": "37424159",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 4,
+  "n_T0": 2,
+  "n_T1": 0,
+  "n_POST": 2,
+  "n_U": 0,
+  "pavr": 0.5,
+  "variables": []
+ },
+ {
+  "pmid": "37581038",
+  "model_note": "batch2摘要行(变量明细见第2批agent trace)",
+  "n_vars": 16,
+  "n_T0": 16,
+  "n_T1": 0,
+  "n_POST": 0,
+  "n_U": 0,
+  "pavr": 0.0,
+  "variables": []
+ }
+]

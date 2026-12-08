@@ -1,0 +1,91 @@
+{
+  "D1_timing_class": {
+    "rule": "Unique plurality; ties excluded, not adjudicated; sensitivity only",
+    "n_included": 114,
+    "n_reference": 114,
+    "plurality_kappa": 0.9873375541486171,
+    "plurality_agreement": 0.9912280701754386,
+    "plurality_bootstrap95": [
+      0.9598919898188204,
+      1.0
+    ],
+    "lexicographic_tiebreak_sensitivity": {
+      "n": 114,
+      "kappa": 0.9873375541486171,
+      "agreement": 0.9912280701754386
+    },
+    "n_ties": 0,
+    "ties": [],
+    "n_without_absolute_majority": 1,
+    "without_absolute_majority": [
+      "V013"
+    ],
+    "pairwise_agreement": 0.8043859649122806,
+    "group_Fleiss": {
+      "clinician": 0.7506275550455426,
+      "nonclinician": 0.694566498767549
+    }
+  },
+  "D3_causal_role": {
+    "rule": "Unique plurality; ties excluded, not adjudicated; sensitivity only",
+    "n_included": 111,
+    "n_reference": 114,
+    "plurality_kappa": 1.0,
+    "plurality_agreement": 1.0,
+    "plurality_bootstrap95": [
+      1.0,
+      1.0
+    ],
+    "lexicographic_tiebreak_sensitivity": {
+      "n": 114,
+      "kappa": 0.9745478901540522,
+      "agreement": 0.9824561403508771
+    },
+    "n_ties": 3,
+    "ties": [
+      "V013",
+      "V047",
+      "V103"
+    ],
+    "n_without_absolute_majority": 3,
+    "without_absolute_majority": [
+      "V013",
+      "V047",
+      "V103"
+    ],
+    "pairwise_agreement": 0.807017543859649,
+    "group_Fleiss": {
+      "clinician": 0.6973231172106105,
+      "nonclinician": 0.7737721184058209
+    }
+  },
+  "D4_reproducibility": {
+    "rule": "Unique plurality; ties excluded, not adjudicated; sensitivity only",
+    "n_included": 113,
+    "n_reference": 114,
+    "plurality_kappa": 0.9802998605299861,
+    "plurality_agreement": 0.9911504424778761,
+    "plurality_bootstrap95": [
+      0.9341836944588658,
+      1.0
+    ],
+    "lexicographic_tiebreak_sensitivity": {
+      "n": 114,
+      "kappa": 0.9803820340733091,
+      "agreement": 0.9912280701754386
+    },
+    "n_ties": 1,
+    "ties": [
+      "V070"
+    ],
+    "n_without_absolute_majority": 1,
+    "without_absolute_majority": [
+      "V070"
+    ],
+    "pairwise_agreement": 0.8859649122807017,
+    "group_Fleiss": {
+      "clinician": 0.6882348563774372,
+      "nonclinician": 0.883076923076923
+    }
+  }
+}

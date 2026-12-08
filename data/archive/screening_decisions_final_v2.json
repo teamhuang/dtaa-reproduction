@@ -1,0 +1,5114 @@
+[
+ {
+  "pmid": "41632142",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41602996",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41573412",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41509692",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41492271",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41464620",
+  "decision": "exclude",
+  "reason": "综述/meta分析",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41458111",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41457759",
+  "decision": "exclude",
+  "reason": "综述/meta分析",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41454218",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41440091",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41430430",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41416274",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41381934",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41376372",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41370993",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41368359",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41362357",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41358665",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41353157",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41331222",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41316320",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41303893",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41300194",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41247872",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41221640",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41214665",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41210212",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41206123",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41192503",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41182964",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41163388",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41159199",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41131427",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41125709",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41101005",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41093053",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41087867",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41071220",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41041684",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41030561",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41008736",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41001201",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40992903",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40977123",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40953192",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40941723",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40931419",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40913905",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40897799",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40869047",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40866785",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40849351",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40851533",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40837307",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40832155",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40812154",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40789804",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40777854",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40750977",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40745607",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40728112",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40714016",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40704793",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40698383",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40676132",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40672443",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40637918",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40630917",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40623157",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40617943",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40612800",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40593295",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40593222",
+  "decision": "exclude",
+  "reason": "综述/meta分析",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40553207",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40553205",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40549373",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40538654",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40529435",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40527202",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40521908",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40512286",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40500024",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40481738",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40461326",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40410679",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40408207",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40406704",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40404709",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40401030",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40392753",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40391949",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40389926",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40382487",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40382387",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40364189",
+  "decision": "exclude",
+  "reason": "综述/meta分析",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40359606",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40347370",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40346609",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40331551",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40330633",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40313967",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40307736",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40292116",
+  "decision": "exclude",
+  "reason": "儿童",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40288200",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40274967",
+  "decision": "exclude",
+  "reason": "动物",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40267124",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40247428",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40237244",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40160450",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40148442",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40144625",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40107139",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40094914",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40090999",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40086726",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40071129",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40035131",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40004675",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "40001704",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39987975",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39952404",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39944838",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39941302",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39915823",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39904865",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39860581",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39847548",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39845936",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39839880",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39834511",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39833976",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39830284",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39812848",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39812775",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39808323",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39777613",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39775311",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39734625",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39726593",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39697790",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39678712",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39676383",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39673838",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39662533",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39654253",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39653080",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39632479",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39617666",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39597047",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39582207",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39566737",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39554762",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39549086",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39540961",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39498392",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39495370",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39451365",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39421568",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39410560",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39406577",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39394735",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39387003",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39377831",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39322547",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39314605",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39313739",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39303457",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39301423",
+  "decision": "exclude",
+  "reason": "综述/meta分析",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39293708",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39276974",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39228509",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39206894",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39178884",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39178095",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39165486",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39156083",
+  "decision": "exclude",
+  "reason": "综述/meta分析",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39155149",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39138338",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39137716",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39127524",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39118007",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39111661",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41586285",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39097679",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39086933",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39065954",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39061961",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39061742",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39008990",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "39004674",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38979407",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38959913",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38917414",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38897129",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38893725",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38893675",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38882700",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38867375",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38849112",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38839094",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38820263",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38817542",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38802769",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38778144",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38761459",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41585390",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38714826",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38710407",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38707310",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38694771",
+  "decision": "exclude",
+  "reason": "综述/meta分析",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38685951",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38648283",
+  "decision": "exclude",
+  "reason": "综述/meta分析",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38610872",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38576532",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38552240",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38538213",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38519154",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38486761",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38458896",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38434203",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38431285",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38426204",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38418166",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38405758",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38402693",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38390814",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38390597",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38389717",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38370422",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38348744",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38340555",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38263492",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38259653",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38248225",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38239880",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38238009",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38221995",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38192749",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38176118",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38167614",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38134551",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38094841",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38066403",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38062817",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38055677",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38024864",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38002653",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "38000457",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37994964",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37914393",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37900597",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37842571",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37833055",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37828549",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37821029",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37800799",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37795593",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37745673",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37742034",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41585059",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37690163",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37670075",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37662499",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37662339",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37646791",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37635208",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37627886",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37627852",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37626541",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37624541",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37609653",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37607561",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37598472",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37597661",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37596512",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37581038",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37575301",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37574119",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37556901",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37552697",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37552292",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37542820",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37466187",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37456640",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37424159",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37414571",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37410216",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37396872",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37347626",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37329347",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37322745",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37318572",
+  "decision": "exclude",
+  "reason": "综述/meta分析",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37316197",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37287438",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37273707",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37229954",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37210332",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37210268",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37198730",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37188901",
+  "decision": "exclude",
+  "reason": "评论社论",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37165260",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37160546",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37142819",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37127799",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37123440",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37099175",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37076865",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37070145",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37041519",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37034089",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37034067",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37025203",
+  "decision": "exclude",
+  "reason": "评论社论",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37020068",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "37007909",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36914029",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36894789",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36866161",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36846982",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36845638",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36844725",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36829066",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36803690",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36780759",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36737273",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36725720",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36709247",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36707467",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36704009",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36700228",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36655558",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36639236",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36634984",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36626819",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36626087",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36601725",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36601346",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36547421",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36507324",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36505076",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36481326",
+  "decision": "exclude",
+  "reason": "综述/meta分析",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36438795",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36410705",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36353134",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36347333",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36340761",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36330394",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36324387",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36323345",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36313499",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36248807",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36242993",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36182752",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36168119",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36158942",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36147044",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36119698",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36090875",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36085330",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36057911",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36046367",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36034376",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "36017047",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35997829",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35989938",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35984334",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35983497",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35983494",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35939977",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35928124",
+  "decision": "exclude",
+  "reason": "协议论文",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35887741",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35881023",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35811607",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35792717",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35783143",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35756931",
+  "decision": "exclude",
+  "reason": "评论社论",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35750930",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35747431",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35734777",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35711443",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35696475",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35677817",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35647040",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35645962",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35645777",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35615596",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35612124",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35609376",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35581969",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35567655",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35528813",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35528737",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35481272",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35378822",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35359648",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35352273",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35344098",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35340252",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35338884",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35307554",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35294371",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35292571",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35284689",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35250455",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35239935",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35227316",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35188950",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35182202",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35142407",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35125410",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35113076",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "35061990",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34988173",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34978375",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34966957",
+  "decision": "exclude",
+  "reason": "评论社论",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34961458",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34949617",
+  "decision": "exclude",
+  "reason": "协议论文",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34912282",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34862556",
+  "decision": "exclude",
+  "reason": "综述/meta分析",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34853673",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34714418",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34677832",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34672139",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34661861",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34654860",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34539377",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34526447",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34512523",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34512505",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34459846",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34456680",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34389965",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34385967",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34320688",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34297000",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34277282",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34276391",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34238015",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34214980",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34128086",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34055880",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "34025556",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33971625",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33860397",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33837806",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33831086",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33807191",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33805171",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33692741",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33690001",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33664115",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33661704",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33659913",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33631473",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33598347",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33596676",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33588595",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33582769",
+  "decision": "exclude",
+  "reason": "评论社论",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33567366",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33556179",
+  "decision": "exclude",
+  "reason": "评论社论",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33548918",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33519680",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33474607",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33470214",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33469656",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33440997",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33424738",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33408908",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33403004",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33381075",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33311535",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33281725",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33257700",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33222906",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33219150",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33192969",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33184232",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33122142",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33115300",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33097563",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33095174",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33092930",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33059716",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33052466",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33044089",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "33017031",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32990362",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32886911",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32836062",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32807421",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32779716",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32689632",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32671649",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32642833",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32639630",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32474633",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32373167",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32373039",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32358656",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32357322",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32350658",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32332844",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32308881",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32232172",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32166253",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32113481",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32107733",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "32092246",
+  "decision": "exclude",
+  "reason": "协议论文",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31857996",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31760531",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31756713",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31689186",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31669725",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31444288",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31407513",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31295616",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31288671",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31261120",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31260850",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31173130",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31158537",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31096607",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31093884",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31083289",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "31063997",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30989629",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30873104",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30869562",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30703765",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30610986",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30593281",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30573461",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30544356",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30539379",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30453461",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30415227",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30257699",
+  "decision": "exclude",
+  "reason": "协议论文",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30094777",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "30011026",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "29741225",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "29563892",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "29556884",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "29535267",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "29410174",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "29180083",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "28983801",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "28973260",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "28973169",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "28718048",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "28575406",
+  "decision": "exclude",
+  "reason": "评论社论",
+  "family": "prediction"
+ },
+ {
+  "pmid": "28419304",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "28363976",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "28327974",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "28153618",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "27629096",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "27633019",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "27583179",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "27544333",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "27518526",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "27486167",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "27392898",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "27163553",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "27035175",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "prediction"
+ },
+ {
+  "pmid": "26985635",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "26918845",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "26912185",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "26869386",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "26619334",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "26531286",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "26467798",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "26439625",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "prediction"
+ },
+ {
+  "pmid": "26396029",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "26330414",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "26036974",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "25963292",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "25920954",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "25757900",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "25753954",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "prediction"
+ },
+ {
+  "pmid": "25690542",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "prediction"
+ },
+ {
+  "pmid": "24903807",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "prediction"
+ },
+ {
+  "pmid": "41669532",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41608727",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41589184",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "41467361",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "41466316",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41440086",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41419691",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "41414989",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "41350758",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41326862",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41289977",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41265243",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41209263",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41186582",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41152643",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41088672",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41055337",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41043189",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41037510",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "41025841",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40991039",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "40903458",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40864201",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40831306",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40801939",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40759862",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40739266",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40672450",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "40670087",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "40639027",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40609829",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40561725",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "40538347",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40488458",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "causal"
+ },
+ {
+  "pmid": "40459428",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40383266",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40355989",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40340758",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40329063",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40283546",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40252695",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40189271",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40186899",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40183839",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "40160637",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "40152857",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "40022282",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "39951696",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39951165",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39835296",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39835158",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "causal"
+ },
+ {
+  "pmid": "39818538",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39815113",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39793005",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39787891",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "39721116",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "39706516",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "39705700",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39697441",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "39609577",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39581616",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39575848",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "39562388",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39487205",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39418884",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39402128",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39317440",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39242449",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39186554",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39142039",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39126723",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "39070053",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38985351",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "41586290",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38964524",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38904817",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38896270",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38884151",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38882701",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38839284",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38820613",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38787930",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "38783204",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38704548",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38703244",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38690207",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "38635381",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38631904",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38547230",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38515449",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "38429610",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38419712",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "38391195",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38384393",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "38367859",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38299332",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "38278329",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "38256685",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "38253923",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38239324",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38233118",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38217043",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "38171610",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38162442",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "38156544",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38154680",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "38129241",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "38090273",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38043742",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38038438",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "38002686",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "38002504",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "37978512",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "37956998",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37936706",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37879435",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37853930",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37839574",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37833519",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37828361",
+  "decision": "exclude",
+  "reason": "动物",
+  "family": "causal"
+ },
+ {
+  "pmid": "37821722",
+  "decision": "exclude",
+  "reason": "评论社论",
+  "family": "causal"
+ },
+ {
+  "pmid": "37778032",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37759833",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37728829",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37708395",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37692059",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37683917",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "37610642",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37593278",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "37564429",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "37544205",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37507145",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37470917",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37454067",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "37440166",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "37351090",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "37314476",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37311867",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "37292403",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37258986",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "37251226",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "causal"
+ },
+ {
+  "pmid": "37236144",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37230749",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37197932",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37187463",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "causal"
+ },
+ {
+  "pmid": "37139814",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37131089",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37020515",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "36937535",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "36848431",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "36845444",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "36831800",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "36782124",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "36756245",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "36699470",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "36657714",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "36599431",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "36498609",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "36471182",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "36351814",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "36300369",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "36228503",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "36182063",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "36138920",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "36051223",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "36050538",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35996234",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35995358",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35983431",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35927056",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35907352",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35870093",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35860187",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "35783134",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35741622",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35669008",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "35652345",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "35636381",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35502188",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35366711",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35321149",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "35314955",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35247129",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35197827",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "causal"
+ },
+ {
+  "pmid": "35187748",
+  "decision": "exclude",
+  "reason": "动物",
+  "family": "causal"
+ },
+ {
+  "pmid": "35151920",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35131719",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35120326",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35113828",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "35069408",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37502280",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34972088",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34970707",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34940927",
+  "decision": "exclude",
+  "reason": "综述/meta分析",
+  "family": "causal"
+ },
+ {
+  "pmid": "34904214",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "34867713",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34834561",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34518447",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34460915",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34456854",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34302553",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34199671",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34192398",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34167330",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34097734",
+  "decision": "exclude",
+  "reason": "病例报告",
+  "family": "causal"
+ },
+ {
+  "pmid": "34087804",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "34044495",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "33874767",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "33809302",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "33664116",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "33653398",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "33595342",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "33352306",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "33349249",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "33292864",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "33290897",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "33269390",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "33250188",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "33210962",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "32972116",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "32938311",
+  "decision": "exclude",
+  "reason": "无建模",
+  "family": "causal"
+ },
+ {
+  "pmid": "32874736",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "32415845",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "32302985",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "32297677",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "32133521",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "32112936",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "32089437",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "32034105",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "37502381",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "31743053",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "31700716",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "31323638",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "31301387",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "31299650",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "31161421",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "30941626",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "30872197",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "30862582",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "30753682",
+  "decision": "exclude",
+  "reason": "病例报告",
+  "family": "causal"
+ },
+ {
+  "pmid": "30717052",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "30619033",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "30541114",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "30395651",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "30354989",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "30233292",
+  "decision": "exclude",
+  "reason": "仅影像/基因组",
+  "family": "causal"
+ },
+ {
+  "pmid": "30135253",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "30033486",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "29946013",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "29882706",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "29622625",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "29521594",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "29219758",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "29203688",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "29061461",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "29038077",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "28712897",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "28298035",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "27827324",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "27818312",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "27546338",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "27301932",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "27203138",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "27000643",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "26807687",
+  "decision": "exclude",
+  "reason": "人群不符",
+  "family": "causal"
+ },
+ {
+  "pmid": "26360422",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "26311713",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "26285662",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "26120925",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "26047409",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "25859810",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ },
+ {
+  "pmid": "25468878",
+  "decision": "exclude",
+  "reason": "边界条目经作者复核裁定维持排除(2026-11-25)",
+  "family": "causal"
+ },
+ {
+  "pmid": "25403841",
+  "decision": "include",
+  "reason": "符合标准",
+  "family": "causal"
+ }
+]

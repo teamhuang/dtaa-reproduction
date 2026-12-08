@@ -1,0 +1,9 @@
+reference,T0_available,T1_available,T1_intra,T1_post_decision,exposure,identifier,outcome,timing_unclear
+T0_available,245,8,0,5,0,1,10,6
+T1_available,0,8,1,1,0,0,0,0
+T1_intra,0,0,10,0,0,0,0,0
+T1_post_decision,4,3,0,104,0,0,2,2
+exposure,0,0,0,0,4,0,0,1
+identifier,1,0,0,0,0,31,3,0
+outcome,2,0,0,5,0,0,93,0
+timing_unclear,2,0,0,2,0,2,0,14

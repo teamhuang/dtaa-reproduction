@@ -1,0 +1,105 @@
+variable_id,dataset,raw_column,source_table,D1_temporal,T_t0,R_shared,C_clinical,D3_causal_role,D4_reproducibility,missing_pct,in_published_model
+E001,EARLYDRAIN,no,main,identifier,NA,1,NA,identifier,documented,0.0,False
+E002,EARLYDRAIN,random,main,identifier,NA,1,NA,identifier,documented,0.0,False
+E003,EARLYDRAIN,age,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E004,EARLYDRAIN,sex,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E005,EARLYDRAIN,height,main,T0_available,1,1,1,candidate_predictor,documented_with_missing,16.4,False
+E006,EARLYDRAIN,weight,main,T0_available,1,1,1,candidate_predictor,documented_with_missing,15.7,False
+E007,EARLYDRAIN,mrs_adm,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E008,EARLYDRAIN,gcs,main,T0_available,1,1,1,candidate_predictor,documented_with_missing,0.3,False
+E009,EARLYDRAIN,hh,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E010,EARLYDRAIN,sedation_adm,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E011,EARLYDRAIN,aneurysm_no,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E012,EARLYDRAIN,aneurysm_trt,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E013,EARLYDRAIN,infarct_trt,main,T1_post_decision,0,1,0,post_decision_predictor,documented,0.0,False
+E014,EARLYDRAIN,hemorrhage_trt,main,T1_post_decision,0,1,0,post_decision_predictor,documented,0.0,False
+E015,EARLYDRAIN,infarct_dch,main,outcome,0,1,0,outcome,documented,0.0,False
+E016,EARLYDRAIN,rehab_dch,main,outcome,0,1,0,outcome,documented_with_missing,13.6,False
+E017,EARLYDRAIN,barthel_dch,main,outcome,0,1,0,outcome,documented_with_missing,12.9,False
+E018,EARLYDRAIN,rehab_barthel_dch,main,outcome,0,1,0,outcome,documented_with_missing,13.9,False
+E019,EARLYDRAIN,mrs_dch,main,outcome,0,1,0,outcome,documented,0.0,False
+E020,EARLYDRAIN,rehab_score_180,main,outcome,0,1,0,outcome,documented_with_missing,16.0,False
+E021,EARLYDRAIN,barthel_180,main,outcome,0,1,0,outcome,documented_with_missing,16.0,False
+E022,EARLYDRAIN,rehab_barthel_180,main,outcome,0,1,0,outcome,documented_with_missing,16.0,False
+E023,EARLYDRAIN,mrs_180,main,outcome,0,1,0,outcome,documented,0.0,False
+E024,EARLYDRAIN,gos8_180,main,outcome,0,1,0,outcome,documented,0.0,False
+E025,EARLYDRAIN,aneurysm_circulation,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E026,EARLYDRAIN,aneurysm_location,main,T0_available,1,1,1,candidate_predictor,documented,0.0,False
+E027,EARLYDRAIN,aneurysm_size,main,T0_available,1,1,1,candidate_predictor,documented_with_missing,2.8,True
+E028,EARLYDRAIN,hemorrh_before,main,T0_available,1,1,1,candidate_predictor,documented,0.0,False
+E029,EARLYDRAIN,paresis_adm,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E030,EARLYDRAIN,aphasia_adm,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E031,EARLYDRAIN,loc_dch,main,outcome,0,1,0,outcome,documented,0.0,False
+E032,EARLYDRAIN,infection_dch,main,outcome,0,1,0,outcome,documented,0.0,False
+E033,EARLYDRAIN,gos8_dch,main,outcome,0,1,0,outcome,documented_with_missing,0.3,False
+E034,EARLYDRAIN,dch_imag_modality,main,outcome,0,1,0,outcome,documented,0.0,False
+E035,EARLYDRAIN,shunt_dch,main,outcome,0,1,0,outcome,documented,0.0,False
+E036,EARLYDRAIN,shunt_180,main,outcome,0,1,0,outcome,documented,0.0,False
+E037,EARLYDRAIN,nimodipine,main,timing_unclear,U,1,U,candidate_timing_unclear,documented,0.0,True
+E038,EARLYDRAIN,statin,main,timing_unclear,U,1,U,candidate_timing_unclear,documented,0.0,True
+E039,EARLYDRAIN,mg,main,timing_unclear,U,1,U,candidate_timing_unclear,documented,0.0,True
+E040,EARLYDRAIN,vs_clin,main,T1_post_decision,0,1,0,post_decision_predictor,documented,0.0,False
+E041,EARLYDRAIN,vs_angio_amount,main,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,22.6,False
+E042,EARLYDRAIN,vs_angio_trt_endo,main,T1_post_decision,0,1,0,post_decision_predictor,documented,0.0,False
+E043,EARLYDRAIN,query_180,main,outcome,0,1,0,outcome,documented_with_missing,1.0,False
+E044,EARLYDRAIN,evd_mean,main,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,26.1,False
+E045,EARLYDRAIN,ld_mean,main,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,51.2,False
+E046,EARLYDRAIN,csf_mean,main,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,11.5,True
+E047,EARLYDRAIN,evd_total,main,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,26.1,False
+E048,EARLYDRAIN,ld_total,main,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,51.2,False
+E049,EARLYDRAIN,csf_total,main,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,11.5,False
+E050,EARLYDRAIN,tcd_max,main,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,9.8,False
+E051,EARLYDRAIN,center_size,main,identifier,NA,1,NA,identifier,documented,0.0,False
+E052,EARLYDRAIN,wfns,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E053,EARLYDRAIN,ct_ivh,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E054,EARLYDRAIN,ct_ich,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E055,EARLYDRAIN,ct_origfisher,main,T0_available,1,1,1,candidate_predictor,documented,0.0,False
+E056,EARLYDRAIN,ct_modfisher,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+E057,EARLYDRAIN,days_sah_trt,main,T0_available,1,1,1,candidate_predictor,documented,0.0,False
+E058,EARLYDRAIN,days_sah_trt_ct,main,T0_available,1,1,1,candidate_predictor,documented,0.0,False
+E059,EARLYDRAIN,days_sah_icu,main,T0_available,1,1,1,candidate_predictor,documented,0.0,False
+E060,EARLYDRAIN,days_trt_icu,main,T0_available,1,1,1,candidate_predictor,documented,0.0,False
+E061,EARLYDRAIN,days_sah_ld,main,T0_available,1,1,1,candidate_predictor,documented_with_missing,51.2,False
+E062,EARLYDRAIN,days_angio_vs,main,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,22.6,False
+E063,EARLYDRAIN,days_sah_dch,main,T1_post_decision,0,1,0,post_decision_predictor,documented,0.0,False
+E064,EARLYDRAIN,days_sah_dch_imaging,main,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,5.6,False
+E065,EARLYDRAIN,days_sah_death,main,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,84.7,False
+E066,EARLYDRAIN,days_trt_ct,main,T0_available,1,1,1,candidate_predictor,documented,0.0,False
+E067,EARLYDRAIN,ITT,main,identifier,NA,1,NA,identifier,documented,0.0,False
+E068,EARLYDRAIN,per_protocol,main,identifier,NA,1,NA,identifier,documented_with_missing,12.9,False
+E069,EARLYDRAIN,as_treated,main,identifier,NA,1,NA,identifier,documented,0.0,False
+E070,EARLYDRAIN,"rr_map (日表, 聚合为rr_map_mean)",daily_aggregate,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True
+E071,EARLYDRAIN,"rr_syst (日表, 聚合为rr_syst_mean)",daily_aggregate,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True
+E072,EARLYDRAIN,"rr_dia (日表, 聚合为rr_dia_mean)",daily_aggregate,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True
+E073,EARLYDRAIN,"hb (日表, 聚合为hb_mean)",daily_aggregate,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True
+E074,EARLYDRAIN,"balance (日表, 聚合为balance_mean)",daily_aggregate,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True
+E075,EARLYDRAIN,"icp_7am (日表, 聚合为icp_7am_mean)",daily_aggregate,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True
+E076,EARLYDRAIN,"icp_high (日表, 聚合为icp_high_mean)",daily_aggregate,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True
+E077,EARLYDRAIN,bmi (派生: 体重kg/(身高m)^2),derived,T0_available,1,1,1,candidate_predictor,documented_with_missing,,True
+C001,Coiling2022,No,main,identifier,NA,1,NA,identifier,documented,0.0,False
+C002,Coiling2022,Sex,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+C003,Coiling2022,Age,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+C004,Coiling2022,Location 1,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+C005,Coiling2022,Location 2,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+C006,Coiling2022,Max size,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+C007,Coiling2022,Neck width,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+C008,Coiling2022,Ruptured,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+C009,Coiling2022,Baloon-assisted,main,T1_intra,0,1,0,intra_procedural,documented,0.0,True
+C010,Coiling2022,Stent-assisted,main,T1_intra,0,1,0,intra_procedural,documented,0.0,True
+C011,Coiling2022,MRRC,main,T1_available,0,1,0,post_decision_predictor,documented,0.0,True
+C012,Coiling2022,VER,main,T1_available,0,1,0,post_decision_predictor,documented_with_missing,6.4,True
+C013,Coiling2022,Re-treatment,main,outcome,0,1,0,outcome,documented,0.0,False
+C014,Coiling2022,Recurrence type,main,outcome,0,1,0,outcome,documented,0.0,False
+F013,Familial2016,"previous aSAH (原文校正变量, 未共享)",not_shared,T0_available,1,0,1,confounder_unshared,unobserved_in_shared_data,100.0,True
+F001,Familial2016,familial,main,exposure,1,1,1,exposure,documented,0.0,False
+F002,Familial2016,age,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+F003,Familial2016,women,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+F004,Familial2016,hypertension,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+F005,Familial2016,smoking,main,T0_available,1,1,1,candidate_predictor,documented_with_missing,2.4,True
+F006,Familial2016,size_ge7,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+F007,Familial2016,location,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+F008,Familial2016,laterality,main,T0_available,1,1,1,candidate_predictor,documented_with_missing,41.0,True
+F009,Familial2016,shape,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+F010,Familial2016,irregular,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+F011,Familial2016,ar_ge16,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True
+F012,Familial2016,pae,main,T0_available,1,1,1,candidate_predictor,documented,0.0,True

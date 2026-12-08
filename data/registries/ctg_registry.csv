@@ -1,0 +1,33 @@
+variable_id,dataset,raw_column,timing_class,shared,causal_role,in_published_model,note
+N01,CTG2126,LB,T0_available,1,candidate_predictor,1,online-observable in an early trace segment
+N02,CTG2126,AC,T0_available,1,candidate_predictor,1,online-observable in an early trace segment
+N03,CTG2126,FM,T0_available,1,candidate_predictor,1,online-observable in an early trace segment
+N04,CTG2126,UC,T0_available,1,candidate_predictor,1,online-observable in an early trace segment
+N05,CTG2126,ASTV,T0_available,1,candidate_predictor,1,online-observable in an early trace segment
+N06,CTG2126,MSTV,T0_available,1,candidate_predictor,1,online-observable in an early trace segment
+N07,CTG2126,ALTV,T0_available,1,candidate_predictor,1,online-observable in an early trace segment
+N08,CTG2126,MLTV,T0_available,1,candidate_predictor,1,online-observable in an early trace segment
+N09,CTG2126,DL,T0_available,1,candidate_predictor,1,online-observable in an early trace segment
+N10,CTG2126,DS,T0_available,1,candidate_predictor,1,online-observable in an early trace segment
+N11,CTG2126,DP,T0_available,1,candidate_predictor,1,online-observable in an early trace segment
+N12,CTG2126,Width,post_decision,1,post_decision_predictor,1,"whole-trace/offline summary, unavailable at t_early"
+N13,CTG2126,Min,post_decision,1,post_decision_predictor,1,"whole-trace/offline summary, unavailable at t_early"
+N14,CTG2126,Max,post_decision,1,post_decision_predictor,1,"whole-trace/offline summary, unavailable at t_early"
+N15,CTG2126,Nmax,post_decision,1,post_decision_predictor,1,"whole-trace/offline summary, unavailable at t_early"
+N16,CTG2126,Nzeros,post_decision,1,post_decision_predictor,1,"whole-trace/offline summary, unavailable at t_early"
+N17,CTG2126,Mode,post_decision,1,post_decision_predictor,1,"whole-trace/offline summary, unavailable at t_early"
+N18,CTG2126,Mean,post_decision,1,post_decision_predictor,1,"whole-trace/offline summary, unavailable at t_early"
+N19,CTG2126,Median,post_decision,1,post_decision_predictor,1,"whole-trace/offline summary, unavailable at t_early"
+N20,CTG2126,Variance,post_decision,1,post_decision_predictor,1,"whole-trace/offline summary, unavailable at t_early"
+N21,CTG2126,Tendency,post_decision,1,post_decision_predictor,1,"whole-trace/offline summary, unavailable at t_early"
+N22,CTG2126,A,post_decision,1,label_proxy,0,"SisPorto pattern class; NSP is a coarsening of CLASS (label proxy, excluded from published feature set)"
+N23,CTG2126,B,post_decision,1,label_proxy,0,"SisPorto pattern class; NSP is a coarsening of CLASS (label proxy, excluded from published feature set)"
+N24,CTG2126,C,post_decision,1,label_proxy,0,"SisPorto pattern class; NSP is a coarsening of CLASS (label proxy, excluded from published feature set)"
+N25,CTG2126,D,post_decision,1,label_proxy,0,"SisPorto pattern class; NSP is a coarsening of CLASS (label proxy, excluded from published feature set)"
+N26,CTG2126,E,post_decision,1,label_proxy,0,"SisPorto pattern class; NSP is a coarsening of CLASS (label proxy, excluded from published feature set)"
+N27,CTG2126,AD,post_decision,1,label_proxy,0,"SisPorto pattern class; NSP is a coarsening of CLASS (label proxy, excluded from published feature set)"
+N28,CTG2126,DE,post_decision,1,label_proxy,0,"SisPorto pattern class; NSP is a coarsening of CLASS (label proxy, excluded from published feature set)"
+N29,CTG2126,LD,post_decision,1,label_proxy,0,"SisPorto pattern class; NSP is a coarsening of CLASS (label proxy, excluded from published feature set)"
+N30,CTG2126,FS,post_decision,1,label_proxy,0,"SisPorto pattern class; NSP is a coarsening of CLASS (label proxy, excluded from published feature set)"
+N31,CTG2126,SUSP,post_decision,1,label_proxy,0,"SisPorto pattern class; NSP is a coarsening of CLASS (label proxy, excluded from published feature set)"
+N32,CTG2126,CLASS,post_decision,1,label_proxy,0,"SisPorto pattern class; NSP is a coarsening of CLASS (label proxy, excluded from published feature set)"

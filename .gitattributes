@@ -1,0 +1,4 @@
+* text=auto eol=lf
+data/** -text
+historical_scripts/*.py -text
+verification/** -text

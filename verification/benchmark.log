@@ -1,0 +1,9 @@
+S1 PASS: 决策后变量入模型被检出, PAVR=1/4, DAI_C=3/4
+S2 PASS: 中介变量用于总效应估计被检出
+S3 PASS: missing column detected, DAI_C=1.0, DAI_D=0.75
+S4 PASS: 患者键缺失被检出
+决策点切换 PASS: DAI_C 0.6(T0) -> 1.0(T1)
+指标正确性 PASS
+可重复性 PASS
+
+全部7项基准测试通过

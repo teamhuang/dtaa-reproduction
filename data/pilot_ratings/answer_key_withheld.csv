@@ -1,0 +1,43 @@
+variable_id,dataset_context,decision_point,variable_description,true_dataset,true_raw_column,D1_timing_class,D3_causal_role,D4_reproducibility,true_shared,true_missing_pct
+B001,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"患者年龄(岁), 入院登记记录",EARLYDRAIN,age,T0_available,candidate_predictor,documented,1,0.0
+B002,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"入院时格拉斯哥昏迷评分(GCS, 3-15)",EARLYDRAIN,gcs,T0_available,candidate_predictor,documented_with_missing,1,0.3
+B003,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"入院时Hunt-Hess分级 (aSAH临床严重程度, 1-5级)",EARLYDRAIN,hh,T0_available,candidate_predictor,documented,1,0.0
+B004,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"入院时WFNS分级 (aSAH临床严重程度, 1-5级)",EARLYDRAIN,wfns,T0_available,candidate_predictor,documented,1,0.0
+B005,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"入院时改良Rankin量表评分(mRS, 0-6)",EARLYDRAIN,mrs_adm,T0_available,candidate_predictor,documented,1,0.0
+B006,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"入院头颅CT的原始Fisher分级 (出血负荷, 1-4级)",EARLYDRAIN,ct_origfisher,T0_available,candidate_predictor,documented,1,0.0
+B007,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,入院头颅CT是否显示脑室内出血(是/否),EARLYDRAIN,ct_ivh,T0_available,candidate_predictor,documented,1,0.0
+B008,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"责任动脉瘤最大径(mm), 影像测量",EARLYDRAIN,aneurysm_size,T0_available,candidate_predictor,documented_with_missing,1,2.8
+B009,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,住院期间脑室外引流(EVD)每日引流量的均值(ml/日),EARLYDRAIN,evd_mean,T1_post_decision,post_decision_predictor,documented_with_missing,1,26.1
+B010,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,住院期间腰大池引流(LD)每日引流量的均值(ml/日),EARLYDRAIN,ld_mean,T1_post_decision,post_decision_predictor,documented_with_missing,1,51.2
+B011,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,住院期间经颅多普勒(TCD)监测的最高流速,EARLYDRAIN,tcd_max,T1_post_decision,post_decision_predictor,documented_with_missing,1,9.8
+B012,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,住院期间是否口服尼莫地平(是/否),EARLYDRAIN,nimodipine,timing_unclear,candidate_timing_unclear,documented,1,0.0
+B013,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"住院治疗期间是否出现脑梗死(并发症, 影像确认)",EARLYDRAIN,infarct_trt,T1_post_decision,post_decision_predictor,documented,1,0.0
+B014,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"出院时改良Rankin量表评分(mRS, 0-6)",EARLYDRAIN,mrs_dch,outcome,outcome,documented,1,0.0
+B015,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"治疗后6个月改良Rankin量表评分(mRS, 0-6); 本研究结局",EARLYDRAIN,mrs_180,outcome,outcome,documented,1,0.0
+B016,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,随访6个月内是否接受脑积水分流手术(是/否),EARLYDRAIN,shunt_180,outcome,outcome,documented,1,0.0
+B017,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"体重指数 = 体重(kg)/身高(m)的平方, 由入院身高体重计算",EARLYDRAIN,bmi,T0_available,candidate_predictor,documented_with_missing,1,
+B018,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,患者性别(女/男),Coiling2022,Sex,T0_available,candidate_predictor,documented,1,0.0
+B019,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,患者年龄(岁),Coiling2022,Age,T0_available,candidate_predictor,documented,1,0.0
+B020,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,"动脉瘤最大径(mm), 术前影像测量",Coiling2022,Max size,T0_available,candidate_predictor,documented,1,0.0
+B021,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,"动脉瘤瘤颈宽度(mm), 术前影像测量",Coiling2022,Neck width,T0_available,candidate_predictor,documented,1,0.0
+B022,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,该动脉瘤是否破裂(是/否),Coiling2022,Ruptured,T0_available,candidate_predictor,documented,1,0.0
+B023,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,栓塞术中是否使用球囊辅助(是/否),Coiling2022,Baloon-assisted,T1_intra,intra_procedural,documented,1,0.0
+B024,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,栓塞术中弹簧圈栓塞程度(弹簧圈体积/动脉瘤体积),Coiling2022,VER,T1_available,post_decision_predictor,documented_with_missing,1,6.4
+B025,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,随访期间该动脉瘤是否再治疗(是/否),Coiling2022,Re-treatment,outcome,outcome,documented,1,0.0
+B026,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,既往动脉瘤性蛛网膜下腔出血史(是/否); 临床表单登记但共享文件无此列,Familial2016,"previous aSAH (原文校正变量, 未共享)",T0_available,confounder_unshared,unobserved_in_shared_data,0,100.0
+B027,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,是否符合家族性标准(一级亲属患aSAH/动脉瘤),Familial2016,familial,exposure,exposure,documented,1,0.0
+B028,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,高血压病史(是/否),Familial2016,hypertension,T0_available,candidate_predictor,documented,1,0.0
+B029,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,"动脉瘤最大径是否≥7mm(是/否), 就诊影像测量",Familial2016,size_ge7,T0_available,candidate_predictor,documented,1,0.0
+B030,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,动脉瘤位置(如颈内动脉/前交通/大脑中动脉等),Familial2016,location,T0_available,candidate_predictor,documented,1,0.0
+B031,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,"动脉瘤形态是否不规则(是/否), 就诊影像判定",Familial2016,irregular,T0_available,candidate_predictor,documented,1,0.0
+B032,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,随访期间动脉瘤是否增大(增大/稳定); 本研究结局,Familial2016,pae,T0_available,candidate_predictor,documented,1,0.0
+B033,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),"患者年龄, 以10岁区间编码(如60-64, 65-69)",Diabetes130,age,T0_available,candidate_predictor,documented,1,0.0
+B034,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),"收治医师的内科专科(如内分泌/内科/家庭医学等), 入院时确定",Diabetes130,medical_specialty,T0_available,candidate_predictor,documented_with_missing,1,49.1
+B035,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),本次住院前一年内的急诊就诊次数,Diabetes130,number_emergency,T0_available,candidate_predictor,documented,1,0.0
+B036,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),本次住院天数(1-14天),Diabetes130,time_in_hospital,T0_available,candidate_predictor,documented,1,0.0
+B037,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),本次住院期间给药的不同药物种数,Diabetes130,num_medications,T0_available,candidate_predictor,documented,1,0.0
+B038,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),住院期间糖化血红蛋白检验结果(>8/正常/无检测),Diabetes130,A1Cresult,T0_available,candidate_predictor,documented,1,0.0
+B039,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),本次住院的主要出院编码诊断(ICD-9),Diabetes130,diag_1,T0_available,candidate_predictor,documented,1,0.0
+B040,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),出院处置去向(回家/转机构/死亡等); 数据字典仅描述取值含义,Diabetes130,discharge_disposition_id,timing_unclear,candidate_timing_unclear,documented,1,0.0
+B041,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),出院时/住院期间是否开具糖尿病用药(是/否); 字典描述为住院期间,Diabetes130,diabetesMed,T0_available,candidate_predictor,documented,1,0.0
+B042,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),出院后是否再入院(<30天/>30天/无记录); 本研究结局,Diabetes130,readmitted,outcome,outcome,documented,1,0.0

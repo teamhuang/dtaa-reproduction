@@ -1,0 +1,7 @@
+comparison,dimension,kappa,agreement,ci_low,ci_high,n_items
+vs answer key,D1 temporal availability,0.914,0.952,0.767,1.0,42
+vs answer key,D3 causal role,0.916,0.952,0.782,1.0,42
+vs answer key,D4 reproducibility,0.928,0.976,0.736,1.0,42
+vs original rater,D1 temporal availability,0.877,0.929,0.72,1.0,42
+vs original rater,D3 causal role,0.834,0.905,0.675,0.96,42
+vs original rater,D4 reproducibility,0.772,0.929,0.478,1.0,42

@@ -1,0 +1,13 @@
+variable_id,dataset,raw_column,timing_class,causal_role,in_model,note
+U01,CTU-UHB552,fhr_baseline,windowed,candidate_predictor,1,computed from raw FHR/UC within the decision window; window definition determines availability (W1/W2/W3)
+U02,CTU-UHB552,stv,windowed,candidate_predictor,1,computed from raw FHR/UC within the decision window; window definition determines availability (W1/W2/W3)
+U03,CTU-UHB552,ltv,windowed,candidate_predictor,1,computed from raw FHR/UC within the decision window; window definition determines availability (W1/W2/W3)
+U04,CTU-UHB552,n_accel,windowed,candidate_predictor,1,computed from raw FHR/UC within the decision window; window definition determines availability (W1/W2/W3)
+U05,CTU-UHB552,n_decel,windowed,candidate_predictor,1,computed from raw FHR/UC within the decision window; window definition determines availability (W1/W2/W3)
+U06,CTU-UHB552,n_decel_prolonged,windowed,candidate_predictor,1,computed from raw FHR/UC within the decision window; window definition determines availability (W1/W2/W3)
+U07,CTU-UHB552,max_decel_depth,windowed,candidate_predictor,1,computed from raw FHR/UC within the decision window; window definition determines availability (W1/W2/W3)
+U08,CTU-UHB552,decel_time_frac,windowed,candidate_predictor,1,computed from raw FHR/UC within the decision window; window definition determines availability (W1/W2/W3)
+U09,CTU-UHB552,n_uc_peaks,windowed,candidate_predictor,1,computed from raw FHR/UC within the decision window; window definition determines availability (W1/W2/W3)
+U10,CTU-UHB552,signal_loss_frac,windowed,candidate_predictor,1,computed from raw FHR/UC within the decision window; window definition determines availability (W1/W2/W3)
+U11,CTU-UHB552,fhr_min,windowed,candidate_predictor,1,computed from raw FHR/UC within the decision window; window definition determines availability (W1/W2/W3)
+U12,CTU-UHB552,fhr_max,windowed,candidate_predictor,1,computed from raw FHR/UC within the decision window; window definition determines availability (W1/W2/W3)

@@ -11,7 +11,7 @@ import numpy as np
 from scipy.stats import binomtest, fisher_exact, norm
 
 
-ERAS = ((2015, 2019), (2020, 2022), (2023, 2025))
+ERAS = ((2015, 2019), (2020, 2022), (2023, 2026))
 FAMILIES = ("prediction", "causal")
 STRICT_DISCHARGE_UNCERTAIN = {
     "diag_1",
@@ -72,9 +72,9 @@ def literature_summaries(archive):
         year = int(paper["year"])
         if year < 2015 or year > 2026:
             raise ValueError(f"Unexpected issue year in the frozen audit archive: {year}")
-        # PubMed verification confirmed that the 2026-issue records in this archive
-        # were all published online in 2025.
-        by_publication_year[paper["pmid"]] = min(year, 2025)
+        # Preserve the archived issue year. Search eligibility by online date
+        # requires a separate record-level date audit; never silently recode it.
+        by_publication_year[paper["pmid"]] = year
 
     reporting = {
         "overall": reporting_proportion(included),
@@ -141,7 +141,7 @@ def literature_summaries(archive):
     }
 
 
-def uci_anchor_summaries(archive):
+def uci_anchor_summaries(archive, strict_discharge=False):
     rows = read_csv(archive / "crossdomain_audit_matrix_v2.csv")
     summaries = {}
     for anchor in ("A1", "A2", "A2b"):
@@ -159,7 +159,7 @@ def uci_anchor_summaries(archive):
         clinically_available = shared_at_decision = 0
         for row in selected:
             timing, accessibility = row["T_t0"], row["C_clinical"]
-            if anchor == "A2" and row["raw_column"] in STRICT_DISCHARGE_UNCERTAIN:
+            if strict_discharge and anchor == "A2" and row["raw_column"] in STRICT_DISCHARGE_UNCERTAIN:
                 timing = accessibility = "U"
             if timing not in {"0", "1", "U"}:
                 raise ValueError(f"Unexpected candidate timing class at {anchor}: {timing}")
@@ -167,12 +167,13 @@ def uci_anchor_summaries(archive):
             clinically_available += timing == "1" and accessibility == "1"
             shared_at_decision += timing == "1" and row["R_shared"] == "1"
         summaries[anchor] = {
+            "basis": "strict_discharge_sensitivity" if strict_discharge else "archived_annotations",
             "features": len(selected),
             "timing_counts": {key: timing_counts[key] for key in ("1", "0", "U")},
             "DAI_C": clinically_available / len(selected),
             "DAI_D": shared_at_decision / len(selected),
-            "PAVR": timing_counts["0"] / len(selected),
-            "PUR": timing_counts["U"] / len(selected),
+            "candidate_post_decision_fraction": timing_counts["0"] / len(selected),
+            "candidate_timing_uncertain_fraction": timing_counts["U"] / len(selected),
         }
     return summaries
 
@@ -246,7 +247,8 @@ def main():
         parser.error("Missing analysis inputs: " + ", ".join(missing))
     result = {
         "literature_audit": literature_summaries(args.archive),
-        "uci_anchors": uci_anchor_summaries(args.archive),
+        "uci_anchors_archived": uci_anchor_summaries(args.archive),
+        "uci_anchors_strict_discharge_sensitivity": uci_anchor_summaries(args.archive, strict_discharge=True),
         "aneurysm_registries": registry_summaries(args.archive),
         "simulation_archive": simulation_summaries(args.archive),
         "earlydrain_randomised_contrasts": earlydrain_contrast_summaries(args.archive),

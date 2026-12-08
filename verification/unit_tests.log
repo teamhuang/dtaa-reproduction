@@ -1,0 +1,24 @@
+test_csv_mixed_numeric_states (test_regressions.AnchorTests.test_csv_mixed_numeric_states) ... ok
+test_duplicate_id_rejected (test_regressions.AnchorTests.test_duplicate_id_rejected) ... ok
+test_input_not_mutated_and_missingness_not_invented (test_regressions.AnchorTests.test_input_not_mutated_and_missingness_not_invented) ... ok
+test_invalid_anchor_rejected (test_regressions.AnchorTests.test_invalid_anchor_rejected) ... ok
+test_later_access_override_remains_separate (test_regressions.AnchorTests.test_later_access_override_remains_separate) ... ok
+test_mediator_flag_depends_on_estimand (test_regressions.AnchorTests.test_mediator_flag_depends_on_estimand) ... ok
+test_nonpredictor_excluded_from_denominator (test_regressions.AnchorTests.test_nonpredictor_excluded_from_denominator) ... ok
+test_post_roles_do_not_hide_timing (test_regressions.AnchorTests.test_post_roles_do_not_hide_timing) ... ok
+test_report_identifies_both_anchors (test_regressions.AnchorTests.test_report_identifies_both_anchors) ... ok
+test_three_late_classes_use_same_anchor (test_regressions.AnchorTests.test_three_late_classes_use_same_anchor) ... ok
+test_uncertain_never_counts_as_post_decision (test_regressions.AnchorTests.test_uncertain_never_counts_as_post_decision) ... ok
+test_unknown_shared_supported (test_regressions.AnchorTests.test_unknown_shared_supported) ... ok
+test_unshared_stays_temporally_available (test_regressions.AnchorTests.test_unshared_stays_temporally_available) ... ok
+test_alpha_hand_calculation (test_agreement.AgreementTests.test_alpha_hand_calculation) ... ok
+test_cohen_hand_calculation (test_agreement.AgreementTests.test_cohen_hand_calculation) ... ok
+test_degenerate_cohen_is_undefined (test_agreement.AgreementTests.test_degenerate_cohen_is_undefined) ... ok
+test_fleiss_hand_calculation (test_agreement.AgreementTests.test_fleiss_hand_calculation) ... ok
+test_incomplete_fleiss_matrix_rejected (test_agreement.AgreementTests.test_incomplete_fleiss_matrix_rejected) ... ok
+test_unpairable_unit_does_not_change_alpha (test_agreement.AgreementTests.test_unpairable_unit_does_not_change_alpha) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.148s
+
+OK

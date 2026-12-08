@@ -1,0 +1,11 @@
+{
+  "verified_on": "2026-12-08",
+  "python": "3.12.14",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1"
+  },
+  "scope": "Supported verification commands, not historical model refits"
+}

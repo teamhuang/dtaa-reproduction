@@ -1,0 +1,141 @@
+{
+  "scope": "Recomputed from supplied classifications and recording-level audit outputs; raw waveform extraction not rerun",
+  "registry_counts_including_NA": {
+    "Coiling2022": {
+      "n": 14,
+      "T_t0": {
+        "NA": 1,
+        "1": 7,
+        "0": 6
+      },
+      "R_shared": {
+        "1": 14
+      },
+      "C_clinical": {
+        "NA": 1,
+        "1": 7,
+        "0": 6
+      }
+    },
+    "EARLYDRAIN": {
+      "n": 77,
+      "T_t0": {
+        "NA": 6,
+        "1": 28,
+        "0": 40,
+        "U": 3
+      },
+      "R_shared": {
+        "1": 77
+      },
+      "C_clinical": {
+        "NA": 6,
+        "1": 28,
+        "0": 40,
+        "U": 3
+      }
+    },
+    "Familial2016": {
+      "n": 13,
+      "T_t0": {
+        "1": 13
+      },
+      "R_shared": {
+        "0": 1,
+        "1": 12
+      },
+      "C_clinical": {
+        "1": 13
+      }
+    }
+  },
+  "ctu_cells": [
+    {
+      "anchor": "A1",
+      "window": "W1",
+      "n": 552,
+      "agree": 552,
+      "computable": 550,
+      "agreement": 1.0,
+      "computability": 0.9963768115942029
+    },
+    {
+      "anchor": "A1",
+      "window": "W2",
+      "n": 552,
+      "agree": 552,
+      "computable": 0,
+      "agreement": 1.0,
+      "computability": 0.0
+    },
+    {
+      "anchor": "A1",
+      "window": "W3",
+      "n": 552,
+      "agree": 552,
+      "computable": 0,
+      "agreement": 1.0,
+      "computability": 0.0
+    },
+    {
+      "anchor": "A2",
+      "window": "W1",
+      "n": 506,
+      "agree": 506,
+      "computable": 504,
+      "agreement": 1.0,
+      "computability": 0.9960474308300395
+    },
+    {
+      "anchor": "A2",
+      "window": "W2",
+      "n": 506,
+      "agree": 506,
+      "computable": 505,
+      "agreement": 1.0,
+      "computability": 0.9980237154150198
+    },
+    {
+      "anchor": "A2",
+      "window": "W3",
+      "n": 506,
+      "agree": 506,
+      "computable": 0,
+      "agreement": 1.0,
+      "computability": 0.0
+    },
+    {
+      "anchor": "A3",
+      "window": "W1",
+      "n": 552,
+      "agree": 552,
+      "computable": 550,
+      "agreement": 1.0,
+      "computability": 0.9963768115942029
+    },
+    {
+      "anchor": "A3",
+      "window": "W2",
+      "n": 552,
+      "agree": 506,
+      "computable": 505,
+      "agreement": 0.9166666666666666,
+      "computability": 0.9148550724637681
+    },
+    {
+      "anchor": "A3",
+      "window": "W3",
+      "n": 552,
+      "agree": 552,
+      "computable": 551,
+      "agreement": 1.0,
+      "computability": 0.9981884057971014
+    }
+  ],
+  "ctu_pooled": {
+    "agree": 4784,
+    "n": 4830,
+    "rate": 0.9904761904761905
+  },
+  "ctu_unweighted_cell_mean": 0.9907407407407407
+}

@@ -1,0 +1,252 @@
+{
+ "layer1_mapping": {
+  "n_variables": 14,
+  "accuracy_T_R_C": {
+   "R": 1.0,
+   "C": 1.0,
+   "T_excl_identifier": 1.0
+  },
+  "per_variable": [
+   {
+    "variable_id": "SIM_age",
+    "truth_T": 1,
+    "tool_T": 1,
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 1,
+    "tool_C": 1
+   },
+   {
+    "variable_id": "SIM_comorbidity_count",
+    "truth_T": 1,
+    "tool_T": 1,
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 1,
+    "tool_C": 1
+   },
+   {
+    "variable_id": "SIM_postop_drain_volume",
+    "truth_T": 0,
+    "tool_T": 0,
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 0,
+    "tool_C": 0
+   },
+   {
+    "variable_id": "SIM_treatment_intensity",
+    "truth_T": 0,
+    "tool_T": 0,
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 0,
+    "tool_C": 0
+   },
+   {
+    "variable_id": "SIM_prior_severity_score",
+    "truth_T": 1,
+    "tool_T": 1,
+    "truth_R": 0,
+    "tool_R": 0,
+    "truth_C": 1,
+    "tool_C": 1
+   },
+   {
+    "variable_id": "SIM_outcome_flag",
+    "truth_T": 0,
+    "tool_T": 0,
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 0,
+    "tool_C": 0
+   },
+   {
+    "variable_id": "SIM_record_id",
+    "truth_T": "NA",
+    "tool_T": "NA",
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 1,
+    "tool_C": 1
+   },
+   {
+    "variable_id": "SIM_followup_occlusion",
+    "truth_T": 0,
+    "tool_T": 0,
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 0,
+    "tool_C": 0
+   },
+   {
+    "variable_id": "SIM_intraop_feature",
+    "truth_T": 0,
+    "tool_T": 0,
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 0,
+    "tool_C": 0
+   },
+   {
+    "variable_id": "SIM_noise_var",
+    "truth_T": 1,
+    "tool_T": 1,
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 1,
+    "tool_C": 1
+   },
+   {
+    "variable_id": "SIM_lab_result_returned",
+    "truth_T": 0,
+    "tool_T": 0,
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 0,
+    "tool_C": 0
+   },
+   {
+    "variable_id": "SIM_whole_stay_summary",
+    "truth_T": 0,
+    "tool_T": 0,
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 0,
+    "tool_C": 0
+   },
+   {
+    "variable_id": "SIM_timing_unverifiable",
+    "truth_T": "U",
+    "tool_T": "U",
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 1,
+    "tool_C": 1
+   },
+   {
+    "variable_id": "SIM_cluster_nokey",
+    "truth_T": 1,
+    "tool_T": 1,
+    "truth_R": 1,
+    "tool_R": 1,
+    "truth_C": 1,
+    "tool_C": 1
+   }
+  ]
+ },
+ "layer2_sensitivity_S1": {
+  "n": 30,
+  "k_detected": 30,
+  "sensitivity": 1.0,
+  "wilson95": [
+   0.8865,
+   1.0
+  ]
+ },
+ "layer2_sensitivity_S2": {
+  "n": 30,
+  "k_detected": 30,
+  "sensitivity": 1.0,
+  "wilson95": [
+   0.8865,
+   1.0
+  ]
+ },
+ "layer2_sensitivity_S3": {
+  "n": 30,
+  "k_detected": 30,
+  "sensitivity": 1.0,
+  "wilson95": [
+   0.8865,
+   1.0
+  ]
+ },
+ "layer2_sensitivity_S4": {
+  "n": 30,
+  "k_detected": 30,
+  "sensitivity": 1.0,
+  "wilson95": [
+   0.8865,
+   1.0
+  ]
+ },
+ "layer2_sensitivity_PUR": {
+  "n": 30,
+  "k_detected": 30,
+  "sensitivity": 1.0,
+  "wilson95": [
+   0.8865,
+   1.0
+  ]
+ },
+ "layer3_specificity": {
+  "n": 30,
+  "k_clean_no_false_positive": 30,
+  "specificity": 1.0,
+  "wilson95": [
+   0.8865,
+   1.0
+  ],
+  "false_positive_details": []
+ },
+ "layer4_anchor_switching": {
+  "DAI_C_T0": 0.455,
+  "DAI_C_T1": 0.636,
+  "DAI_D_T0": 0.364,
+  "DAI_D_T1": 0.818,
+  "PAVR_T0": 0.3,
+  "PAVR_at_T1": 0.2,
+  "PAVR_anchor_T0": "T0_primary",
+  "PAVR_anchor_T1": "T1_audited",
+  "PAVR_reanchoring_consistent": true,
+  "finding": "v11 fix verified: PAVR is now re-anchored at the audited decision point. PAVR@T0 keeps the role-based value (0.300). At T1, under the documented convention that post-decision results have returned and entered the record, PAVR@T1 = 0.200: the four post-decision covariates are available at T1, and the residual violations are the covariates whose values still have not materialised (one unobserved/never-shared, one timing-unclear) -- the same availability convention as DAI_C@T1. PUR is anchor-invariant (timing-evidence quality). The pre-fix gap (PAVR silently returning the T0 value at T1) is closed and locked by the extended decision-point-switch benchmark assertion, where PAVR@T1 = 0.0 because every covariate materialises by T1.",
+  "direction_correct": true
+ },
+ "layer5_misclassification": {
+  "error_scenario": "outcome-descendant + mixed-window variables annotated as T0_available",
+  "DAI_C_true": 0.455,
+  "DAI_C_err": 0.636,
+  "DAI_C_abs_error": 0.181,
+  "PAVR_true": 0.3,
+  "PAVR_err": 0.1,
+  "PAVR_abs_error": 0.2,
+  "DAI_D_true": 0.364,
+  "DAI_D_err": 0.545,
+  "DAI_D_abs_error": 0.181,
+  "misannotated_escape_PAVR": true,
+  "issue_flags_unchanged_here": true,
+  "note_issue_flags": "S1/S2/S3/S4/PUR flags are unchanged because other planted variables still trigger them; the two mis-annotated predictors themselves escape the PAVR numerator and the S1 numerator entirely.",
+  "implication": "A single realistic timing misannotation inflates DAI_C by +0.18 and deflates PAVR by -0.20 in this battery, and the mis-annotated predictors escape detection; rater reliability (Experiment A) is the binding constraint on audit validity."
+ },
+ "layer6_determinism_handcalc": {
+  "determinism_repeated_runs": true,
+  "hand_DAI_C": 0.455,
+  "tool_DAI_C": 0.455,
+  "hand_PAVR": 0.3,
+  "tool_PAVR": 0.3,
+  "hand_agreement": true
+ },
+ "summary": {
+  "design": "14-variable ground-truth battery x 30 replications per issue type; full DTAA pipeline (load_spec -> build_registry -> compute_indices -> detect_issues); validation date 2026-12-07",
+  "headline": {
+   "mapping_accuracy_T_R_C": {
+    "R": 1.0,
+    "C": 1.0,
+    "T_excl_identifier": 1.0
+   },
+   "issue_sensitivity": {
+    "S1": 1.0,
+    "S2": 1.0,
+    "S3": 1.0,
+    "S4": 1.0,
+    "PUR": 1.0
+   },
+   "issue_specificity": 1.0,
+   "anchor_switching_direction_correct": true,
+   "PAVR_reanchoring_gap_found": false,
+   "misclassification_DAI_C_error": 0.181,
+   "determinism": true
+  }
+ }
+}

@@ -1,0 +1,14 @@
+[
+ {
+  "family": "prediction",
+  "query": "(intracranial aneurysm[tiab] OR subarachnoid hemorrhage[tiab]) AND (prediction model[tiab] OR risk score[tiab] OR risk prediction[tiab] OR machine learning[tiab] OR deep learning[tiab] OR nomogram[tiab]) AND (\"2015/01/01\"[PDAT] : \"2025/12/31\"[PDAT])",
+  "hits": 634,
+  "fetched": 634
+ },
+ {
+  "family": "causal",
+  "query": "(intracranial aneurysm[tiab] OR subarachnoid hemorrhage[tiab]) AND (propensity score[tiab] OR marginal structural model[tiab] OR g-computation[tiab] OR inverse probability weighting[tiab] OR causal effect[tiab] OR treatment effect[tiab]) AND (\"2015/01/01\"[PDAT] : \"2025/12/31\"[PDAT])",
+  "hits": 297,
+  "fetched": 297
+ }
+]

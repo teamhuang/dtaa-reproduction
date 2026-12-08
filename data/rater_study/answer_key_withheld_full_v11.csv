@@ -1,0 +1,115 @@
+variable_id,true_dataset,true_raw_column,D1_timing_class_reference,T_t0_reference,true_shared,C_clinical_reference,D3_causal_role_reference,D4_reproducibility_reference,true_missing_pct,in_published_model_reference,variable_description
+V001,EARLYDRAIN,"icp_high (日表, 聚合为icp_high_mean)",T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True,颅内压日峰值 (住院日表)
+V002,EARLYDRAIN,days_sah_trt_ct,T0_available,1,1,1,candidate_predictor,documented,0.0,False,"时间间隔变量 days_sah_trt_ct (出血至相关CT检查, 原始字段名)"
+V003,EARLYDRAIN,vs_clin,T1_post_decision,0,1,0,post_decision_predictor,documented,0.0,False,血管痉挛 (临床诊断)
+V004,EARLYDRAIN,"rr_map (日表, 聚合为rr_map_mean)",T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True,呼吸频率 (住院日表聚合均值)
+V005,EARLYDRAIN,weight,T0_available,1,1,1,candidate_predictor,documented_with_missing,15.7,False,体重 (kg)
+V006,EARLYDRAIN,shunt_dch,outcome,0,1,0,outcome,documented,0.0,False,出院时分流手术记录
+V007,Familial2016,irregular,T0_available,1,1,1,candidate_predictor,documented,0.0,True,"动脉瘤形态是否不规则(是/否), 就诊影像判定"
+V008,EARLYDRAIN,dch_imag_modality,outcome,0,1,0,outcome,documented,0.0,False,出院影像检查方式
+V009,EARLYDRAIN,"hb (日表, 聚合为hb_mean)",T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True,血红蛋白 (住院日表聚合均值)
+V010,EARLYDRAIN,aneurysm_trt,T0_available,1,1,1,candidate_predictor,documented,0.0,True,动脉瘤治疗方式记录
+V011,Coiling2022,Location 2,T0_available,1,1,1,candidate_predictor,documented,0.0,True,动脉瘤位置 (二级部位)
+V012,Diabetes130,discharge_disposition_id,timing_unclear,,1,,candidate_timing_unclear,documented,0.0,,出院处置去向(回家/转机构/死亡等); 数据字典仅描述取值含义
+V013,EARLYDRAIN,mg,timing_unclear,U,1,U,candidate_timing_unclear,documented,0.0,True,镁剂使用
+V014,Familial2016,location,T0_available,1,1,1,candidate_predictor,documented,0.0,True,动脉瘤位置(如颈内动脉/前交通/大脑中动脉等)
+V015,EARLYDRAIN,ld_total,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,51.2,False,腰大池引流总引流量
+V016,EARLYDRAIN,"rr_syst (日表, 聚合为rr_syst_mean)",T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True,收缩压 (住院日表聚合均值)
+V017,Coiling2022,Neck width,T0_available,1,1,1,candidate_predictor,documented,0.0,True,"动脉瘤瘤颈宽度(mm), 术前影像测量"
+V018,EARLYDRAIN,gcs,T0_available,1,1,1,candidate_predictor,documented_with_missing,0.3,False,"入院时格拉斯哥昏迷评分(GCS, 3-15)"
+V019,Coiling2022,Re-treatment,outcome,0,1,0,outcome,documented,0.0,False,随访期间该动脉瘤是否再治疗(是/否)
+V020,Coiling2022,Age,T0_available,1,1,1,candidate_predictor,documented,0.0,True,患者年龄(岁)
+V021,EARLYDRAIN,days_trt_icu,T0_available,1,1,1,candidate_predictor,documented,0.0,False,治疗至ICU的时间间隔 (天)
+V022,EARLYDRAIN,loc_dch,outcome,0,1,0,outcome,documented,0.0,False,出院时意识水平分级
+V023,EARLYDRAIN,center_size,identifier,,1,,identifier,documented,0.0,False,参与中心规模 (中心标识)
+V024,Coiling2022,Sex,T0_available,1,1,1,candidate_predictor,documented,0.0,True,患者性别(女/男)
+V025,EARLYDRAIN,mrs_dch,outcome,0,1,0,outcome,documented,0.0,False,"出院时改良Rankin量表评分(mRS, 0-6)"
+V026,EARLYDRAIN,aneurysm_circulation,T0_available,1,1,1,candidate_predictor,documented,0.0,True,动脉瘤所在血液循环 (前/后循环)
+V027,Familial2016,pae,T0_available,1,1,1,candidate_predictor,documented,0.0,True,随访期间动脉瘤是否增大(增大/稳定); 本研究结局
+V028,EARLYDRAIN,age,T0_available,1,1,1,candidate_predictor,documented,0.0,True,"患者年龄(岁), 入院登记记录"
+V029,EARLYDRAIN,days_sah_dch,T1_post_decision,0,1,0,post_decision_predictor,documented,0.0,False,出血至出院的时间间隔 (天)
+V030,EARLYDRAIN,rehab_score_180,outcome,0,1,0,outcome,documented_with_missing,16.0,False,180天康复评分
+V031,EARLYDRAIN,days_sah_death,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,84.7,False,出血至死亡的时间间隔 (天)
+V032,EARLYDRAIN,hh,T0_available,1,1,1,candidate_predictor,documented,0.0,True,"入院时Hunt-Hess分级 (aSAH临床严重程度, 1-5级)"
+V033,EARLYDRAIN,days_sah_dch_imaging,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,5.6,False,"出血至出院影像的时间间隔 (天, 原始字段名)"
+V034,EARLYDRAIN,ct_ich,T0_available,1,1,1,candidate_predictor,documented,0.0,True,CT示脑实质内血肿
+V035,Diabetes130,time_in_hospital,T0_available,,1,,candidate_predictor,documented,0.0,,本次住院天数(1-14天)
+V036,EARLYDRAIN,ITT,identifier,,1,,identifier,documented,0.0,False,"ITT (原始字段名, 来源表: main)"
+V037,EARLYDRAIN,evd_mean,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,26.1,False,住院期间脑室外引流(EVD)每日引流量的均值(ml/日)
+V038,Coiling2022,Stent-assisted,T1_intra,0,1,0,intra_procedural,documented,0.0,True,支架辅助栓塞
+V039,Familial2016,women,T0_available,1,1,1,candidate_predictor,documented,0.0,True,女性
+V040,EARLYDRAIN,statin,timing_unclear,U,1,U,candidate_timing_unclear,documented,0.0,True,他汀类药物使用
+V041,Familial2016,ar_ge16,T0_available,1,1,1,candidate_predictor,documented,0.0,True,纵横比 >= 1.6
+V042,Familial2016,familial,exposure,1,1,1,exposure,documented,0.0,False,是否符合家族性标准(一级亲属患aSAH/动脉瘤)
+V043,Diabetes130,A1Cresult,T0_available,,1,,candidate_predictor,documented,0.0,,住院期间糖化血红蛋白检验结果(>8/正常/无检测)
+V044,EARLYDRAIN,sedation_adm,T0_available,1,1,1,candidate_predictor,documented,0.0,True,入院时镇静状态
+V045,EARLYDRAIN,height,T0_available,1,1,1,candidate_predictor,documented_with_missing,16.4,False,身高 (cm)
+V046,Diabetes130,diag_1,T0_available,,1,,candidate_predictor,documented,0.0,,本次住院的主要出院编码诊断(ICD-9)
+V047,EARLYDRAIN,random,identifier,,1,,identifier,documented,0.0,False,随机化分组记录 (试验分组标识)
+V048,EARLYDRAIN,"balance (日表, 聚合为balance_mean)",T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True,液体平衡 (住院日表聚合均值)
+V049,Familial2016,hypertension,T0_available,1,1,1,candidate_predictor,documented,0.0,True,高血压病史(是/否)
+V050,Diabetes130,age,T0_available,,1,,candidate_predictor,documented,0.0,,"患者年龄, 以10岁区间编码(如60-64, 65-69)"
+V051,EARLYDRAIN,vs_angio_amount,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,22.6,False,血管造影证实的血管痉挛 (程度/次数)
+V052,EARLYDRAIN,infection_dch,outcome,0,1,0,outcome,documented,0.0,False,出院时感染记录
+V053,EARLYDRAIN,mrs_adm,T0_available,1,1,1,candidate_predictor,documented,0.0,True,"入院时改良Rankin量表评分(mRS, 0-6)"
+V054,EARLYDRAIN,ct_ivh,T0_available,1,1,1,candidate_predictor,documented,0.0,True,入院头颅CT是否显示脑室内出血(是/否)
+V055,EARLYDRAIN,tcd_max,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,9.8,False,住院期间经颅多普勒(TCD)监测的最高流速
+V056,Coiling2022,No,identifier,,1,,identifier,documented,0.0,False,动脉瘤编号 (记录标识)
+V057,EARLYDRAIN,barthel_dch,outcome,0,1,0,outcome,documented_with_missing,12.9,False,出院时Barthel指数
+V058,EARLYDRAIN,shunt_180,outcome,0,1,0,outcome,documented,0.0,False,随访6个月内是否接受脑积水分流手术(是/否)
+V059,EARLYDRAIN,days_angio_vs,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,22.6,False,"造影至血管痉挛的时间间隔 (天, 原始字段名)"
+V060,EARLYDRAIN,hemorrhage_trt,T1_post_decision,0,1,0,post_decision_predictor,documented,0.0,False,出血治疗方式记录
+V061,EARLYDRAIN,days_sah_trt,T0_available,1,1,1,candidate_predictor,documented,0.0,False,出血至治疗的时间间隔 (天)
+V062,EARLYDRAIN,gos8_dch,outcome,0,1,0,outcome,documented_with_missing,0.3,False,出院时GOS-8分级
+V063,EARLYDRAIN,aneurysm_size,T0_available,1,1,1,candidate_predictor,documented_with_missing,2.8,True,"责任动脉瘤最大径(mm), 影像测量"
+V064,EARLYDRAIN,ld_mean,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,51.2,False,住院期间腰大池引流(LD)每日引流量的均值(ml/日)
+V065,EARLYDRAIN,infarct_trt,T1_post_decision,0,1,0,post_decision_predictor,documented,0.0,False,"住院治疗期间是否出现脑梗死(并发症, 影像确认)"
+V066,EARLYDRAIN,"rr_dia (日表, 聚合为rr_dia_mean)",T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True,舒张压 (住院日表聚合均值)
+V067,Diabetes130,diabetesMed,T0_available,,1,,candidate_predictor,documented,0.0,,出院时/住院期间是否开具糖尿病用药(是/否); 字典描述为住院期间
+V068,Coiling2022,Baloon-assisted,T1_intra,0,1,0,intra_procedural,documented,0.0,True,栓塞术中是否使用球囊辅助(是/否)
+V069,EARLYDRAIN,sex,T0_available,1,1,1,candidate_predictor,documented,0.0,True,性别
+V070,EARLYDRAIN,vs_angio_trt_endo,T1_post_decision,0,1,0,post_decision_predictor,documented,0.0,False,血管痉挛的血管内治疗记录
+V071,EARLYDRAIN,days_sah_ld,T0_available,1,1,1,candidate_predictor,documented_with_missing,51.2,False,出血至腰大池引流的时间间隔 (天)
+V072,EARLYDRAIN,rehab_barthel_dch,outcome,0,1,0,outcome,documented_with_missing,13.9,False,出院时康复与Barthel指数联合记录
+V073,EARLYDRAIN,evd_total,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,26.1,False,脑室外引流 (EVD) 总引流量
+V074,EARLYDRAIN,aneurysm_location,T0_available,1,1,1,candidate_predictor,documented,0.0,False,动脉瘤位置
+V075,EARLYDRAIN,wfns,T0_available,1,1,1,candidate_predictor,documented,0.0,True,"入院时WFNS分级 (aSAH临床严重程度, 1-5级)"
+V076,EARLYDRAIN,gos8_180,outcome,0,1,0,outcome,documented,0.0,False,180天GOS-8分级
+V077,Familial2016,smoking,T0_available,1,1,1,candidate_predictor,documented_with_missing,2.4,True,吸烟
+V078,EARLYDRAIN,bmi (派生: 体重kg/(身高m)^2),T0_available,1,1,1,candidate_predictor,documented_with_missing,,True,体质指数 (派生: 体重kg/(身高m)^2)
+V079,Coiling2022,Recurrence type,outcome,0,1,0,outcome,documented,0.0,False,复发类型
+V080,EARLYDRAIN,csf_mean,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,11.5,True,脑脊液日引流量 (住院期间日表均值)
+V081,EARLYDRAIN,days_sah_icu,T0_available,1,1,1,candidate_predictor,documented,0.0,False,出血至ICU的时间间隔 (天)
+V082,EARLYDRAIN,mrs_180,outcome,0,1,0,outcome,documented,0.0,False,"治疗后6个月改良Rankin量表评分(mRS, 0-6); 本研究结局"
+V083,EARLYDRAIN,paresis_adm,T0_available,1,1,1,candidate_predictor,documented,0.0,True,入院时瘫痪
+V084,EARLYDRAIN,aneurysm_no,T0_available,1,1,1,candidate_predictor,documented,0.0,True,动脉瘤序号 (多发动脉瘤编号)
+V085,EARLYDRAIN,hemorrh_before,T0_available,1,1,1,candidate_predictor,documented,0.0,False,既往出血史
+V086,Familial2016,laterality,T0_available,1,1,1,candidate_predictor,documented_with_missing,41.0,True,动脉瘤侧别
+V087,Coiling2022,Location 1,T0_available,1,1,1,candidate_predictor,documented,0.0,True,动脉瘤位置 (一级部位)
+V088,Familial2016,age,T0_available,1,1,1,candidate_predictor,documented,0.0,True,年龄
+V089,EARLYDRAIN,csf_total,T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,11.5,False,脑脊液总引流量
+V090,EARLYDRAIN,ct_origfisher,T0_available,1,1,1,candidate_predictor,documented,0.0,False,"入院头颅CT的原始Fisher分级 (出血负荷, 1-4级)"
+V091,EARLYDRAIN,barthel_180,outcome,0,1,0,outcome,documented_with_missing,16.0,False,180天Barthel指数
+V092,Diabetes130,num_medications,T0_available,,1,,candidate_predictor,documented,0.0,,本次住院期间给药的不同药物种数
+V093,EARLYDRAIN,ct_modfisher,T0_available,1,1,1,candidate_predictor,documented,0.0,True,CT改良Fisher分级
+V094,EARLYDRAIN,per_protocol,identifier,,1,,identifier,documented_with_missing,12.9,False,"per_protocol (原始字段名, 来源表: main)"
+V095,EARLYDRAIN,no,identifier,,1,,identifier,documented,0.0,False,患者编号 (记录标识)
+V096,Coiling2022,Ruptured,T0_available,1,1,1,candidate_predictor,documented,0.0,True,该动脉瘤是否破裂(是/否)
+V097,EARLYDRAIN,rehab_dch,outcome,0,1,0,outcome,documented_with_missing,13.6,False,出院时康复治疗记录
+V098,EARLYDRAIN,query_180,outcome,0,1,0,outcome,documented_with_missing,1.0,False,180天随访查询记录
+V099,EARLYDRAIN,"icp_7am (日表, 聚合为icp_7am_mean)",T1_post_decision,0,1,0,post_decision_predictor,documented_with_missing,,True,晨7时颅内压 (住院日表)
+V100,Familial2016,size_ge7,T0_available,1,1,1,candidate_predictor,documented,0.0,True,"动脉瘤最大径是否≥7mm(是/否), 就诊影像测量"
+V101,Diabetes130,medical_specialty,T0_available,,1,,candidate_predictor,documented_with_missing,49.1,,"收治医师的内科专科(如内分泌/内科/家庭医学等), 入院时确定"
+V102,EARLYDRAIN,rehab_barthel_180,outcome,0,1,0,outcome,documented_with_missing,16.0,False,180天康复与Barthel指数联合记录
+V103,Coiling2022,VER,T1_available,0,1,0,post_decision_predictor,documented_with_missing,6.4,True,栓塞术中弹簧圈栓塞程度(弹簧圈体积/动脉瘤体积)
+V104,EARLYDRAIN,infarct_dch,outcome,0,1,0,outcome,documented,0.0,False,出院时梗死记录
+V105,Familial2016,shape,T0_available,1,1,1,candidate_predictor,documented,0.0,True,动脉瘤形状
+V106,EARLYDRAIN,nimodipine,timing_unclear,U,1,U,candidate_timing_unclear,documented,0.0,True,住院期间是否口服尼莫地平(是/否)
+V107,EARLYDRAIN,days_trt_ct,T0_available,1,1,1,candidate_predictor,documented,0.0,False,治疗至CT的时间间隔 (天)
+V108,Coiling2022,MRRC,T1_available,0,1,0,post_decision_predictor,documented,0.0,True,"改良Ray-Roy分期 (栓塞结果分级, 原始字段名 MRRC)"
+V109,Familial2016,"previous aSAH (原文校正变量, 未共享)",T0_available,1,0,1,confounder_unshared,unobserved_in_shared_data,100.0,True,既往动脉瘤性蛛网膜下腔出血史(是/否); 临床表单登记但共享文件无此列
+V110,EARLYDRAIN,as_treated,identifier,,1,,identifier,documented,0.0,False,"as_treated (原始字段名, 来源表: main)"
+V111,Coiling2022,Max size,T0_available,1,1,1,candidate_predictor,documented,0.0,True,"动脉瘤最大径(mm), 术前影像测量"
+V112,EARLYDRAIN,aphasia_adm,T0_available,1,1,1,candidate_predictor,documented,0.0,True,入院时失语
+V113,Diabetes130,number_emergency,T0_available,,1,,candidate_predictor,documented,0.0,,本次住院前一年内的急诊就诊次数
+V114,Diabetes130,readmitted,outcome,,1,,outcome,documented,0.0,,出院后是否再入院(<30天/>30天/无记录); 本研究结局

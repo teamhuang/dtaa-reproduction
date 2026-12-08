@@ -1,0 +1,456 @@
+{
+  "literature_audit": {
+    "selection": {
+      "deduplicated": 925,
+      "eligibility_screening": 852,
+      "initially_eligible": 450,
+      "included": 446
+    },
+    "reporting": {
+      "overall": {
+        "stated": 167,
+        "uncertain": 16,
+        "total": 446,
+        "proportion": 0.3744394618834081,
+        "ci95": [
+          0.3293651102427356,
+          0.4211911968435744
+        ]
+      },
+      "by_family": {
+        "prediction": {
+          "stated": 117,
+          "uncertain": 15,
+          "total": 249,
+          "proportion": 0.46987951807228917,
+          "ci95": [
+            0.4065661885900795,
+            0.5339183459161929
+          ]
+        },
+        "causal": {
+          "stated": 50,
+          "uncertain": 1,
+          "total": 197,
+          "proportion": 0.25380710659898476,
+          "ci95": [
+            0.19462840531292092,
+            0.32055417185893165
+          ]
+        }
+      },
+      "by_era": {
+        "2015-2019": {
+          "stated": 39,
+          "uncertain": 3,
+          "total": 67,
+          "proportion": 0.582089552238806,
+          "ci95": [
+            0.4551724447019437,
+            0.7015105919165792
+          ]
+        },
+        "2020-2022": {
+          "stated": 53,
+          "uncertain": 0,
+          "total": 126,
+          "proportion": 0.42063492063492064,
+          "ci95": [
+            0.333280402427484,
+            0.5118074171264996
+          ]
+        },
+        "2023-2026": {
+          "stated": 75,
+          "uncertain": 13,
+          "total": 253,
+          "proportion": 0.2964426877470356,
+          "ci95": [
+            0.24087578634648565,
+            0.3568514788684645
+          ]
+        }
+      },
+      "by_era_and_family": {
+        "2015-2019": {
+          "prediction": {
+            "stated": 25,
+            "uncertain": 2,
+            "total": 35,
+            "proportion": 0.7142857142857143,
+            "ci95": [
+              0.5369553554455799,
+              0.8536452547209407
+            ]
+          },
+          "causal": {
+            "stated": 14,
+            "uncertain": 1,
+            "total": 32,
+            "proportion": 0.4375,
+            "ci95": [
+              0.2636381244109847,
+              0.6233742684099061
+            ]
+          }
+        },
+        "2020-2022": {
+          "prediction": {
+            "stated": 34,
+            "uncertain": 0,
+            "total": 66,
+            "proportion": 0.5151515151515151,
+            "ci95": [
+              0.3888102652777775,
+              0.6400892442500231
+            ]
+          },
+          "causal": {
+            "stated": 19,
+            "uncertain": 0,
+            "total": 60,
+            "proportion": 0.31666666666666665,
+            "ci95": [
+              0.20257550711897168,
+              0.44955968776405236
+            ]
+          }
+        },
+        "2023-2026": {
+          "prediction": {
+            "stated": 58,
+            "uncertain": 13,
+            "total": 148,
+            "proportion": 0.3918918918918919,
+            "ci95": [
+              0.31276308895319416,
+              0.4754398943698143
+            ]
+          },
+          "causal": {
+            "stated": 17,
+            "uncertain": 0,
+            "total": 105,
+            "proportion": 0.1619047619047619,
+            "ci95": [
+              0.09723833678999018,
+              0.2465224267158944
+            ]
+          }
+        }
+      },
+      "era_trend_p_two_sided": 8.010905861216377e-06,
+      "family_fisher_p_two_sided": 3.2834159019147454e-06
+    },
+    "predictor_timing": {
+      "papers": 130,
+      "variables": 1216,
+      "all_variables_available": 69,
+      "mean_post_decision": 0.14208162260328822,
+      "mean_uncertain": 0.027974935468304173,
+      "mean_post_decision_or_uncertain": 0.17005655807159237,
+      "median_post_decision_or_uncertain": 0.0,
+      "paper_bootstrap_ci95": [
+        0.12837176919357218,
+        0.21474286364597917
+      ]
+    }
+  },
+  "uci_anchors_archived": {
+    "A1": {
+      "basis": "archived_annotations",
+      "features": 47,
+      "timing_counts": {
+        "1": 11,
+        "0": 36,
+        "U": 0
+      },
+      "DAI_C": 0.23404255319148937,
+      "DAI_D": 0.23404255319148937,
+      "candidate_post_decision_fraction": 0.7659574468085106,
+      "candidate_timing_uncertain_fraction": 0.0
+    },
+    "A2": {
+      "basis": "archived_annotations",
+      "features": 47,
+      "timing_counts": {
+        "1": 46,
+        "0": 0,
+        "U": 1
+      },
+      "DAI_C": 0.9787234042553191,
+      "DAI_D": 0.9787234042553191,
+      "candidate_post_decision_fraction": 0.0,
+      "candidate_timing_uncertain_fraction": 0.02127659574468085
+    },
+    "A2b": {
+      "basis": "archived_annotations",
+      "features": 47,
+      "timing_counts": {
+        "1": 47,
+        "0": 0,
+        "U": 0
+      },
+      "DAI_C": 1.0,
+      "DAI_D": 1.0,
+      "candidate_post_decision_fraction": 0.0,
+      "candidate_timing_uncertain_fraction": 0.0
+    }
+  },
+  "uci_anchors_strict_discharge_sensitivity": {
+    "A1": {
+      "basis": "strict_discharge_sensitivity",
+      "features": 47,
+      "timing_counts": {
+        "1": 11,
+        "0": 36,
+        "U": 0
+      },
+      "DAI_C": 0.23404255319148937,
+      "DAI_D": 0.23404255319148937,
+      "candidate_post_decision_fraction": 0.7659574468085106,
+      "candidate_timing_uncertain_fraction": 0.0
+    },
+    "A2": {
+      "basis": "strict_discharge_sensitivity",
+      "features": 47,
+      "timing_counts": {
+        "1": 37,
+        "0": 0,
+        "U": 10
+      },
+      "DAI_C": 0.7872340425531915,
+      "DAI_D": 0.7872340425531915,
+      "candidate_post_decision_fraction": 0.0,
+      "candidate_timing_uncertain_fraction": 0.2127659574468085
+    },
+    "A2b": {
+      "basis": "strict_discharge_sensitivity",
+      "features": 47,
+      "timing_counts": {
+        "1": 47,
+        "0": 0,
+        "U": 0
+      },
+      "DAI_C": 1.0,
+      "DAI_D": 1.0,
+      "candidate_post_decision_fraction": 0.0,
+      "candidate_timing_uncertain_fraction": 0.0
+    }
+  },
+  "aneurysm_registries": {
+    "Coiling2022": {
+      "entries": 14,
+      "temporal_availability": {
+        "NA": 1,
+        "1": 7,
+        "0": 6
+      },
+      "shared_status": {
+        "1": 14
+      },
+      "clinical_accessibility": {
+        "NA": 1,
+        "1": 7,
+        "0": 6
+      }
+    },
+    "EARLYDRAIN": {
+      "entries": 77,
+      "temporal_availability": {
+        "NA": 6,
+        "1": 28,
+        "0": 40,
+        "U": 3
+      },
+      "shared_status": {
+        "1": 77
+      },
+      "clinical_accessibility": {
+        "NA": 6,
+        "1": 28,
+        "0": 40,
+        "U": 3
+      }
+    },
+    "Familial2016": {
+      "entries": 13,
+      "temporal_availability": {
+        "1": 13
+      },
+      "shared_status": {
+        "0": 1,
+        "1": 12
+      },
+      "clinical_accessibility": {
+        "1": 13
+      }
+    }
+  },
+  "simulation_archive": {
+    "conditions": 77,
+    "randomised_grid_conditions": 72,
+    "confounded_conditions": 4,
+    "replicates_per_condition": 600,
+    "eight_variable_slice": [
+      {
+        "mechanism": "treatment_related",
+        "true_risk_difference": 0.0203,
+        "post_adjustment": {
+          "bias": -0.0058,
+          "sd": 0.0498,
+          "cover": 0.935
+        }
+      },
+      {
+        "mechanism": "collider",
+        "true_risk_difference": 0.0203,
+        "post_adjustment": {
+          "bias": -0.206,
+          "sd": 0.0337,
+          "cover": 0.0
+        }
+      },
+      {
+        "mechanism": "outcome_descendant",
+        "true_risk_difference": 0.0203,
+        "post_adjustment": {
+          "bias": -0.0169,
+          "sd": 0.0107,
+          "cover": 0.662
+        }
+      },
+      {
+        "mechanism": "noise",
+        "true_risk_difference": 0.0203,
+        "post_adjustment": {
+          "bias": -0.0018,
+          "sd": 0.0354,
+          "cover": 0.938
+        }
+      },
+      {
+        "mechanism": "treatment_related",
+        "true_risk_difference": 0.0503,
+        "post_adjustment": {
+          "bias": -0.0111,
+          "sd": 0.0523,
+          "cover": 0.95
+        }
+      },
+      {
+        "mechanism": "collider",
+        "true_risk_difference": 0.0503,
+        "post_adjustment": {
+          "bias": -0.2321,
+          "sd": 0.0363,
+          "cover": 0.0
+        }
+      },
+      {
+        "mechanism": "outcome_descendant",
+        "true_risk_difference": 0.0503,
+        "post_adjustment": {
+          "bias": -0.0439,
+          "sd": 0.011,
+          "cover": 0.025
+        }
+      },
+      {
+        "mechanism": "noise",
+        "true_risk_difference": 0.0503,
+        "post_adjustment": {
+          "bias": -0.0035,
+          "sd": 0.0367,
+          "cover": 0.952
+        }
+      },
+      {
+        "mechanism": "treatment_related",
+        "true_risk_difference": 0.1311,
+        "post_adjustment": {
+          "bias": -0.0264,
+          "sd": 0.0543,
+          "cover": 0.912
+        }
+      },
+      {
+        "mechanism": "collider",
+        "true_risk_difference": 0.1311,
+        "post_adjustment": {
+          "bias": -0.2956,
+          "sd": 0.0351,
+          "cover": 0.0
+        }
+      },
+      {
+        "mechanism": "outcome_descendant",
+        "true_risk_difference": 0.1311,
+        "post_adjustment": {
+          "bias": -0.1152,
+          "sd": 0.0125,
+          "cover": 0.0
+        }
+      },
+      {
+        "mechanism": "noise",
+        "true_risk_difference": 0.1311,
+        "post_adjustment": {
+          "bias": -0.0124,
+          "sd": 0.042,
+          "cover": 0.935
+        }
+      }
+    ],
+    "mixed_scenario": {
+      "truth": 0.065,
+      "n": 287,
+      "randomized": true,
+      "post_counts": {
+        "M": 5,
+        "C": 2,
+        "N": 1
+      },
+      "unadj": {
+        "bias": -0.0072,
+        "sd": 0.0414,
+        "cover": 0.952
+      },
+      "pre": {
+        "bias": -0.0074,
+        "sd": 0.0397,
+        "cover": 0.95
+      },
+      "post": {
+        "bias": -0.1075,
+        "sd": 0.0447,
+        "cover": 0.327
+      },
+      "label": "EARLYDRAIN\u955c\u50cf(5M+2C+1N)"
+    }
+  },
+  "earlydrain_randomised_contrasts": {
+    "mrs_unfav": {
+      "events_ld": 47,
+      "total_ld": 144,
+      "events_no_ld": 64,
+      "total_no_ld": 143,
+      "risk_ratio": 0.7292751736111112,
+      "wald_ci95": [
+        0.541877334472772,
+        0.9814809459838001
+      ]
+    },
+    "infarct": {
+      "events_ld": 41,
+      "total_ld": 144,
+      "events_no_ld": 57,
+      "total_no_ld": 143,
+      "risk_ratio": 0.714303118908382,
+      "wald_ci95": [
+        0.5145858035900268,
+        0.9915332722407247
+      ]
+    }
+  }
+}

@@ -1,0 +1,115 @@
+variable_id,dataset_context,decision_point,variable_description,D1_timing_class,D3_causal_role,D4_reproducibility,confidence,rater_background,reviewer_id
+V001,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,颅内压日峰值 (住院日表),T1_post_decision,candidate_timing_unclear,documented,1,神经介入科医师,R02
+V002,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"时间间隔变量 days_sah_trt_ct (出血至相关CT检查, 原始字段名)",T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V003,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,血管痉挛 (临床诊断),T1_post_decision,post_decision_predictor,documented,5,神经介入科医师,R02
+V004,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,呼吸频率 (住院日表聚合均值),T1_post_decision,post_decision_predictor,documented_with_missing,4,神经介入科医师,R02
+V005,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,体重 (kg),T0_available,candidate_predictor,documented_with_missing,5,神经介入科医师,R02
+V006,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出院时分流手术记录,outcome,outcome,documented,5,神经介入科医师,R02
+V007,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,"动脉瘤形态是否不规则(是/否), 就诊影像判定",T0_available,candidate_predictor,documented,3,神经介入科医师,R02
+V008,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出院影像检查方式,outcome,outcome,documented,5,神经介入科医师,R02
+V009,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,血红蛋白 (住院日表聚合均值),T1_available,post_decision_predictor,documented_with_missing,3,神经介入科医师,R02
+V010,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,动脉瘤治疗方式记录,T0_available,candidate_predictor,documented,4,神经介入科医师,R02
+V011,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,动脉瘤位置 (二级部位),T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V012,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),出院处置去向(回家/转机构/死亡等); 数据字典仅描述取值含义,timing_unclear,candidate_timing_unclear,documented,5,神经介入科医师,R02
+V013,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,镁剂使用,T1_post_decision,post_decision_predictor,documented,2,神经介入科医师,R02
+V014,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,动脉瘤位置(如颈内动脉/前交通/大脑中动脉等),outcome,candidate_predictor,documented_with_missing,3,神经介入科医师,R02
+V015,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,腰大池引流总引流量,T1_post_decision,post_decision_predictor,documented_with_missing,5,神经介入科医师,R02
+V016,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,收缩压 (住院日表聚合均值),T1_post_decision,post_decision_predictor,documented_with_missing,4,神经介入科医师,R02
+V017,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,"动脉瘤瘤颈宽度(mm), 术前影像测量",T0_available,candidate_predictor,documented,4,神经介入科医师,R02
+V018,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"入院时格拉斯哥昏迷评分(GCS, 3-15)",T0_available,candidate_predictor,documented_with_missing,5,神经介入科医师,R02
+V019,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,随访期间该动脉瘤是否再治疗(是/否),outcome,outcome,documented,5,神经介入科医师,R02
+V020,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,患者年龄(岁),T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V021,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,治疗至ICU的时间间隔 (天),T0_available,candidate_predictor,documented_with_missing,3,神经介入科医师,R02
+V022,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出院时意识水平分级,outcome,outcome,documented,5,神经介入科医师,R02
+V023,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,参与中心规模 (中心标识),identifier,identifier,documented,5,神经介入科医师,R02
+V024,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,患者性别(女/男),T0_available,candidate_timing_unclear,documented,4,神经介入科医师,R02
+V025,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"出院时改良Rankin量表评分(mRS, 0-6)",outcome,outcome,documented,4,神经介入科医师,R02
+V026,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,动脉瘤所在血液循环 (前/后循环),T0_available,candidate_predictor,documented,4,神经介入科医师,R02
+V027,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,随访期间动脉瘤是否增大(增大/稳定); 本研究结局,T0_available,candidate_predictor,documented,3,神经介入科医师,R02
+V028,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"患者年龄(岁), 入院登记记录",T1_available,outcome,documented,1,神经介入科医师,R02
+V029,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出血至出院的时间间隔 (天),T1_post_decision,post_decision_predictor,documented,4,神经介入科医师,R02
+V030,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,180天康复评分,outcome,outcome,documented_with_missing,5,神经介入科医师,R02
+V031,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出血至死亡的时间间隔 (天),T1_post_decision,post_decision_predictor,documented_with_missing,4,神经介入科医师,R02
+V032,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"入院时Hunt-Hess分级 (aSAH临床严重程度, 1-5级)",T0_available,candidate_predictor,documented,4,神经介入科医师,R02
+V033,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"出血至出院影像的时间间隔 (天, 原始字段名)",T1_post_decision,candidate_predictor,documented,1,神经介入科医师,R02
+V034,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,CT示脑实质内血肿,T0_available,candidate_predictor,documented,4,神经介入科医师,R02
+V035,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),本次住院天数(1-14天),T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V036,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"ITT (原始字段名, 来源表: main)",identifier,identifier,documented,5,神经介入科医师,R02
+V037,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,住院期间脑室外引流(EVD)每日引流量的均值(ml/日),T1_available,post_decision_predictor,documented_with_missing,3,神经介入科医师,R02
+V038,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,支架辅助栓塞,T1_intra,intra_procedural,documented,5,神经介入科医师,R02
+V039,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,女性,T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V040,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,他汀类药物使用,timing_unclear,candidate_timing_unclear,documented,4,神经介入科医师,R02
+V041,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,纵横比 >= 1.6,T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V042,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,是否符合家族性标准(一级亲属患aSAH/动脉瘤),exposure,exposure,documented,4,神经介入科医师,R02
+V043,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),住院期间糖化血红蛋白检验结果(>8/正常/无检测),T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V044,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,入院时镇静状态,T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V045,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,身高 (cm),T0_available,candidate_predictor,documented_with_missing,5,神经介入科医师,R02
+V046,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),本次住院的主要出院编码诊断(ICD-9),T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V047,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,随机化分组记录 (试验分组标识),outcome,candidate_timing_unclear,documented_with_missing,1,神经介入科医师,R02
+V048,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,液体平衡 (住院日表聚合均值),T1_post_decision,post_decision_predictor,documented_with_missing,5,神经介入科医师,R02
+V049,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,高血压病史(是/否),T0_available,candidate_predictor,documented,4,神经介入科医师,R02
+V050,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),"患者年龄, 以10岁区间编码(如60-64, 65-69)",outcome,candidate_predictor,documented_with_missing,1,神经介入科医师,R02
+V051,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,血管造影证实的血管痉挛 (程度/次数),T1_post_decision,post_decision_predictor,documented_with_missing,4,神经介入科医师,R02
+V052,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出院时感染记录,outcome,post_decision_predictor,documented,4,神经介入科医师,R02
+V053,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"入院时改良Rankin量表评分(mRS, 0-6)",T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V054,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,入院头颅CT是否显示脑室内出血(是/否),T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V055,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,住院期间经颅多普勒(TCD)监测的最高流速,T1_post_decision,outcome,documented_with_missing,3,神经介入科医师,R02
+V056,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,动脉瘤编号 (记录标识),identifier,identifier,documented,4,神经介入科医师,R02
+V057,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出院时Barthel指数,outcome,outcome,documented_with_missing,4,神经介入科医师,R02
+V058,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,随访6个月内是否接受脑积水分流手术(是/否),outcome,outcome,documented,4,神经介入科医师,R02
+V059,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"造影至血管痉挛的时间间隔 (天, 原始字段名)",T1_post_decision,post_decision_predictor,documented_with_missing,5,神经介入科医师,R02
+V060,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出血治疗方式记录,T1_post_decision,post_decision_predictor,documented,5,神经介入科医师,R02
+V061,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出血至治疗的时间间隔 (天),T0_available,candidate_predictor,documented_with_missing,4,神经介入科医师,R02
+V062,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出院时GOS-8分级,outcome,candidate_predictor,documented_with_missing,3,神经介入科医师,R02
+V063,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"责任动脉瘤最大径(mm), 影像测量",T0_available,candidate_predictor,documented_with_missing,5,神经介入科医师,R02
+V064,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,住院期间腰大池引流(LD)每日引流量的均值(ml/日),T1_post_decision,post_decision_predictor,documented_with_missing,4,神经介入科医师,R02
+V065,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"住院治疗期间是否出现脑梗死(并发症, 影像确认)",T1_post_decision,post_decision_predictor,documented,5,神经介入科医师,R02
+V066,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,舒张压 (住院日表聚合均值),T1_post_decision,post_decision_predictor,documented_with_missing,3,神经介入科医师,R02
+V067,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),出院时/住院期间是否开具糖尿病用药(是/否); 字典描述为住院期间,T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V068,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,栓塞术中是否使用球囊辅助(是/否),T1_intra,intra_procedural,documented,5,神经介入科医师,R02
+V069,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,性别,T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V070,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,血管痉挛的血管内治疗记录,T1_post_decision,outcome,documented_with_missing,3,神经介入科医师,R02
+V071,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出血至腰大池引流的时间间隔 (天),T0_available,candidate_predictor,documented,3,神经介入科医师,R02
+V072,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出院时康复与Barthel指数联合记录,outcome,post_decision_predictor,documented_with_missing,3,神经介入科医师,R02
+V073,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,脑室外引流 (EVD) 总引流量,T1_post_decision,post_decision_predictor,documented_with_missing,4,神经介入科医师,R02
+V074,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,动脉瘤位置,T0_available,candidate_predictor,documented,3,神经介入科医师,R02
+V075,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"入院时WFNS分级 (aSAH临床严重程度, 1-5级)",T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V076,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,180天GOS-8分级,outcome,post_decision_predictor,documented_with_missing,2,神经介入科医师,R02
+V077,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,吸烟,T0_available,candidate_predictor,documented_with_missing,5,神经介入科医师,R02
+V078,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,体质指数 (派生: 体重kg/(身高m)^2),T0_available,candidate_predictor,documented_with_missing,4,神经介入科医师,R02
+V079,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,复发类型,outcome,outcome,documented,5,神经介入科医师,R02
+V080,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,脑脊液日引流量 (住院期间日表均值),T1_post_decision,post_decision_predictor,documented_with_missing,4,神经介入科医师,R02
+V081,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出血至ICU的时间间隔 (天),T0_available,candidate_predictor,documented,4,神经介入科医师,R02
+V082,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"治疗后6个月改良Rankin量表评分(mRS, 0-6); 本研究结局",T0_available,outcome,documented,3,神经介入科医师,R02
+V083,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,入院时瘫痪,T0_available,candidate_predictor,documented,4,神经介入科医师,R02
+V084,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,动脉瘤序号 (多发动脉瘤编号),T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V085,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,既往出血史,T0_available,candidate_predictor,documented,4,神经介入科医师,R02
+V086,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,动脉瘤侧别,T0_available,candidate_predictor,documented_with_missing,5,神经介入科医师,R02
+V087,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,动脉瘤位置 (一级部位),T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V088,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,年龄,T0_available,candidate_predictor,documented,4,神经介入科医师,R02
+V089,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,脑脊液总引流量,T1_post_decision,post_decision_predictor,documented_with_missing,3,神经介入科医师,R02
+V090,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"入院头颅CT的原始Fisher分级 (出血负荷, 1-4级)",T0_available,confounder_unshared,documented,4,神经介入科医师,R02
+V091,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,180天Barthel指数,outcome,outcome,documented_with_missing,4,神经介入科医师,R02
+V092,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),本次住院期间给药的不同药物种数,T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V093,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,CT改良Fisher分级,T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V094,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"per_protocol (原始字段名, 来源表: main)",identifier,identifier,documented_with_missing,5,神经介入科医师,R02
+V095,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,患者编号 (记录标识),identifier,identifier,documented,3,神经介入科医师,R02
+V096,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,该动脉瘤是否破裂(是/否),T1_post_decision,confounder_unshared,documented,2,神经介入科医师,R02
+V097,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出院时康复治疗记录,outcome,outcome,documented_with_missing,5,神经介入科医师,R02
+V098,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,180天随访查询记录,outcome,outcome,documented_with_missing,4,神经介入科医师,R02
+V099,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,晨7时颅内压 (住院日表),T1_post_decision,post_decision_predictor,documented_with_missing,5,神经介入科医师,R02
+V100,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,"动脉瘤最大径是否≥7mm(是/否), 就诊影像测量",T0_available,candidate_predictor,documented,4,神经介入科医师,R02
+V101,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),"收治医师的内科专科(如内分泌/内科/家庭医学等), 入院时确定",T0_available,candidate_predictor,documented_with_missing,5,神经介入科医师,R02
+V102,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,180天康复与Barthel指数联合记录,outcome,candidate_predictor,documented,2,神经介入科医师,R02
+V103,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,栓塞术中弹簧圈栓塞程度(弹簧圈体积/动脉瘤体积),T1_available,post_decision_predictor,documented_with_missing,3,神经介入科医师,R02
+V104,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,出院时梗死记录,outcome,outcome,documented,5,神经介入科医师,R02
+V105,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,动脉瘤形状,T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V106,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,住院期间是否口服尼莫地平(是/否),timing_unclear,candidate_timing_unclear,documented,5,神经介入科医师,R02
+V107,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,治疗至CT的时间间隔 (天),outcome,candidate_predictor,documented,2,神经介入科医师,R02
+V108,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,"改良Ray-Roy分期 (栓塞结果分级, 原始字段名 MRRC)",T1_available,post_decision_predictor,documented,4,神经介入科医师,R02
+V109,数据集C: 家族性未破裂颅内动脉瘤队列,决策时点: 就诊时的影像表型评估,既往动脉瘤性蛛网膜下腔出血史(是/否); 临床表单登记但共享文件无此列,T0_available,confounder_unshared,unobserved_in_shared_data,5,神经介入科医师,R02
+V110,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,"as_treated (原始字段名, 来源表: main)",identifier,identifier,documented,3,神经介入科医师,R02
+V111,数据集B: 单中心颅内动脉瘤血管内治疗队列 (动脉瘤级),决策时点: 术前栓塞策略制定时,"动脉瘤最大径(mm), 术前影像测量",T0_available,candidate_predictor,documented,4,神经介入科医师,R02
+V112,数据集A: 动脉瘤性蛛网膜下腔出血住院队列 (随机试验数据),决策时点: 入院后、治疗前的预防性脑脊液引流决策,入院时失语,T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V113,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),本次住院前一年内的急诊就诊次数,T0_available,candidate_predictor,documented,5,神经介入科医师,R02
+V114,"数据集D: 糖尿病住院数据集 (美国130家医院, 1999-2008)",决策时点: 最终出院决策时 (预测30天再入院),出院后是否再入院(<30天/>30天/无记录); 本研究结局,outcome,outcome,documented,4,神经介入科医师,R02

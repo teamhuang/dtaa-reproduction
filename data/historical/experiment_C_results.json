@@ -1,0 +1,168 @@
+{
+  "experiment": "C: CTU-UHB signal-layer vs dictionary availability agreement",
+  "n_recordings": 552,
+  "header_fields_parsed": [
+    "Pos. II.st.",
+    "Sig2Birth",
+    "I.stage",
+    "II.stage",
+    "n_samples"
+  ],
+  "wall_clock_timestamps_in_headers": false,
+  "timestamp_note": "No wall-clock start times exist in the CTU-UHB headers; the relative-time fields above provide the equivalent ground truth for anchor placement.",
+  "second_stage_reached_n": 506,
+  "header_crosscheck": {
+    "pos_iist_match_rate": 1.0,
+    "sig2birth_match_rate": 1.0,
+    "n_samples_match_rate": 1.0
+  },
+  "anchor_window_cells": [
+    {
+      "anchor": "A1_t30min",
+      "window": "W1",
+      "dictionary_available": true,
+      "n_evaluable": 552,
+      "n_excluded_no_anchor": 0,
+      "structural_ok_n": 552,
+      "structural_ok_rate": 1.0,
+      "dictionary_vs_structural_agreement_rate": 1.0,
+      "feature_computable_n": 550,
+      "feature_computable_rate": 0.9964
+    },
+    {
+      "anchor": "A1_t30min",
+      "window": "W2",
+      "dictionary_available": false,
+      "n_evaluable": 552,
+      "n_excluded_no_anchor": 0,
+      "structural_ok_n": 0,
+      "structural_ok_rate": 0.0,
+      "dictionary_vs_structural_agreement_rate": 1.0,
+      "feature_computable_n": 0,
+      "feature_computable_rate": 0.0
+    },
+    {
+      "anchor": "A1_t30min",
+      "window": "W3",
+      "dictionary_available": false,
+      "n_evaluable": 552,
+      "n_excluded_no_anchor": 0,
+      "structural_ok_n": 0,
+      "structural_ok_rate": 0.0,
+      "dictionary_vs_structural_agreement_rate": 1.0,
+      "feature_computable_n": 0,
+      "feature_computable_rate": 0.0
+    },
+    {
+      "anchor": "A2_second_stage_onset",
+      "window": "W1",
+      "dictionary_available": true,
+      "n_evaluable": 506,
+      "n_excluded_no_anchor": 46,
+      "structural_ok_n": 506,
+      "structural_ok_rate": 1.0,
+      "dictionary_vs_structural_agreement_rate": 1.0,
+      "feature_computable_n": 504,
+      "feature_computable_rate": 0.996
+    },
+    {
+      "anchor": "A2_second_stage_onset",
+      "window": "W2",
+      "dictionary_available": true,
+      "n_evaluable": 506,
+      "n_excluded_no_anchor": 46,
+      "structural_ok_n": 506,
+      "structural_ok_rate": 1.0,
+      "dictionary_vs_structural_agreement_rate": 1.0,
+      "feature_computable_n": 505,
+      "feature_computable_rate": 0.998
+    },
+    {
+      "anchor": "A2_second_stage_onset",
+      "window": "W3",
+      "dictionary_available": false,
+      "n_evaluable": 506,
+      "n_excluded_no_anchor": 46,
+      "structural_ok_n": 0,
+      "structural_ok_rate": 0.0,
+      "dictionary_vs_structural_agreement_rate": 1.0,
+      "feature_computable_n": 0,
+      "feature_computable_rate": 0.0
+    },
+    {
+      "anchor": "A3_end_of_monitoring",
+      "window": "W1",
+      "dictionary_available": true,
+      "n_evaluable": 552,
+      "n_excluded_no_anchor": 0,
+      "structural_ok_n": 552,
+      "structural_ok_rate": 1.0,
+      "dictionary_vs_structural_agreement_rate": 1.0,
+      "feature_computable_n": 550,
+      "feature_computable_rate": 0.9964
+    },
+    {
+      "anchor": "A3_end_of_monitoring",
+      "window": "W2",
+      "dictionary_available": true,
+      "n_evaluable": 552,
+      "n_excluded_no_anchor": 0,
+      "structural_ok_n": 506,
+      "structural_ok_rate": 0.9167,
+      "dictionary_vs_structural_agreement_rate": 0.9167,
+      "feature_computable_n": 505,
+      "feature_computable_rate": 0.9149
+    },
+    {
+      "anchor": "A3_end_of_monitoring",
+      "window": "W3",
+      "dictionary_available": true,
+      "n_evaluable": 552,
+      "n_excluded_no_anchor": 0,
+      "structural_ok_n": 552,
+      "structural_ok_rate": 1.0,
+      "dictionary_vs_structural_agreement_rate": 1.0,
+      "feature_computable_n": 551,
+      "feature_computable_rate": 0.9982
+    }
+  ],
+  "dictionary_vs_structural_agreement_overall": 0.9907,
+  "availability_gaps": {
+    "A1_t30min|W1": {
+      "recordings_claimed_available": 552,
+      "feature_not_computable": 2,
+      "gap_rate": 0.0036
+    },
+    "A2_second_stage_onset|W1": {
+      "recordings_claimed_available": 506,
+      "feature_not_computable": 2,
+      "gap_rate": 0.004
+    },
+    "A2_second_stage_onset|W2": {
+      "recordings_claimed_available": 506,
+      "feature_not_computable": 1,
+      "gap_rate": 0.002
+    },
+    "A3_end_of_monitoring|W1": {
+      "recordings_claimed_available": 552,
+      "feature_not_computable": 2,
+      "gap_rate": 0.0036
+    },
+    "A3_end_of_monitoring|W2": {
+      "recordings_claimed_available": 506,
+      "feature_not_computable": 1,
+      "gap_rate": 0.002
+    },
+    "A3_end_of_monitoring|W3": {
+      "recordings_claimed_available": 552,
+      "feature_not_computable": 1,
+      "gap_rate": 0.0018
+    }
+  },
+  "outcome_layer": "cord pH is an outcome descendant (D3) at all anchors: measurable only after birth (Sig2Birth defines the delivery horizon); dictionary and signal layers agree by construction.",
+  "empirical_availability_rate_by_anchor": {
+    "A1_t30min": 0.9964,
+    "A2_second_stage_onset": 0.997,
+    "A3_end_of_monitoring": 0.9698
+  }
+}

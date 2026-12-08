@@ -1,0 +1,79 @@
+{
+  "audit_date": "2026-11-05",
+  "data": {
+    "official_ed_csv_mendeley_v1": {
+      "sha256": "a4c2ab4049ee57b428c5ffb218821bd383fc631961ba9f5bc590af3234fed856",
+      "doi": "10.17632/c4jc7k5ptx.1"
+    },
+    "official_ed_daily_csv": {
+      "sha256": "db8bf3d80774f438b66f2226e491f6328aca67e7f9595f42af061ddf1247b7da"
+    },
+    "repo_ed_csv": {
+      "sha256": "2b00f70c386e471f01e4c75982b151880576e48602f362eff7e74fa284037b4b"
+    },
+    "repo_vs_official": "仅浮点精度差异(<5e-8)与17个拼写单元格(healthcare professiol), 实质一致"
+  },
+  "code": {
+    "repo": "github.com/shrinitbabel/Precision_Medicine_EARLYDRAIN_DML",
+    "commit": "34689a4b4e0d71ff9cdd3bfb431cff4aabe21231",
+    "commit_date": "2025-12-11",
+    "license": "MIT"
+  },
+  "environment": {
+    "python": "3.11.13 (仓库指定3.10.14)",
+    "sklearn": "1.5.2 (锁定1.3.2)",
+    "numpy": "1.26.4 (锁定1.24.4)",
+    "econml": "0.15.1",
+    "doubleml": "0.7.1"
+  },
+  "rct_contrast": [
+    {
+      "outcome": "mrs_unfav",
+      "events_LD": 47,
+      "n_LD": 144,
+      "events_NoLD": 64,
+      "n_NoLD": 143,
+      "rr": 0.729,
+      "ci_low": 0.542,
+      "ci_high": 0.981,
+      "published_rr": 0.73,
+      "events_match": true
+    },
+    {
+      "outcome": "infarct",
+      "events_LD": 41,
+      "n_LD": 144,
+      "events_NoLD": 57,
+      "n_NoLD": 143,
+      "rr": 0.714,
+      "ci_low": 0.515,
+      "ci_high": 0.992,
+      "published_rr": 0.71,
+      "events_match": true
+    }
+  ],
+  "dml_reproduction": {
+    "outcome": "mrs_binary",
+    "n": 287,
+    "n_covariates": 27,
+    "ate_reproduced": 0.0417,
+    "ci_reproduced": [
+      -0.1081,
+      0.1914
+    ],
+    "ate_published": 0.02,
+    "ci_published": [
+      -0.13,
+      0.17
+    ]
+  },
+  "dml_pretreatment_only": {
+    "outcome": "mrs_binary",
+    "n_covariates": 19,
+    "ate": 0.0964,
+    "ci": [
+      -0.0394,
+      0.2322
+    ]
+  }
+}
